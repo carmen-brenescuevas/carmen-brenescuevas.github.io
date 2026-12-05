@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "homeTitle": "Carmen Brenes-Cuevas — Océano, ciencia y educación",
+    "homeDescription": "Carmen Brenes-Cuevas, profesora universitaria e investigadora en Cádiz: educación marina y ambiental, educación científica y juegos educativos.",
+    "projectTitle": "Proyecto",
+    "publicationsTitle": "Publicaciones",
+    "publicationTitle": "Publicación"
+  },
+  "skip": "Saltar al contenido",
+  "navLabel": "Principal",
+  "menu": "Menú",
+  "menuClose": "Cerrar menú",
+  "langLabel": "Idioma",
+  "tbc": "[por confirmar]",
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "research": "Investigación",
+    "projects": "Proyectos",
+    "publications": "Publicaciones",
+    "teaching": "Docencia",
+    "contact": "Contacto"
+  },
+  "a11y": {
+    "btn": "Opciones de accesibilidad",
+    "title": "Accesibilidad",
+    "close": "Cerrar",
+    "q": "¿Quieres desactivar las animaciones? La página estará más tranquila y será más fácil de leer.",
+    "qOff": "Las animaciones están desactivadas. Puedes volver a activarlas cuando quieras.",
+    "off": "Desactivar animaciones",
+    "on": "Volver a activar animaciones",
+    "keep": "Dejarlo así",
+    "stateOn": "Animaciones: activadas",
+    "stateOff": "Animaciones: desactivadas",
+    "note": "Tu elección se recuerda en este dispositivo."
+  },
+  "gauge": "Prof.",
+  "depth": {
+    "0": "0 m · Orilla",
+    "1": "−10 m · Aguas someras · Sobre mí",
+    "2": "−50 m · Zona fótica · Investigación",
+    "3": "−200 m · Zona crepuscular · Proyectos",
+    "4": "−1000 m · Zona de medianoche · Docencia",
+    "5": "−4000 m · Zona abisal · Contacto"
+  },
+  "noteLabel": "Cuaderno de campo",
+  "zones": {
+    "shallow": {
+      "name": "Aguas someras costeras",
+      "text": "La luz del sol aún llega al fondo, así que pueden crecer plantas. En el Mediterráneo, las praderas de Posidonia oceanica, una planta marina que no existe en ningún otro lugar, dan refugio a los peces y almacenan carbono."
+    },
+    "sunlit": {
+      "name": "Zona fótica · 0–200 m",
+      "text": "En aguas oceánicas claras, la luz suficiente para la fotosíntesis llega hasta unos 200 m. El fitoplancton que vive aquí produce aproximadamente la mitad del oxígeno que respiramos."
+    },
+    "twilight": {
+      "name": "Zona crepuscular · 200–1.000 m",
+      "text": "Solo queda un tenue resplandor azul, insuficiente para la fotosíntesis. Muchos animales producen su propia luz y cada noche innumerables criaturas ascienden hacia la superficie para alimentarse: la mayor migración del planeta."
+    },
+    "midnight": {
+      "name": "Zona de medianoche · 1.000–4.000 m",
+      "text": "Aquí no llega la luz del sol. La única luz es la bioluminiscencia, como el señuelo del rape abisal, y el agua se mantiene en torno a 4 °C."
+    },
+    "abyss": {
+      "name": "Zona abisal · 4.000–6.000 m",
+      "text": "Agua casi helada, oscuridad total y una presión unas 400 veces mayor que en la superficie. Gran parte de la vida se alimenta de nieve marina: partículas orgánicas que caen desde arriba."
+    }
+  },
+  "hero": {
+    "kicker": "0 m · Orilla",
+    "tagline": "Conectando océano, ciencia y educación.",
+    "intro": "Soy Carmen Brenes-Cuevas, profesora universitaria e investigadora. Creo formas significativas de aprender sobre el océano, el medio ambiente y nuestro planeta en transformación.",
+    "support": "Mi trabajo une investigación, formación del profesorado y recursos prácticos: juegos y materiales diseñados con colaboradores para el aula y más allá.",
+    "cta1": "Explorar proyectos",
+    "cta2": "Descubrir mi investigación",
+    "featured": "Proyectos destacados"
+  },
+  "currents": {
+    "title": "Tres corrientes en mi trabajo",
+    "items": [
+      {
+        "num": "01",
+        "title": "Investigación",
+        "text": "Modelización, regulación del clima y cultura oceánica en la educación científica.",
+        "link": "Descubrir mi investigación",
+        "href": "#research"
+      },
+      {
+        "num": "02",
+        "title": "Proyectos",
+        "text": "Juegos y recursos diseñados con docentes, investigadores e instituciones.",
+        "link": "Explorar proyectos",
+        "href": "#projects"
+      },
+      {
+        "num": "03",
+        "title": "Docencia",
+        "text": "Formación del profesorado con la ciencia, la sostenibilidad y la creatividad en el centro.",
+        "link": "Ver mi docencia",
+        "href": "#teaching"
+      }
+    ]
+  },
+  "about": {
+    "title": "De las ciencias del mar a la educación científica.",
+    "p1": "Me formé en Ciencias del Mar y mi camino dio algunas vueltas —entre ellas, una etapa en bioingeniería de la salud y en la industria farmacéutica— antes de volver a la educación. Hoy trabajo en la formación del profesorado e investigo cómo aprendemos sobre los sistemas que mantienen el clima del planeta en equilibrio.",
+    "p2": "Me interesan la cultura oceánica, la educación ambiental y científica, y las formas creativas de aprender: juegos, modelos y recursos prácticos que despiertan la curiosidad y la conversación.",
+    "portraitPlaceholder": "[Fotografía]",
+    "networksTitle": "Redes y colaboraciones",
+    "networks": [
+      "[Grupo de investigación — por confirmar]",
+      "[Red de cultura oceánica — por confirmar]",
+      "[Institución colaboradora — por confirmar]"
+    ],
+    "logTitle": "Cuaderno de bitácora",
+    "earlierPath": "Otra corriente",
+    "milestone": "Punto de inflexión"
+  },
+  "research": {
+    "title": "¿Cómo aprendemos sobre un planeta en equilibrio?",
+    "intro": "Mi investigación se sitúa donde la educación científica se encuentra con el sistema Tierra: cómo el alumnado modeliza, cuestiona y llega a comprender los procesos que dan forma a nuestro océano y nuestro clima.",
+    "lines": [
+      {
+        "title": "Educación científica y modelización",
+        "text": "Los modelos como herramientas para pensar: cómo se construyen, ponen a prueba y revisan explicaciones sobre los sistemas naturales.",
+        "topic": "modelling"
+      },
+      {
+        "title": "Enseñar y aprender la regulación del clima",
+        "text": "Mi tesis doctoral explora cómo el alumnado llega a comprender la regulación climática planetaria mediante enfoques de modelización.",
+        "topic": "climate"
+      },
+      {
+        "title": "Cultura oceánica y educación ambiental",
+        "text": "Comprender la influencia del océano en nosotros y la nuestra en el océano, y cómo la educación puede impulsar una acción informada y comprometida.",
+        "topic": "ocean-literacy"
+      },
+      {
+        "title": "Juegos educativos y aprendizaje de las ciencias",
+        "text": "Diseñar y estudiar juegos como espacios donde las ideas científicas se convierten en algo con lo que jugar, debatir y cuestionar.",
+        "topic": "educational-games"
+      }
+    ],
+    "selectedTitle": "Publicaciones seleccionadas",
+    "allLink": "Ver todas las publicaciones",
+    "placeholderNote": "Algunas entradas son provisionales hasta confirmar sus datos."
+  },
+  "projects": {
+    "title": "Proyectos y recursos educativos",
+    "intro": "Juegos y materiales que diseño con colaboradores para el aula, la formación del profesorado y la divulgación.",
+    "note": "La disponibilidad varía: algunos recursos están en desarrollo o solo pueden compartirse con permiso.",
+    "filterLabel": "Filtrar proyectos por tipo",
+    "filterBy": "Tipo",
+    "categories": {
+      "all": "Todos",
+      "tabletop": "Juegos de mesa",
+      "cards": "Juegos de cartas",
+      "other": "Por clasificar"
+    },
+    "audience": "Público",
+    "role": "Mi papel",
+    "team": "Con",
+    "view": "Ver proyecto",
+    "soon": "Más detalles pronto",
+    "status": {
+      "in-development": "En desarrollo",
+      "available": "Disponible",
+      "completed": "Finalizado",
+      "to-confirm": "Datos por confirmar"
+    },
+    "availability": {
+      "not-downloadable": "No disponible para descarga",
+      "downloadable": "Descarga libre",
+      "on-request": "Disponible bajo petición",
+      "to-confirm": "Disponibilidad por confirmar"
+    }
+  },
+  "teaching": {
+    "title": "Formar a quienes enseñan.",
+    "intro": "En la Escuela de Magisterio Virgen de Europa (Universidad de Cádiz) trabajo en la formación del profesorado, acercando la ciencia, la sostenibilidad y los enfoques creativos a la manera en que los futuros docentes aprenden a enseñar."
+  },
+  "contact": {
+    "title": "Exploremos juntos.",
+    "text": "Si investigas, enseñas o trabajas en cultura oceánica y educación ambiental, me encantará conversar sobre ideas y posibles colaboraciones.",
+    "btn": "Conectar en LinkedIn",
+    "linkedinMissing": "[URL del perfil de LinkedIn por confirmar]",
+    "profiles": "Perfiles académicos",
+    "institutionalPage": "Página institucional"
+  },
+  "footer": {
+    "langs": "Disponible en inglés y español",
+    "back": "Volver a la superficie"
+  },
+  "pub": {
+    "types": {
+      "journal-article": "Artículo de revista",
+      "book-chapter": "Capítulo de libro",
+      "book": "Libro",
+      "conference": "Comunicación en congreso",
+      "report": "Informe",
+      "thesis": "Tesis",
+      "outreach": "Divulgación"
+    },
+    "status": {
+      "published": "Publicado",
+      "in-press": "En prensa",
+      "under-review": "En revisión",
+      "to-confirm": "Estado por confirmar"
+    },
+    "doi": "DOI",
+    "pdf": "PDF",
+    "link": "Enlace",
+    "details": "Detalles",
+    "copy": "Copiar cita",
+    "copied": "Cita copiada",
+    "openAccess": "Acceso abierto",
+    "inShort": "En pocas palabras",
+    "figure": "Figura clave",
+    "citation": "Cómo citar",
+    "relatedProjects": "Proyectos relacionados",
+    "topics": "Temas",
+    "allTitle": "Publicaciones",
+    "allIntro": "Artículos, capítulos y comunicaciones sobre educación científica, cultura oceánica y juegos educativos. Filtra por tema, tipo, año o proyecto.",
+    "search": "Buscar",
+    "searchPlaceholder": "Título, autoría, revista…",
+    "filterYear": "Año",
+    "filterType": "Tipo",
+    "filterTopic": "Tema",
+    "filterProject": "Proyecto",
+    "any": "Cualquiera",
+    "clear": "Quitar filtros",
+    "count": "{n} publicaciones",
+    "countOne": "1 publicación",
+    "none": "Ninguna publicación coincide con estos filtros.",
+    "yearUnknown": "Año por confirmar",
+    "backToAll": "Todas las publicaciones",
+    "notFound": "No se ha encontrado esta publicación."
+  },
+  "projectPage": {
+    "crumbLabel": "Ruta de navegación",
+    "whatItIs": "Qué es",
+    "purpose": "Finalidad educativa",
+    "gallery": "Galería",
+    "credits": "Créditos",
+    "facts": "De un vistazo",
+    "format": "Formato",
+    "status": "Estado",
+    "availability": "Disponibilidad",
+    "dlUnavailable": "Descarga no disponible",
+    "dlNote": "Este recurso no está disponible para descarga por ahora. Su uso y distribución requieren el permiso de la autoría.",
+    "download": "Descargar",
+    "ask": "Pregunta por este proyecto en LinkedIn",
+    "all": "Todos los proyectos",
+    "next": "Siguiente proyecto",
+    "relatedPubs": "Publicaciones relacionadas",
+    "notFound": "No se ha encontrado este proyecto.",
+    "noPage": "La página completa de este proyecto estará disponible pronto."
+  },
+  "noscript": "Esta web necesita JavaScript para mostrar su contenido.",
+  "notFound": {
+    "title": "Perdidos en el mar",
+    "text": "Esta página no existe o ha cambiado de sitio."
+  }
+}

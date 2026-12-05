@@ -1,0 +1,139 @@
+[
+  {
+    "id": "redes",
+    "name": "REDES",
+    "order": 1,
+    "featured": true,
+    "category": "tabletop",
+    "status": "in-development",
+    "availability": "not-downloadable",
+    "motif": "assets/img/motifs/redes.svg",
+    "tint": "#DCEBE6",
+    "topics": ["marine-ecosystems", "educational-games", "ocean-literacy"],
+    "subtitle": { "en": "Marine food webs", "es": "Redes tróficas marinas" },
+    "type": { "en": "Tabletop game", "es": "Juego de mesa" },
+    "tagline": { "en": "Marine food webs, one block at a time.", "es": "Redes tróficas marinas, bloque a bloque." },
+    "summary": {
+      "en": "A tower-stacking game used as an analogy for the balance of marine food webs, with cards for human impacts and restoration actions.",
+      "es": "Un juego de torre de bloques que sirve de analogía del equilibrio de las redes tróficas marinas, con cartas de impactos humanos y de acciones de restauración."
+    },
+    "audience": { "en": "[Educational level — to be confirmed]", "es": "[Nivel educativo — por confirmar]" },
+    "role": { "en": "Illustration · [other roles to be confirmed]", "es": "Ilustración · [otras funciones por confirmar]" },
+    "team": { "en": "[Team & institutions — to be confirmed]", "es": "[Equipo e instituciones — por confirmar]" },
+    "page": {
+      "lede": { "en": "What happens to an ecosystem when one piece is pulled out?", "es": "¿Qué le ocurre a un ecosistema cuando se retira una pieza?" },
+      "whatItIs": {
+        "en": "Each block in the tower stands for part of a marine food web. Players draw cards that represent human actions — and restoration actions — and see how the structure holds, weakens or recovers. [Rules summary to be confirmed]",
+        "es": "Cada bloque de la torre representa una parte de una red trófica marina. Los jugadores roban cartas de acciones humanas —y de restauración— y observan cómo la estructura resiste, se debilita o se recupera. [Resumen de reglas por confirmar]"
+      },
+      "pieces": [
+        { "title": { "en": "The tower", "es": "La torre" }, "text": { "en": "Blocks as an analogy for the connections in a marine food web.", "es": "Los bloques como analogía de las conexiones de una red trófica marina." } },
+        { "title": { "en": "Human-impact cards", "es": "Cartas de impacto humano" }, "text": { "en": "Actions that put pressure on the ecosystem. [Examples to be added]", "es": "Acciones que presionan el ecosistema. [Ejemplos por añadir]" } },
+        { "title": { "en": "Restoration cards", "es": "Cartas de restauración" }, "text": { "en": "Actions that help the system recover. [Examples to be added]", "es": "Acciones que ayudan a recuperar el sistema. [Ejemplos por añadir]" } }
+      ],
+      "purpose": {
+        "en": "[Learning goals, curriculum links and how the game is used in class — to be written and confirmed with the team]",
+        "es": "[Objetivos de aprendizaje, conexión curricular y uso en el aula — por redactar y confirmar con el equipo]"
+      },
+      "gallery": [],
+      "credits": [
+        { "role": { "en": "Illustration", "es": "Ilustración" }, "who": "Carmen Brenes-Cuevas" },
+        { "role": { "en": "Design & development", "es": "Diseño y desarrollo" }, "who": "[Names — to be confirmed]" },
+        { "role": { "en": "Institutions", "es": "Instituciones" }, "who": "[Institutions and support — to be confirmed]" }
+      ],
+      "links": []
+    }
+  },
+  {
+    "id": "mediterra",
+    "name": "Mediterra",
+    "order": 2,
+    "featured": true,
+    "category": "tabletop",
+    "status": "in-development",
+    "availability": "not-downloadable",
+    "motif": "assets/img/motifs/mediterra.svg",
+    "tint": "#F2D3BF",
+    "topics": ["ocean-literacy", "blue-economy", "educational-games"],
+    "subtitle": { "en": "Guardianes del Mediterráneo", "es": "Guardianes del Mediterráneo" },
+    "type": { "en": "Board game", "es": "Juego de tablero" },
+    "tagline": { "en": "A board game about the Mediterranean.", "es": "Un juego de tablero sobre el Mediterráneo." },
+    "summary": {
+      "en": "A board game about protecting the Mediterranean, with an expansion on the blue economy and financial literacy.",
+      "es": "Un juego de tablero sobre la protección del Mediterráneo, con una expansión sobre economía azul y educación financiera."
+    },
+    "audience": { "en": "[Educational level — to be confirmed]", "es": "[Nivel educativo — por confirmar]" },
+    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "team": { "en": "[Team & institutions — to be confirmed]", "es": "[Equipo e instituciones — por confirmar]" },
+    "page": null
+  },
+  {
+    "id": "marine-dobble",
+    "name": "Marine Dobble",
+    "order": 3,
+    "featured": true,
+    "category": "cards",
+    "status": "to-confirm",
+    "availability": "to-confirm",
+    "motif": "assets/img/motifs/marine-dobble.svg",
+    "tint": "#CFDCEB",
+    "topics": ["marine-ecosystems", "educational-games"],
+    "subtitle": { "en": "Spot-the-match, marine edition", "es": "Encuentra la pareja, edición marina" },
+    "type": { "en": "Card game", "es": "Juego de cartas" },
+    "tagline": { "en": "Spot the match, marine edition.", "es": "Encuentra la pareja, edición marina." },
+    "summary": {
+      "en": "A marine-themed take on the spot-the-match card game. [Educational purpose to be described]",
+      "es": "Una versión marina del juego de cartas de encontrar el símbolo común. [Finalidad educativa por describir]"
+    },
+    "audience": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "team": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "page": null
+  },
+  {
+    "id": "aquamatch",
+    "name": "AquaMatch",
+    "order": 4,
+    "featured": false,
+    "category": "other",
+    "status": "to-confirm",
+    "availability": "to-confirm",
+    "motif": "assets/img/motifs/aquamatch.svg",
+    "tint": "#D7EDE9",
+    "topics": [],
+    "subtitle": { "en": "[Subtitle]", "es": "[Subtítulo]" },
+    "type": { "en": "[Resource type]", "es": "[Tipo de recurso]" },
+    "tagline": { "en": "[Short tagline]", "es": "[Lema breve]" },
+    "summary": {
+      "en": "[Short description of the resource and its educational purpose]",
+      "es": "[Breve descripción del recurso y su finalidad educativa]"
+    },
+    "audience": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "team": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "page": null
+  },
+  {
+    "id": "la-despensa-del-mar",
+    "name": "La despensa del mar",
+    "order": 5,
+    "featured": false,
+    "category": "other",
+    "status": "to-confirm",
+    "availability": "to-confirm",
+    "motif": "assets/img/motifs/la-despensa-del-mar.svg",
+    "tint": "#E6E1EE",
+    "topics": [],
+    "subtitle": { "en": "The sea’s pantry", "es": "[Subtítulo]" },
+    "type": { "en": "[Resource type]", "es": "[Tipo de recurso]" },
+    "tagline": { "en": "[Short tagline]", "es": "[Lema breve]" },
+    "summary": {
+      "en": "[Short description of the resource and its educational purpose]",
+      "es": "[Breve descripción del recurso y su finalidad educativa]"
+    },
+    "audience": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "team": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
+    "page": null
+  }
+]

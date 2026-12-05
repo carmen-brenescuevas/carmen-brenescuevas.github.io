@@ -1,0 +1,80 @@
+[
+  {
+    "id": "escape-box-marine-plastics",
+    "selected": true,
+    "placeholder": true,
+    "year": null,
+    "type": "journal-article",
+    "status": "to-confirm",
+    "title": "[Title to be confirmed] — escape box on marine plastics",
+    "authors": ["[Author]", "Carmen Brenes-Cuevas", "[Author]"],
+    "venue": "[Journal]",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "en",
+    "topics": ["marine-plastics", "educational-games", "ocean-literacy"],
+    "projects": [],
+    "summary": {
+      "en": "[Plain-language summary in 2–3 sentences: what was studied, with whom, and the main takeaway]",
+      "es": "[Resumen divulgativo en 2–3 frases: qué se estudió, con quién y la idea principal]"
+    },
+    "figure": null
+  },
+  {
+    "id": "placeholder-book-chapter",
+    "selected": true,
+    "placeholder": true,
+    "year": null,
+    "type": "book-chapter",
+    "status": "to-confirm",
+    "title": "[Publication title]",
+    "authors": ["Carmen Brenes-Cuevas", "[Author]"],
+    "venue": "[Book title, publisher]",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [],
+    "projects": [],
+    "summary": {
+      "en": "[Plain-language summary in 2–3 sentences]",
+      "es": "[Resumen divulgativo en 2–3 frases]"
+    },
+    "figure": null
+  },
+  {
+    "id": "placeholder-conference",
+    "selected": true,
+    "placeholder": true,
+    "year": null,
+    "type": "conference",
+    "status": "to-confirm",
+    "title": "[Publication title]",
+    "authors": ["Carmen Brenes-Cuevas", "[Author]"],
+    "venue": "[Conference name, city]",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [],
+    "projects": [],
+    "summary": {
+      "en": "[Plain-language summary in 2–3 sentences]",
+      "es": "[Resumen divulgativo en 2–3 frases]"
+    },
+    "figure": null
+  }
+]

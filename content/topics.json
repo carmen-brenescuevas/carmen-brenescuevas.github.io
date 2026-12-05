@@ -1,0 +1,11 @@
+[
+  { "id": "modelling", "label": { "en": "Modelling in science education", "es": "Modelización en educación científica" } },
+  { "id": "climate", "label": { "en": "Climate regulation", "es": "Regulación del clima" } },
+  { "id": "ocean-literacy", "label": { "en": "Ocean literacy", "es": "Cultura oceánica" } },
+  { "id": "environmental-education", "label": { "en": "Environmental education", "es": "Educación ambiental" } },
+  { "id": "educational-games", "label": { "en": "Educational games", "es": "Juegos educativos" } },
+  { "id": "teacher-education", "label": { "en": "Teacher education", "es": "Formación del profesorado" } },
+  { "id": "marine-ecosystems", "label": { "en": "Marine ecosystems", "es": "Ecosistemas marinos" } },
+  { "id": "marine-plastics", "label": { "en": "Marine plastics", "es": "Plásticos marinos" } },
+  { "id": "blue-economy", "label": { "en": "Blue economy", "es": "Economía azul" } }
+]

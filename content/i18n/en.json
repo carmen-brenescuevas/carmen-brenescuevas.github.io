@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "homeTitle": "Carmen Brenes-Cuevas — Ocean, science & education",
+    "homeDescription": "Carmen Brenes-Cuevas, university lecturer and researcher in Cádiz: marine and environmental education, science education, and educational games.",
+    "projectTitle": "Project",
+    "publicationsTitle": "Publications",
+    "publicationTitle": "Publication"
+  },
+  "skip": "Skip to content",
+  "navLabel": "Main",
+  "menu": "Menu",
+  "menuClose": "Close menu",
+  "langLabel": "Language",
+  "tbc": "[to be confirmed]",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "research": "Research",
+    "projects": "Projects",
+    "publications": "Publications",
+    "teaching": "Teaching",
+    "contact": "Contact"
+  },
+  "a11y": {
+    "btn": "Accessibility options",
+    "title": "Accessibility",
+    "close": "Close",
+    "q": "Would you like to turn off animations? The page will be calmer and easier to read.",
+    "qOff": "Animations are turned off. You can switch them back on whenever you like.",
+    "off": "Turn off animations",
+    "on": "Turn animations back on",
+    "keep": "Keep as is",
+    "stateOn": "Animations: on",
+    "stateOff": "Animations: off",
+    "note": "Your choice is remembered on this device."
+  },
+  "gauge": "Depth",
+  "depth": {
+    "0": "0 m · Shoreline",
+    "1": "−10 m · Shallows · About",
+    "2": "−50 m · Sunlit zone · Research",
+    "3": "−200 m · Twilight zone · Projects",
+    "4": "−1000 m · Midnight zone · Teaching",
+    "5": "−4000 m · Abyss · Contact"
+  },
+  "noteLabel": "Field note",
+  "zones": {
+    "shallow": {
+      "name": "Coastal shallows",
+      "text": "Sunlight still reaches the seabed, so plants can grow. In the Mediterranean, meadows of Posidonia oceanica — a seagrass found nowhere else — shelter fish and store carbon."
+    },
+    "sunlit": {
+      "name": "Sunlit zone · 0–200 m",
+      "text": "In clear ocean water, enough sunlight for photosynthesis reaches down to about 200 m. The phytoplankton living here produce roughly half of the oxygen we breathe."
+    },
+    "twilight": {
+      "name": "Twilight zone · 200–1,000 m",
+      "text": "Only a faint blue glow remains — too little for photosynthesis. Many animals make their own light, and every night countless creatures rise towards the surface to feed: the largest migration on Earth."
+    },
+    "midnight": {
+      "name": "Midnight zone · 1,000–4,000 m",
+      "text": "No sunlight reaches this far. The only light is bioluminescence, like the anglerfish’s glowing lure, and the water stays at around 4 °C."
+    },
+    "abyss": {
+      "name": "Abyssal zone · 4,000–6,000 m",
+      "text": "Near-freezing, completely dark and under roughly 400 times the pressure at the surface. Much of the life here feeds on marine snow: organic particles drifting down from above."
+    }
+  },
+  "hero": {
+    "kicker": "0 m · Shoreline",
+    "tagline": "Connecting ocean, science, and education.",
+    "intro": "I’m Carmen Brenes-Cuevas, a university lecturer and researcher creating meaningful ways to learn about the ocean, the environment, and our changing planet.",
+    "support": "My work links research, teacher education and hands-on resources — games and materials designed with collaborators for classrooms and beyond.",
+    "cta1": "Explore projects",
+    "cta2": "Discover my research",
+    "featured": "Featured projects"
+  },
+  "currents": {
+    "title": "Three currents in my work",
+    "items": [
+      {
+        "num": "01",
+        "title": "Research",
+        "text": "Modelling, climate regulation and ocean literacy in science education.",
+        "link": "Discover my research",
+        "href": "#research"
+      },
+      {
+        "num": "02",
+        "title": "Projects",
+        "text": "Games and resources designed with educators, researchers and institutions.",
+        "link": "Explore projects",
+        "href": "#projects"
+      },
+      {
+        "num": "03",
+        "title": "Teaching",
+        "text": "Teacher education with science, sustainability and creativity at its core.",
+        "link": "See my teaching",
+        "href": "#teaching"
+      }
+    ]
+  },
+  "about": {
+    "title": "From marine science to science education.",
+    "p1": "I trained in Marine Sciences and my path took a few turns — including a chapter in health bioengineering and the pharmaceutical industry — before I returned to education. Today I work in teacher education and research how people learn about the systems that keep our planet’s climate in balance.",
+    "p2": "I’m interested in ocean literacy, environmental and science education, and creative ways of learning — games, models and hands-on resources that invite curiosity and conversation.",
+    "portraitPlaceholder": "[Portrait photo]",
+    "networksTitle": "Networks & collaborations",
+    "networks": [
+      "[Research group — to be confirmed]",
+      "[Ocean literacy network — to be confirmed]",
+      "[Partner institution — to be confirmed]"
+    ],
+    "logTitle": "Logbook",
+    "earlierPath": "Another current",
+    "milestone": "Turning point"
+  },
+  "research": {
+    "title": "How do we learn about a planet in balance?",
+    "intro": "My research sits where science education meets the Earth system: how learners model, question and come to understand the processes that shape our ocean and climate.",
+    "lines": [
+      {
+        "title": "Science education & modelling",
+        "text": "Models as tools for thinking: how learners build, test and revise explanations of natural systems.",
+        "topic": "modelling"
+      },
+      {
+        "title": "Teaching & learning climate regulation",
+        "text": "My PhD explores how students come to understand planetary climate regulation through modelling approaches.",
+        "topic": "climate"
+      },
+      {
+        "title": "Ocean literacy & environmental education",
+        "text": "Understanding the ocean’s influence on us and our influence on the ocean — and how education can support informed, caring action.",
+        "topic": "ocean-literacy"
+      },
+      {
+        "title": "Educational games in science learning",
+        "text": "Designing and studying games as spaces where scientific ideas become something to play with, discuss and question.",
+        "topic": "educational-games"
+      }
+    ],
+    "selectedTitle": "Selected publications",
+    "allLink": "See all publications",
+    "placeholderNote": "Some entries are placeholders until details are confirmed."
+  },
+  "projects": {
+    "title": "Projects & educational resources",
+    "intro": "Games and materials I design with collaborators — for classrooms, teacher education and public engagement.",
+    "note": "Availability varies: some resources are still in development or can only be shared with permission.",
+    "filterLabel": "Filter projects by type",
+    "filterBy": "Type",
+    "categories": {
+      "all": "All",
+      "tabletop": "Tabletop games",
+      "cards": "Card games",
+      "other": "Not yet classified"
+    },
+    "audience": "Audience",
+    "role": "My role",
+    "team": "With",
+    "view": "View project",
+    "soon": "Details coming soon",
+    "status": {
+      "in-development": "In development",
+      "available": "Available",
+      "completed": "Completed",
+      "to-confirm": "Details to confirm"
+    },
+    "availability": {
+      "not-downloadable": "Not available for download",
+      "downloadable": "Free to download",
+      "on-request": "Available on request",
+      "to-confirm": "Availability to be confirmed"
+    }
+  },
+  "teaching": {
+    "title": "Educating the educators.",
+    "intro": "At Escuela de Magisterio Virgen de Europa (University of Cádiz), I work in teacher education — bringing science, sustainability and creative approaches into how future teachers learn to teach."
+  },
+  "contact": {
+    "title": "Let’s explore together.",
+    "text": "Whether you research, teach, or work in ocean literacy and environmental education, I’d be glad to talk about ideas and possible collaborations.",
+    "btn": "Connect on LinkedIn",
+    "linkedinMissing": "[LinkedIn profile URL to be confirmed]",
+    "profiles": "Academic profiles",
+    "institutionalPage": "Institutional page"
+  },
+  "footer": {
+    "langs": "Available in English and Spanish",
+    "back": "Back to the surface"
+  },
+  "pub": {
+    "types": {
+      "journal-article": "Journal article",
+      "book-chapter": "Book chapter",
+      "book": "Book",
+      "conference": "Conference paper",
+      "report": "Report",
+      "thesis": "Thesis",
+      "outreach": "Outreach"
+    },
+    "status": {
+      "published": "Published",
+      "in-press": "In press",
+      "under-review": "Under review",
+      "to-confirm": "Status to confirm"
+    },
+    "doi": "DOI",
+    "pdf": "PDF",
+    "link": "Link",
+    "details": "Details",
+    "copy": "Copy citation",
+    "copied": "Citation copied",
+    "openAccess": "Open access",
+    "inShort": "In short",
+    "figure": "Key figure",
+    "citation": "How to cite",
+    "relatedProjects": "Related projects",
+    "topics": "Topics",
+    "allTitle": "Publications",
+    "allIntro": "Articles, chapters and conference contributions on science education, ocean literacy and educational games. Filter by topic, type, year or project.",
+    "search": "Search",
+    "searchPlaceholder": "Title, author, journal…",
+    "filterYear": "Year",
+    "filterType": "Type",
+    "filterTopic": "Topic",
+    "filterProject": "Project",
+    "any": "Any",
+    "clear": "Clear filters",
+    "count": "{n} publications",
+    "countOne": "1 publication",
+    "none": "No publications match these filters.",
+    "yearUnknown": "Year to confirm",
+    "backToAll": "All publications",
+    "notFound": "This publication could not be found."
+  },
+  "projectPage": {
+    "crumbLabel": "Breadcrumb",
+    "whatItIs": "What it is",
+    "purpose": "Educational purpose",
+    "gallery": "Gallery",
+    "credits": "Credits",
+    "facts": "At a glance",
+    "format": "Format",
+    "status": "Status",
+    "availability": "Availability",
+    "dlUnavailable": "Download unavailable",
+    "dlNote": "This resource is not currently available for download. Use and distribution are subject to the authors’ permission.",
+    "download": "Download",
+    "ask": "Ask about this project on LinkedIn",
+    "all": "All projects",
+    "next": "Next project",
+    "relatedPubs": "Related publications",
+    "notFound": "This project could not be found.",
+    "noPage": "A full page for this project is coming soon."
+  },
+  "noscript": "This site needs JavaScript to show its content.",
+  "notFound": {
+    "title": "Lost at sea",
+    "text": "This page doesn’t exist, or it has moved."
+  }
+}

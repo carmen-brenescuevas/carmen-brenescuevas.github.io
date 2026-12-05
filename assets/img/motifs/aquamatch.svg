@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" aria-hidden="true">
+  <g transform="rotate(-8 69 74)">
+    <rect x="34" y="22" width="70" height="104" rx="10" fill="#FBF7EF" stroke="#0E4F5E" stroke-width="3"/>
+    <path d="M50 78c6-6 12-6 18 0s12 6 18 0" fill="none" stroke="#E2704F" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g class="m-move" transform="rotate(7 135 74)">
+    <rect x="100" y="22" width="70" height="104" rx="10" fill="#FBF7EF" stroke="#0E4F5E" stroke-width="3"/>
+    <path d="M116 78c6-6 12-6 18 0s12 6 18 0" fill="none" stroke="#E2704F" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

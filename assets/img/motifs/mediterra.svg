@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" aria-hidden="true">
+  <path d="M30 85c18-20 30-6 44-16s16-30 36-28 22 18 40 16 22 14 22 26-20 18-34 20-26 18-48 16-30-12-44-10-26-6-16-24z" fill="#0E4F5E"/>
+  <g fill="#F2D3BF">
+    <circle class="m-pulse" cx="68" cy="81" r="4"/>
+    <circle class="m-pulse" cx="112" cy="63" r="4" style="animation-delay:-.8s"/>
+    <circle class="m-pulse" cx="144" cy="85" r="4" style="animation-delay:-1.6s"/>
+  </g>
+  <path d="M68 81 112 63 144 85" fill="none" stroke="#F2D3BF" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path class="m-float" d="M150 34l6 10h-12z" fill="#E2704F"/>
+</svg>

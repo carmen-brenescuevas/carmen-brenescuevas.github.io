@@ -1,0 +1,75 @@
+[
+  {
+    "id": "marine-sciences",
+    "track": "main",
+    "kind": "education",
+    "period": "[Years]",
+    "title": { "en": "Degree in Marine Sciences", "es": "Grado en Ciencias del Mar" },
+    "detail": { "en": "[University]", "es": "[Universidad]" },
+    "confirmed": false
+  },
+  {
+    "id": "industry-chapter",
+    "track": "side",
+    "kind": "work",
+    "period": "[Years]",
+    "title": { "en": "Health bioengineering & the pharmaceutical industry", "es": "Bioingeniería de la salud e industria farmacéutica" },
+    "detail": {
+      "en": "Master’s in Health Bioengineering, followed by [number] years in the pharmaceutical industry before returning to education.",
+      "es": "Máster en Bioingeniería de la Salud y [número] años en la industria farmacéutica antes de volver a la educación."
+    },
+    "confirmed": false
+  },
+  {
+    "id": "ceimar",
+    "track": "side",
+    "kind": "work",
+    "period": "[Years]",
+    "title": { "en": "CEIMAR — International Campus of Excellence of the Sea", "es": "CEIMAR — Campus de Excelencia Internacional del Mar" },
+    "detail": { "en": "[Role — to be confirmed]", "es": "[Puesto — por confirmar]" },
+    "confirmed": false
+  },
+  {
+    "id": "teacher-training-master",
+    "track": "main",
+    "kind": "education",
+    "milestone": true,
+    "period": "[Year]",
+    "title": { "en": "Master’s in Secondary Teacher Training", "es": "Máster en Profesorado de Educación Secundaria" },
+    "detail": { "en": "The return to education and the start of an academic career. [University]", "es": "La vuelta a la educación y el inicio de la carrera académica. [Universidad]" },
+    "confirmed": false
+  },
+  {
+    "id": "environmental-education-master",
+    "track": "main",
+    "kind": "education",
+    "period": "[Year]",
+    "title": { "en": "Master’s in Environmental Education for Sustainability", "es": "Máster en Educación Ambiental para la Sostenibilidad" },
+    "detail": { "en": "[Official title, university]", "es": "[Título oficial, universidad]" },
+    "confirmed": false
+  },
+  {
+    "id": "phd",
+    "track": "main",
+    "kind": "research",
+    "period": "[Year]–",
+    "title": { "en": "PhD researcher", "es": "Investigadora predoctoral" },
+    "detail": {
+      "en": "Teaching and learning of planetary climate regulation through modelling approaches · [Doctoral programme, university]",
+      "es": "La enseñanza y el aprendizaje de la regulación climática planetaria mediante la modelización · [Programa de doctorado, universidad]"
+    },
+    "confirmed": false
+  },
+  {
+    "id": "lecturer",
+    "track": "main",
+    "kind": "teaching",
+    "period": "[Year]–",
+    "title": { "en": "University lecturer", "es": "Profesora universitaria" },
+    "detail": {
+      "en": "Escuela de Magisterio Virgen de Europa, an affiliated centre of the University of Cádiz · [Position title]",
+      "es": "Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz · [Categoría]"
+    },
+    "confirmed": false
+  }
+]

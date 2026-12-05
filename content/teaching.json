@@ -1,0 +1,26 @@
+[
+  {
+    "id": "courses",
+    "title": { "en": "University courses", "es": "Asignaturas universitarias" },
+    "items": [
+      { "en": "[Course name, degree — to be confirmed]", "es": "[Asignatura, titulación — por confirmar]" },
+      { "en": "[Course name, degree — to be confirmed]", "es": "[Asignatura, titulación — por confirmar]" }
+    ]
+  },
+  {
+    "id": "workshops",
+    "title": { "en": "Workshops & teacher training", "es": "Talleres y formación docente" },
+    "items": [
+      { "en": "[Workshop title, venue, year]", "es": "[Título del taller, lugar, año]" },
+      { "en": "[Training session, institution, year]", "es": "[Sesión formativa, institución, año]" }
+    ]
+  },
+  {
+    "id": "practice",
+    "title": { "en": "Educational practice", "es": "Práctica educativa" },
+    "items": [
+      { "en": "[Example of classroom practice with a game or model]", "es": "[Ejemplo de práctica de aula con un juego o un modelo]" },
+      { "en": "[Final-degree project (TFG) supervision — to be confirmed]", "es": "[Tutorización de Trabajos Fin de Grado — por confirmar]" }
+    ]
+  }
+]
