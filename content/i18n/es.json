@@ -1,7 +1,7 @@
 {
   "meta": {
     "homeTitle": "Carmen Brenes-Cuevas — Océano, ciencia y educación",
-    "homeDescription": "Carmen Brenes-Cuevas, profesora universitaria e investigadora en Cádiz: educación marina y ambiental, educación científica y juegos educativos.",
+    "homeDescription": "Carmen Brenes-Cuevas, profesora e investigadora. Educación científica, cultura oceánica, regulación del clima y juegos para el aula.",
     "projectTitle": "Proyecto",
     "publicationsTitle": "Publicaciones",
     "publicationTitle": "Publicación"
@@ -9,7 +9,6 @@
   "skip": "Saltar al contenido",
   "navLabel": "Principal",
   "menu": "Menú",
-  "menuClose": "Cerrar menú",
   "langLabel": "Idioma",
   "tbc": "[por confirmar]",
   "nav": {
@@ -69,11 +68,12 @@
   "hero": {
     "kicker": "0 m · Orilla",
     "tagline": "Hola, soy Carmen.",
-    "intro": "Soy profesora universitaria, educadora ambiental e investigadora. Estudié Ciencias del Mar y me gusta llevar el océano al aula para entender mejor cómo funciona y cómo podemos cuidarlo.",
-    "support": "Aquí comparto lo que voy aprendiendo en mi investigación y los juegos y materiales que creo con otros equipos para enseñar ciencias.",
+    "intro": "Soy profesora universitaria. Formo a futuros docentes e investigo cómo aprendemos sobre el océano y el clima. Con otros equipos diseño juegos y actividades para llevar estos temas al aula.",
+    "support": "Aquí comparto mis investigaciones y los recursos que desarrollamos para enseñar ciencias.",
     "cta1": "Explorar proyectos",
     "cta2": "Descubrir mi investigación",
-    "featured": "Proyectos destacados"
+    "featured": "Proyectos destacados",
+    "mobileFeatured": "Proyecto destacado"
   },
   "currents": {
     "title": "Tres corrientes en mi trabajo",
@@ -138,7 +138,14 @@
     ],
     "selectedTitle": "Publicaciones seleccionadas",
     "allLink": "Ver todas las publicaciones",
-    "placeholderNote": "Algunas entradas son provisionales hasta confirmar sus datos."
+    "placeholderNote": "Algunas entradas son provisionales hasta confirmar sus datos.",
+    "thesis": {
+      "label": "Mi tesis doctoral",
+      "title": "La enseñanza de la regulación del clima del planeta a través de enfoques de modelización",
+      "methods": "Diseño y reviso actividades con alumnado de Bachillerato. Usamos esquemas, analogías y experimentos mentales para hacer visibles sus ideas. Me apoyo en cuestionarios, portafolios de grupo y observaciones de aula para seguir cómo cambian sus explicaciones.",
+      "publication": "Además del trabajo en el aula, analizamos 39 libros de texto de ESO y Bachillerato. Vimos que prestaban poca atención a la circulación global oceánica y que rara vez explicaban cómo se relacionan los procesos que regulan el clima.",
+      "link": "Leer el estudio sobre los libros de texto"
+    }
   },
   "projects": {
     "title": "Proyectos y recursos educativos",

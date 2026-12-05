@@ -1,7 +1,7 @@
 {
   "meta": {
     "homeTitle": "Carmen Brenes-Cuevas — Ocean, science & education",
-    "homeDescription": "Carmen Brenes-Cuevas, university lecturer and researcher in Cádiz: marine and environmental education, science education, and educational games.",
+    "homeDescription": "Carmen Brenes-Cuevas, lecturer and researcher in science education, ocean literacy, climate regulation and classroom games.",
     "projectTitle": "Project",
     "publicationsTitle": "Publications",
     "publicationTitle": "Publication"
@@ -9,7 +9,6 @@
   "skip": "Skip to content",
   "navLabel": "Main",
   "menu": "Menu",
-  "menuClose": "Close menu",
   "langLabel": "Language",
   "tbc": "[to be confirmed]",
   "nav": {
@@ -69,11 +68,12 @@
   "hero": {
     "kicker": "0 m · Shoreline",
     "tagline": "Hi, I’m Carmen.",
-    "intro": "I’m a university lecturer, environmental educator and researcher. I studied Marine Sciences, and I love bringing the ocean into the classroom to explore how it works and how we can look after it.",
-    "support": "Here I share what I’m learning through my research and the games and materials I create with others to teach science.",
+    "intro": "I’m a university lecturer. I train future teachers and study how we learn about the ocean and the climate. I work with other teams to bring these topics to the classroom through games and activities.",
+    "support": "Here I share my research and the resources we develop for teaching science.",
     "cta1": "Explore projects",
     "cta2": "Discover my research",
-    "featured": "Featured projects"
+    "featured": "Featured projects",
+    "mobileFeatured": "Featured project"
   },
   "currents": {
     "title": "Three currents in my work",
@@ -138,7 +138,14 @@
     ],
     "selectedTitle": "Selected publications",
     "allLink": "See all publications",
-    "placeholderNote": "Some entries are placeholders until details are confirmed."
+    "placeholderNote": "Some entries are placeholders until details are confirmed.",
+    "thesis": {
+      "label": "My PhD research",
+      "title": "Teaching planetary climate regulation through modelling",
+      "methods": "I design and refine classroom activities with Bachillerato students. We use diagrams, analogies and thought experiments to make their ideas visible. I use questionnaires, group portfolios and classroom observations to follow how their explanations change.",
+      "publication": "Alongside the classroom work, we analysed 39 ESO and Bachillerato textbooks. We found that global ocean circulation received little attention and that links between the processes were rarely made explicit.",
+      "link": "Read the textbook study"
+    }
   },
   "projects": {
     "title": "Projects & educational resources",

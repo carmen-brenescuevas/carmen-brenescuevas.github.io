@@ -45,8 +45,8 @@ const ICON = {
   up: '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   lock: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4.5 6V4.5a2.5 2.5 0 0 1 5 0V6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
   a11y: '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="6.8" r="1.7" fill="currentColor"/><path d="M6.5 9.5l5.5 1.1 5.5-1.1M12 10.6v4M12 14.6l-2.6 4.6M12 14.6l2.6 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  menu: '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15c3-2 5-2 8 0s5 2 8 0" fill="none" stroke="#0E2A36" stroke-width="2" stroke-linecap="round"/></svg>',
-  close: '<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" stroke="#0E2A36" stroke-width="2" stroke-linecap="round"/></svg>',
+  menu: '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15c3-2 5-2 8 0s5 2 8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  close: '<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   logo: '<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0E2A36"/><path d="M5 19c3-3 5-3 8 0s5 3 8 0 5-3 8 0" fill="none" stroke="#9ED8CB" stroke-width="2" stroke-linecap="round"/><path d="M8 13c2.5-2 4.5-2 7 0" fill="none" stroke="#E2704F" stroke-width="2" stroke-linecap="round"/></svg>',
   linkedin: '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#071A24"/><path d="M7 10v7M7 7v.1M11 17v-7M11 13c0-2 1.2-3 2.8-3S17 11 17 13v4" stroke="#F6A487" stroke-width="2" stroke-linecap="round" fill="none"/></svg>'
 };
@@ -133,7 +133,7 @@ function renderHeader() {
   const site = state.data.site;
   h.innerHTML = `
   <div class="wrap bar">
-    <a class="brand" href="index.html">${ICON.logo}<span><span class="full">${esc(site.name)}</span><span class="short">${esc(site.shortName || site.name)}</span></span></a>
+    <a class="brand" href="index.html" aria-label="${esc(site.name)}">${ICON.logo}<span><span class="full">${esc(site.name)}</span><span class="short">${esc(site.shortName || site.name)}</span></span></a>
     <nav class="nav-links" aria-label="${esc(T('navLabel'))}">${navLinks()}</nav>
     <div class="header-tools">
       <button type="button" class="icon-btn" id="a11y-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="a11y-panel" aria-label="${esc(T('a11y.btn'))}">${ICON.a11y}<span class="dot" aria-hidden="true"></span></button>
@@ -141,7 +141,7 @@ function renderHeader() {
         <button type="button" lang="en" data-lang="en" aria-pressed="${state.lang === 'en'}">EN</button>
         <button type="button" lang="es" data-lang="es" aria-pressed="${state.lang === 'es'}">ES</button>
       </div>
-      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="${esc(T('menu'))}">${ICON.menu}</button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="${esc(T('menu'))}"><span class="menu-icon" aria-hidden="true">${ICON.menu}</span><span>${esc(T('menu'))}</span></button>
     </div>
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="${esc(T('navLabel'))}">${navLinks()}</nav>
@@ -164,13 +164,21 @@ function renderHeader() {
 
   const menuBtn = h.querySelector('#menu-btn');
   const mobile = h.querySelector('#mobile-nav');
-  menuBtn.addEventListener('click', () => {
-    const open = !mobile.classList.contains('open');
+  const setMenu = (open) => {
     mobile.classList.toggle('open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
-    menuBtn.setAttribute('aria-label', open ? T('menuClose') : T('menu'));
-  });
-  mobile.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => { mobile.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }));
+    menuBtn.querySelector('.menu-icon').innerHTML = open ? ICON.close : ICON.menu;
+  };
+  menuBtn.addEventListener('click', () => setMenu(!mobile.classList.contains('open')));
+  mobile.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  const closeMenuOnEscape = (event) => {
+    if (event.key === 'Escape' && mobile.classList.contains('open')) {
+      setMenu(false);
+      menuBtn.focus();
+    }
+  };
+  menuBtn.addEventListener('keydown', closeMenuOnEscape);
+  mobile.addEventListener('keydown', closeMenuOnEscape);
 
   const btn = h.querySelector('#a11y-btn');
   const panel = h.querySelector('#a11y-panel');
@@ -275,6 +283,13 @@ function renderHome() {
   // featured fan
   const featured = projectsSorted().filter((p) => p.featured).slice(0, 3);
   document.getElementById('fan').innerHTML = featured.map((p) => `<a class="fan-card" href="${projectHref(p)}"><div class="art" style="background:${esc(p.tint)}"><div class="motif" data-motif="${esc(p.motif || '')}"></div></div><div class="txt"><span class="name">${esc(p.name)}</span><span class="sub">${esc(L(p.tagline))}</span></div></a>`).join('');
+
+  const mobileFeatured = document.getElementById('mobile-featured');
+  if (mobileFeatured && featured.length) {
+    mobileFeatured.href = projectHref(featured[0]);
+    mobileFeatured.textContent = T('hero.mobileFeatured') + ': ' + featured[0].name;
+    mobileFeatured.hidden = false;
+  }
 
   // currents
   document.getElementById('currents').innerHTML = T('currents.items').map((c) => `<a class="current" href="${esc(c.href)}"><span class="num">${esc(c.num)}</span><span class="title">${esc(c.title)}</span><span class="text">${esc(c.text)}</span><span class="go">${esc(c.link)}${ICON.arrow}</span></a>`).join('');
