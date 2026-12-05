@@ -3,73 +3,136 @@
     "id": "marine-sciences",
     "track": "main",
     "kind": "education",
-    "period": "[Years]",
-    "title": { "en": "Degree in Marine Sciences", "es": "Grado en Ciencias del Mar" },
-    "detail": { "en": "[University]", "es": "[Universidad]" },
-    "confirmed": false
+    "period": "2011–2016",
+    "title": {
+      "en": "Degree in Marine Sciences",
+      "es": "Grado en Ciencias del Mar"
+    },
+    "detail": {
+      "en": "Universidad de Cádiz.",
+      "es": "Universidad de Cádiz."
+    },
+    "confirmed": true
   },
   {
     "id": "industry-chapter",
     "track": "side",
     "kind": "work",
-    "period": "[Years]",
-    "title": { "en": "Health bioengineering & the pharmaceutical industry", "es": "Bioingeniería de la salud e industria farmacéutica" },
-    "detail": {
-      "en": "Master’s in Health Bioengineering, followed by [number] years in the pharmaceutical industry before returning to education.",
-      "es": "Máster en Bioingeniería de la Salud y [número] años en la industria farmacéutica antes de volver a la educación."
+    "period": "2016–2022",
+    "title": {
+      "en": "Health biotechnology and pharmaceutical industry",
+      "es": "Biotecnología de la salud e industria farmacéutica"
     },
-    "confirmed": false
-  },
-  {
-    "id": "ceimar",
-    "track": "side",
-    "kind": "work",
-    "period": "[Years]",
-    "title": { "en": "CEIMAR — International Campus of Excellence of the Sea", "es": "CEIMAR — Campus de Excelencia Internacional del Mar" },
-    "detail": { "en": "[Role — to be confirmed]", "es": "[Puesto — por confirmar]" },
-    "confirmed": false
+    "detail": {
+      "en": "Postgraduate training in health biotechnology and work in pharmacovigilance and project management.",
+      "es": "Formación de posgrado en biotecnología de la salud y trabajo en farmacovigilancia y gestión de proyectos."
+    },
+    "confirmed": true
   },
   {
     "id": "teacher-training-master",
     "track": "main",
     "kind": "education",
     "milestone": true,
-    "period": "[Year]",
-    "title": { "en": "Master’s in Secondary Teacher Training", "es": "Máster en Profesorado de Educación Secundaria" },
-    "detail": { "en": "The return to education and the start of an academic career. [University]", "es": "La vuelta a la educación y el inicio de la carrera académica. [Universidad]" },
-    "confirmed": false
+    "period": "2022–2023",
+    "title": {
+      "en": "Master’s in Secondary Teacher Training",
+      "es": "Máster en Profesorado de Educación Secundaria"
+    },
+    "detail": {
+      "en": "Biology and Geology specialism at Universidad de Cádiz.",
+      "es": "Especialidad de Biología y Geología, Universidad de Cádiz."
+    },
+    "confirmed": true
   },
   {
     "id": "environmental-education-master",
     "track": "main",
     "kind": "education",
-    "period": "[Year]",
-    "title": { "en": "Master’s in Environmental Education for Sustainability", "es": "Máster en Educación Ambiental para la Sostenibilidad" },
-    "detail": { "en": "[Official title, university]", "es": "[Título oficial, universidad]" },
-    "confirmed": false
+    "period": "2024–2025",
+    "title": {
+      "en": "Master’s in Environmental Education for Sustainable Development",
+      "es": "Máster Universitario en Educación Ambiental para el Desarrollo Sostenible"
+    },
+    "detail": {
+      "en": "Universidad Internacional de La Rioja.",
+      "es": "Universidad Internacional de La Rioja."
+    },
+    "confirmed": true
   },
   {
     "id": "phd",
     "track": "main",
     "kind": "research",
-    "period": "[Year]–",
-    "title": { "en": "PhD researcher", "es": "Investigadora predoctoral" },
-    "detail": {
-      "en": "Teaching and learning of planetary climate regulation through modelling approaches · [Doctoral programme, university]",
-      "es": "La enseñanza y el aprendizaje de la regulación climática planetaria mediante la modelización · [Programa de doctorado, universidad]"
+    "period": "2024–",
+    "title": {
+      "en": "PhD researcher",
+      "es": "Investigadora predoctoral"
     },
-    "confirmed": false
+    "detail": {
+      "en": "Universidad de Cádiz. Research on teaching planetary climate regulation through modelling.",
+      "es": "Universidad de Cádiz. Investigación sobre la enseñanza de la regulación del clima del planeta mediante la modelización."
+    },
+    "confirmed": true
+  },
+  {
+    "id": "ceimar",
+    "track": "side",
+    "kind": "work",
+    "period": "2025–2026",
+    "title": {
+      "en": "CEIMAR — International Campus of Excellence of the Sea",
+      "es": "CEIMAR — Campus de Excelencia Internacional del Mar"
+    },
+    "detail": {
+      "en": "Technical coordination and marine environmental education in ThinkInAzul Andalucía, Fundación CEIMAR.",
+      "es": "Coordinación técnica y educación ambiental marina en ThinkInAzul Andalucía, Fundación CEIMAR."
+    },
+    "confirmed": true
   },
   {
     "id": "lecturer",
     "track": "main",
     "kind": "teaching",
-    "period": "[Year]–",
-    "title": { "en": "University lecturer", "es": "Profesora universitaria" },
-    "detail": {
-      "en": "Escuela de Magisterio Virgen de Europa, an affiliated centre of the University of Cádiz · [Position title]",
-      "es": "Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz · [Categoría]"
+    "period": "2026–",
+    "title": {
+      "en": "University lecturer",
+      "es": "Profesora universitaria"
     },
-    "confirmed": false
+    "detail": {
+      "en": "Teacher education at Escuela de Magisterio Virgen de Europa, affiliated with Universidad de Cádiz.",
+      "es": "Formación del profesorado en la Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz."
+    },
+    "confirmed": true
+  },
+  {
+    "id": "oyster",
+    "track": "side",
+    "kind": "work",
+    "period": "2026–",
+    "title": {
+      "en": "OYSTER · EuroMarine",
+      "es": "OYSTER · EuroMarine"
+    },
+    "detail": {
+      "en": "CEI·MAR representative in EuroMarine’s early-career network.",
+      "es": "Representante de CEI·MAR en la red de personal investigador joven de EuroMarine."
+    },
+    "confirmed": true
+  },
+  {
+    "id": "nmea",
+    "track": "side",
+    "kind": "work",
+    "period": "2026–",
+    "title": {
+      "en": "National Marine Educators Association",
+      "es": "National Marine Educators Association"
+    },
+    "detail": {
+      "en": "Board member and co-chair of the International Committee.",
+      "es": "Miembro de la Junta Directiva y copresidenta del Comité Internacional."
+    },
+    "confirmed": true
   }
 ]

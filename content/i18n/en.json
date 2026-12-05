@@ -103,14 +103,16 @@
   },
   "about": {
     "title": "From marine science to science education.",
-    "p1": "I trained in Marine Sciences and my path took a few turns — including a chapter in health bioengineering and the pharmaceutical industry — before I returned to education. Today I work in teacher education and research how people learn about the systems that keep our planet’s climate in balance.",
-    "p2": "I’m interested in ocean literacy, environmental and science education, and creative ways of learning — games, models and hands-on resources that invite curiosity and conversation.",
+    "p1": "I studied Marine Sciences at the Universidad de Cádiz. After a period in health biotechnology and the pharmaceutical industry, I trained as a secondary school teacher and specialised in environmental education. I now teach future teachers and research how students learn to explain the Earth’s climate.",
+    "p2": "I work with other educators and researchers to turn questions about the ocean into activities for the classroom. We design games, models and teaching sequences that give learners something to observe, explain and discuss.",
     "portraitPlaceholder": "[Portrait photo]",
     "networksTitle": "Networks & collaborations",
     "networks": [
-      "[Research group — to be confirmed]",
-      "[Ocean literacy network — to be confirmed]",
-      "[Partner institution — to be confirmed]"
+      "HUM-462 · Desarrollo Profesional del Docente (Universidad de Cádiz)",
+      "CEI·MAR and ThinkInAzul Andalucía",
+      "OYSTER · EuroMarine",
+      "National Marine Educators Association (NMEA)",
+      "REEDUCAMAR · mailing list"
     ],
     "logTitle": "Logbook",
     "earlierPath": "Another current",
@@ -118,7 +120,7 @@
   },
   "research": {
     "title": "How do we learn about a planet in balance?",
-    "intro": "My research sits where science education meets the Earth system: how learners model, question and come to understand the processes that shape our ocean and climate.",
+    "intro": "My doctoral research at the Universidad de Cádiz asks how students build and revise explanations of planetary climate regulation. I focus on how they connect global ocean circulation, atmospheric circulation and the greenhouse effect in a single model.",
     "lines": [
       {
         "title": "Science education & modelling",
@@ -155,7 +157,7 @@
       "all": "All",
       "tabletop": "Tabletop games",
       "cards": "Card games",
-      "other": "Not yet classified"
+      "other": "Other resources"
     },
     "audience": "Audience",
     "role": "My role",
@@ -177,7 +179,7 @@
   },
   "teaching": {
     "title": "Educating the educators.",
-    "intro": "At Escuela de Magisterio Virgen de Europa (University of Cádiz), I work in teacher education — bringing science, sustainability and creative approaches into how future teachers learn to teach."
+    "intro": "I teach future educators at Escuela de Magisterio Virgen de Europa, an affiliated centre of the Universidad de Cádiz. In my classes, examples from marine science help students connect mathematical ideas with familiar problems and design activities they can use in their own classrooms."
   },
   "contact": {
     "title": "Let’s explore together.",
@@ -185,7 +187,7 @@
     "btn": "Connect on LinkedIn",
     "linkedinMissing": "[LinkedIn profile URL to be confirmed]",
     "profiles": "Academic profiles",
-    "institutionalPage": "Institutional page"
+    "institutionalPage": "HUM-462 research group"
   },
   "footer": {
     "langs": "Available in English and Spanish",

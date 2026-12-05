@@ -1,26 +1,57 @@
 [
   {
     "id": "courses",
-    "title": { "en": "University courses", "es": "Asignaturas universitarias" },
+    "title": {
+      "en": "University courses",
+      "es": "Asignaturas universitarias"
+    },
     "items": [
-      { "en": "[Course name, degree — to be confirmed]", "es": "[Asignatura, titulación — por confirmar]" },
-      { "en": "[Course name, degree — to be confirmed]", "es": "[Asignatura, titulación — por confirmar]" }
+      {
+        "en": "Conocimiento Matemático and Didáctica de las Matemáticas, teacher education at Escuela de Magisterio Virgen de Europa.",
+        "es": "Conocimiento Matemático y Didáctica de las Matemáticas, en la Escuela de Magisterio Virgen de Europa."
+      },
+      {
+        "en": "Environmental education and game-based learning sessions in the Grado en Educación Infantil, Universidad de Cádiz (2025).",
+        "es": "Sesiones de educación ambiental y aprendizaje basado en juegos en el Grado en Educación Infantil, Universidad de Cádiz (2025)."
+      }
     ]
   },
   {
     "id": "workshops",
-    "title": { "en": "Workshops & teacher training", "es": "Talleres y formación docente" },
+    "title": {
+      "en": "Workshops & teacher training",
+      "es": "Talleres y formación docente"
+    },
     "items": [
-      { "en": "[Workshop title, venue, year]", "es": "[Título del taller, lugar, año]" },
-      { "en": "[Training session, institution, year]", "es": "[Sesión formativa, institución, año]" }
+      {
+        "en": "Sailing Together: Designing Impactful Marine Education for Ocean Conservation. Summer school, Universidad de Cádiz (2026).",
+        "es": "Sailing Together: Designing Impactful Marine Education for Ocean Conservation. Escuela de verano, Universidad de Cádiz (2026)."
+      },
+      {
+        "en": "Transformando la Ciencia en Impacto. Environmental education and gamification module, Universidad de Cádiz (2025).",
+        "es": "Transformando la Ciencia en Impacto. Módulo de educación ambiental y gamificación, Universidad de Cádiz (2025)."
+      },
+      {
+        "en": "REDES workshop with future Biology and Geology teachers in the MAES (2026).",
+        "es": "Taller REDES con profesorado de Biología y Geología en formación en el MAES (2026)."
+      }
     ]
   },
   {
     "id": "practice",
-    "title": { "en": "Educational practice", "es": "Práctica educativa" },
+    "title": {
+      "en": "Educational practice",
+      "es": "Práctica educativa"
+    },
     "items": [
-      { "en": "[Example of classroom practice with a game or model]", "es": "[Ejemplo de práctica de aula con un juego o un modelo]" },
-      { "en": "[Final-degree project (TFG) supervision — to be confirmed]", "es": "[Tutorización de Trabajos Fin de Grado — por confirmar]" }
+      {
+        "en": "Using marine food webs to practise counting, comparing quantities and discussing balance with future teachers.",
+        "es": "Redes tróficas marinas para trabajar el conteo, la comparación de cantidades y el equilibrio con futuros docentes."
+      },
+      {
+        "en": "Designing lessons with games, models and structured reflection so that future teachers can adapt them.",
+        "es": "Diseño de secuencias con juegos, modelos y reflexión guiada para que el futuro profesorado pueda adaptarlas."
+      }
     ]
   }
 ]

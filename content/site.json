@@ -3,17 +3,20 @@
   "shortName": "C. Brenes-Cuevas",
   "defaultLang": "en",
   "copyrightYear": 2026,
-  "location": { "en": "Based in Cádiz, Spain", "es": "Desde Cádiz, España" },
+  "location": {
+    "en": "Based in Cádiz, Spain",
+    "es": "Desde Cádiz, España"
+  },
   "institution": {
     "en": "Escuela de Magisterio Virgen de Europa, an affiliated centre of the University of Cádiz",
     "es": "Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz"
   },
   "links": {
-    "linkedin": "",
-    "orcid": "",
-    "googleScholar": "",
-    "researchGate": "",
-    "institutionalPage": ""
+    "linkedin": "https://www.linkedin.com/in/maria-del-carmen-brenes-cuevas-69b507155/",
+    "orcid": "https://orcid.org/0000-0002-3605-9632",
+    "googleScholar": "https://scholar.google.com/citations?user=kU-vZVMAAAAJ&hl=es",
+    "researchGate": "https://www.researchgate.net/profile/Carmen-Brenes-Cuevas",
+    "institutionalPage": "https://hum462.uca.es/miembros/"
   },
   "portrait": {
     "src": "",

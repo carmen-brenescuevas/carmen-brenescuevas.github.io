@@ -103,14 +103,16 @@
   },
   "about": {
     "title": "De las ciencias del mar a la educación científica.",
-    "p1": "Me formé en Ciencias del Mar y mi camino dio algunas vueltas —entre ellas, una etapa en bioingeniería de la salud y en la industria farmacéutica— antes de volver a la educación. Hoy trabajo en la formación del profesorado e investigo cómo aprendemos sobre los sistemas que mantienen el clima del planeta en equilibrio.",
-    "p2": "Me interesan la cultura oceánica, la educación ambiental y científica, y las formas creativas de aprender: juegos, modelos y recursos prácticos que despiertan la curiosidad y la conversación.",
+    "p1": "Estudié Ciencias del Mar en la Universidad de Cádiz. Tras una etapa en biotecnología de la salud y en la industria farmacéutica, me formé como profesora de Secundaria y me especialicé en educación ambiental. Ahora formo a futuros docentes e investigo cómo aprende el alumnado a explicar el clima del planeta.",
+    "p2": "Trabajo con docentes e investigadores para convertir preguntas sobre el océano en actividades de aula. Diseñamos juegos, modelos y secuencias didácticas que invitan al alumnado a observar, explicar y debatir.",
     "portraitPlaceholder": "[Fotografía]",
     "networksTitle": "Redes y colaboraciones",
     "networks": [
-      "[Grupo de investigación — por confirmar]",
-      "[Red de cultura oceánica — por confirmar]",
-      "[Institución colaboradora — por confirmar]"
+      "HUM-462 · Desarrollo Profesional del Docente (Universidad de Cádiz)",
+      "CEI·MAR y ThinkInAzul Andalucía",
+      "OYSTER · EuroMarine",
+      "National Marine Educators Association (NMEA)",
+      "REEDUCAMAR · lista de distribución"
     ],
     "logTitle": "Cuaderno de bitácora",
     "earlierPath": "Otra corriente",
@@ -118,7 +120,7 @@
   },
   "research": {
     "title": "¿Cómo aprendemos sobre un planeta en equilibrio?",
-    "intro": "Mi investigación se sitúa donde la educación científica se encuentra con el sistema Tierra: cómo el alumnado modeliza, cuestiona y llega a comprender los procesos que dan forma a nuestro océano y nuestro clima.",
+    "intro": "En mi tesis doctoral en la Universidad de Cádiz estudio cómo el alumnado construye y revisa sus explicaciones sobre la regulación del clima. Me interesa cómo conecta la circulación global oceánica, la circulación atmosférica y el efecto invernadero en un mismo modelo.",
     "lines": [
       {
         "title": "Educación científica y modelización",
@@ -155,7 +157,7 @@
       "all": "Todos",
       "tabletop": "Juegos de mesa",
       "cards": "Juegos de cartas",
-      "other": "Por clasificar"
+      "other": "Otros recursos"
     },
     "audience": "Público",
     "role": "Mi papel",
@@ -177,7 +179,7 @@
   },
   "teaching": {
     "title": "Formar a quienes enseñan.",
-    "intro": "En la Escuela de Magisterio Virgen de Europa (Universidad de Cádiz) trabajo en la formación del profesorado, acercando la ciencia, la sostenibilidad y los enfoques creativos a la manera en que los futuros docentes aprenden a enseñar."
+    "intro": "Formo a futuros docentes en la Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz. En mis clases utilizo ejemplos de ciencias marinas para trabajar ideas matemáticas en contexto y diseñar actividades que puedan trasladar a sus propias aulas."
   },
   "contact": {
     "title": "Exploremos juntos.",
@@ -185,7 +187,7 @@
     "btn": "Conectar en LinkedIn",
     "linkedinMissing": "[URL del perfil de LinkedIn por confirmar]",
     "profiles": "Perfiles académicos",
-    "institutionalPage": "Página institucional"
+    "institutionalPage": "Grupo de investigación HUM-462"
   },
   "footer": {
     "langs": "Disponible en inglés y español",
