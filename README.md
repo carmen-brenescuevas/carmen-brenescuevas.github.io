@@ -51,3 +51,4 @@ Para comprobar el contenido: `node scripts/validate.mjs`.
 ## Licencias
 
 Fuentes Fraunces, Instrument Sans y JetBrains Mono bajo SIL Open Font License (ver `assets/fonts/`). Ilustraciones y textos © Carmen Brenes-Cuevas.
+ghg
