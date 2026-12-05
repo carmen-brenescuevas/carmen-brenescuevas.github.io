@@ -279,15 +279,10 @@ function renderHome() {
   // currents
   document.getElementById('currents').innerHTML = T('currents.items').map((c) => `<a class="current" href="${esc(c.href)}"><span class="num">${esc(c.num)}</span><span class="title">${esc(c.title)}</span><span class="text">${esc(c.text)}</span><span class="go">${esc(c.link)}${ICON.arrow}</span></a>`).join('');
 
-  // portrait
   const portrait = document.getElementById('portrait');
-  if (site.portrait && site.portrait.src) {
-    portrait.classList.add('has-img');
-    portrait.innerHTML = `<img src="${esc(site.portrait.src)}" alt="${esc(L(site.portrait.alt))}" width="180" height="220">`;
-  } else {
-    portrait.setAttribute('role', 'img');
-    portrait.setAttribute('aria-label', T('about.portraitPlaceholder'));
-    portrait.innerHTML = `<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="11" fill="none" stroke="#0E4F5E" stroke-width="2"/><path d="M12 56c3-12 11-17 20-17s17 5 20 17" fill="none" stroke="#0E4F5E" stroke-width="2"/></svg>`;
+  if (site.portrait?.src) {
+    portrait.hidden = false;
+    portrait.innerHTML = `<img src="${esc(site.portrait.src)}" alt="${esc(L(site.portrait.alt))}" width="400" height="400" fetchpriority="high">`;
   }
   document.getElementById('networks').innerHTML = (site.networks || []).map(({ label, url }) => {
     return `<li><a class="dashed-pill" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(L(label))}</a></li>`;

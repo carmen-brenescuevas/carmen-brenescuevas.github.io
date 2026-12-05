@@ -64,12 +64,15 @@
   <svg class="splash-b deco" aria-hidden="true" width="60" height="30" viewBox="0 0 60 30"><g class="splash splash2" fill="#FFFFFF"><circle cx="20" cy="22" r="3"/><circle cx="30" cy="12" r="3.5"/><circle cx="40" cy="20" r="2.5"/><circle cx="34" cy="4" r="2"/></g></svg>
 
   <div class="wrap hero-grid">
-    <div class="hero-copy">
+    <div class="hero-heading">
       <p class="depth-label depth-label--coral" data-i18n="hero.kicker">0 m · Shoreline</p>
       <h1>Carmen<br><em>Brenes-Cuevas</em></h1>
-      <p class="tagline" data-i18n="hero.tagline">Connecting ocean, science, and education.</p>
-      <p class="intro" data-i18n="hero.intro">I’m Carmen Brenes-Cuevas, a university lecturer and researcher creating meaningful ways to learn about the ocean, the environment, and our changing planet.</p>
-      <p class="support" data-i18n="hero.support">My work links research, teacher education and hands-on resources — games and materials designed with collaborators for classrooms and beyond.</p>
+    </div>
+    <div class="hero-portrait" id="portrait" hidden></div>
+    <div class="hero-copy">
+      <p class="tagline" data-i18n="hero.tagline">Hi, I’m Carmen.</p>
+      <p class="intro" data-i18n="hero.intro">I’m a university lecturer, environmental educator and researcher. I studied Marine Sciences, and I love bringing the ocean into the classroom to explore how it works and how we can look after it.</p>
+      <p class="support" data-i18n="hero.support">Here I share what I’m learning through my research and the games and materials I create with others to teach science.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#projects"><span data-i18n="hero.cta1">Explore projects</span><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 5l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <a class="btn btn-ghost" href="#research" data-i18n="hero.cta2">Discover my research</a>
@@ -77,7 +80,7 @@
       <p class="loc"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15s5-4.6 5-8.5A5 5 0 0 0 3 6.5C3 10.4 8 15 8 15z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="6.5" r="1.8" fill="currentColor"/></svg><span id="location">Based in Cádiz, Spain</span></p>
     </div>
     <div class="fan-box">
-      <p class="mono-label" style="margin-left:20px" data-i18n="hero.featured">Featured projects</p>
+      <p class="mono-label" data-i18n="hero.featured">Featured projects</p>
       <div class="fan" id="fan"></div>
     </div>
   </div>
@@ -119,14 +122,9 @@
         <aside class="field-note" data-note="shallow"></aside>
         <p class="lead" data-i18n="about.p1"></p>
         <p class="lead" data-i18n="about.p2"></p>
-        <div class="portrait-row">
-          <figure style="margin:0;display:flex;flex-direction:column;gap:8px">
-            <div class="portrait" id="portrait"></div>
-          </figure>
-          <div class="stack" style="gap:10px">
-            <h3 class="mono-label" data-i18n="about.networksTitle">Networks &amp; collaborations</h3>
-            <ul class="pills" id="networks"></ul>
-          </div>
+        <div class="stack" style="gap:10px">
+          <h3 class="mono-label" data-i18n="about.networksTitle">Networks &amp; collaborations</h3>
+          <ul class="pills" id="networks"></ul>
         </div>
       </div>
       <div class="logbook">
