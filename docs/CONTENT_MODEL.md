@@ -61,7 +61,7 @@ These hold interface strings and section copy, in nested keys. **Both files must
 | `whatItIs` | bi: 2–4 sentences |
 | `pieces` | `[{ title: bi, text: bi }]`: components, phases or activities (2–4) |
 | `purpose` | bi: learning goals, curriculum links, how it is used |
-| `gallery` | `[{ src, alt: bi, caption: bi }]`: images in `assets/img/projects/<id>/` |
+| `gallery` | `[{ src, alt: bi, caption: bi, source? }]`. Save images in `assets/img/projects/<id>/`. For reused figures, set `source` to `{ label: bi, url, license, licenseUrl }` and describe any crop in the credit. |
 | `credits` | `[{ role: bi, who: string }]` |
 | `links` | `[{ label: bi, url }]`: external pages, press, institutional news |
 

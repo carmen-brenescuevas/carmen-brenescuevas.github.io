@@ -90,7 +90,22 @@ projects.forEach((p) => {
   if (p.page) {
     ['lede', 'whatItIs', 'purpose'].forEach((k) => bi(p.page[k], `${w}.page.${k}`, { optional: true }));
     (p.page.pieces || []).forEach((x, i) => { bi(x.title, `${w}.page.pieces[${i}].title`); bi(x.text, `${w}.page.pieces[${i}].text`); });
-    (p.page.gallery || []).forEach((g, i) => { fileExists(g.src, `${w}.page.gallery[${i}].src`); bi(g.alt, `${w}.page.gallery[${i}].alt`); bi(g.caption, `${w}.page.gallery[${i}].caption`, { optional: true }); });
+    (p.page.gallery || []).forEach((g, i) => {
+      const field = `${w}.page.gallery[${i}]`;
+      if (!g.src) errors.push(`${field}.src: missing`);
+      fileExists(g.src, `${field}.src`);
+      bi(g.alt, `${field}.alt`);
+      bi(g.caption, `${field}.caption`, { optional: true });
+      if (g.source) {
+        bi(g.source.label, `${field}.source.label`);
+        if (typeof g.source.license !== 'string' || !g.source.license.trim()) errors.push(`${field}.source.license: missing`);
+        for (const key of ['url', 'licenseUrl']) {
+          if (!URL.canParse(g.source[key]) || new URL(g.source[key]).protocol !== 'https:') {
+            errors.push(`${field}.source.${key}: must be an HTTPS URL`);
+          }
+        }
+      }
+    });
     (p.page.credits || []).forEach((c, i) => { bi(c.role, `${w}.page.credits[${i}].role`); if (!c.who) errors.push(`${w}.page.credits[${i}].who: missing`); });
     (p.page.links || []).forEach((l, i) => { bi(l.label, `${w}.page.links[${i}].label`); if (!l.url) errors.push(`${w}.page.links[${i}].url: missing`); });
   }

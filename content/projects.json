@@ -197,7 +197,15 @@
       },
       "gallery": [],
       "credits": [],
-      "links": []
+      "links": [
+        {
+          "label": {
+            "en": "Presentation in the ISMS 2026 programme",
+            "es": "Presentación en el programa del ISMS 2026"
+          },
+          "url": "https://ismscadiz.es/programa-isms"
+        }
+      ]
     }
   },
   {
@@ -278,7 +286,28 @@
         "en": "The resource introduces ocean literacy through local biodiversity. Its first classroom study observed five groups in Cádiz and documented their participation and conversations during the workshop.",
         "es": "El recurso introduce la cultura oceánica a partir de la biodiversidad local. Un primer estudio de aula observó a cinco grupos de Cádiz y documentó su participación y sus conversaciones durante el taller."
       },
-      "gallery": [],
+      "gallery": [
+        {
+          "src": "assets/img/projects/marine-dobble/materiales.webp",
+          "alt": {
+            "en": "Two orange Marine Dobble boxes beside a classroom computer.",
+            "es": "Dos cajas naranjas de Marine Dobble junto a un ordenador del aula."
+          },
+          "caption": {
+            "en": "Marine Dobble materials during the classroom activity on how marine species adapt.",
+            "es": "Materiales de Marine Dobble durante la actividad de aula sobre las adaptaciones de las especies marinas."
+          },
+          "source": {
+            "label": {
+              "en": "Cropped from Figure 3, Brenes-Cuevas, Ruiz and Garrido-Pérez (2025)",
+              "es": "Recorte de la figura 3 de Brenes-Cuevas, Ruiz y Garrido-Pérez (2025)"
+            },
+            "url": "https://doi.org/10.3390/su172310840",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ],
       "credits": [
         {
           "role": {
@@ -295,6 +324,13 @@
             "es": "Leer el estudio"
           },
           "url": "https://doi.org/10.3390/su172310840"
+        },
+        {
+          "label": {
+            "en": "Marine Dobble in the CENEAM resource guide",
+            "es": "Marine Dobble en la guía de recursos del CENEAM"
+          },
+          "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/centro-de-documentacion-ceneam/Guia_recursos_educacion_ambiental_2026.pdf#page=23"
         }
       ]
     }
@@ -304,7 +340,7 @@
     "name": "AquaMatch",
     "order": 4,
     "featured": false,
-    "category": "other",
+    "category": "cards",
     "status": "completed",
     "availability": "to-confirm",
     "motif": "assets/img/motifs/aquamatch.svg",
@@ -319,20 +355,20 @@
       "es": "Relaciones ecológicas y especies exóticas"
     },
     "type": {
-      "en": "Educational game",
-      "es": "Juego educativo"
+      "en": "Card game",
+      "es": "Juego de cartas"
     },
     "tagline": {
       "en": "Explore how aquatic species interact.",
       "es": "Explora cómo se relacionan las especies acuáticas."
     },
     "summary": {
-      "en": "An educational game about aquatic species and their ecological relationships, with a focus on non-native species.",
-      "es": "Un juego educativo sobre especies acuáticas y sus relaciones ecológicas, con atención a las especies exóticas."
+      "en": "A card game with three ways to play. It explores biodiversity across ocean basins, food webs and what happens when species arrive in new waters.",
+      "es": "Un juego de cartas con tres modalidades para explorar la biodiversidad de distintas cuencas oceánicas, las redes tróficas y qué ocurre cuando una especie llega a otras aguas."
     },
     "audience": {
-      "en": "[Intended age and educational level to confirm]",
-      "es": "[Edad y nivel educativo por confirmar]"
+      "en": "Adaptable to different educational settings.",
+      "es": "Adaptable a distintos contextos educativos."
     },
     "role": {
       "en": "Co-creator.",
@@ -348,18 +384,28 @@
         "es": "¿Qué puede cambiar cuando una especie llega a un ecosistema nuevo?"
       },
       "whatItIs": {
-        "en": "AquaMatch is an educational resource registered through the Universidad de Cádiz in 2025. It focuses on relationships among aquatic species and provides a starting point for discussing non-native species. [How to play and components to confirm]",
-        "es": "AquaMatch es un recurso educativo registrado a través de la Universidad de Cádiz en 2025. Se centra en las relaciones entre especies acuáticas y sirve para hablar de especies exóticas. [Mecánica y componentes por confirmar]"
+        "en": "AquaMatch is a standalone resource with competitive and cooperative modes. The cards and booklet help players explore how marine organisms interact, compare species from different parts of the ocean and discuss threats to marine biodiversity.",
+        "es": "AquaMatch es un recurso autónomo con modalidades cooperativas y competitivas. Las cartas y el cuadernillo permiten explorar cómo se relacionan los organismos marinos, comparar especies de distintas partes del océano y hablar de las amenazas a la biodiversidad marina."
       },
       "pieces": [
         {
           "title": {
             "en": "Illustrated cards",
-            "es": "Tarjetas ilustradas"
+            "es": "Cartas ilustradas"
           },
           "text": {
-            "en": "AquaMatch uses illustrated cards similar in format to Marine Dobble, with its own focus on aquatic species and their ecological relationships.",
-            "es": "AquaMatch utiliza tarjetas ilustradas con un formato parecido al de Marine Dobble, centradas en las especies acuáticas y sus relaciones ecológicas."
+            "en": "The cards use an illustrated format similar to Marine Dobble, with species from different ocean basins.",
+            "es": "Las cartas tienen un formato ilustrado parecido al de Marine Dobble y muestran especies de diferentes cuencas oceánicas."
+          }
+        },
+        {
+          "title": {
+            "en": "Species booklet and questions",
+            "es": "Cuadernillo de especies y preguntas"
+          },
+          "text": {
+            "en": "The booklet helps identify the organisms on the cards. The questions bring food webs, invasive species and conservation into the game.",
+            "es": "El cuadernillo ayuda a identificar los organismos de las cartas. Las preguntas incorporan al juego las redes tróficas, las especies invasoras y la conservación."
           }
         }
       ],
@@ -369,7 +415,15 @@
       },
       "gallery": [],
       "credits": [],
-      "links": []
+      "links": [
+        {
+          "label": {
+            "en": "AquaMatch in the CENEAM resource guide",
+            "es": "AquaMatch en la guía de recursos del CENEAM"
+          },
+          "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/centro-de-documentacion-ceneam/Guia_recursos_educacion_ambiental_2026.pdf#page=23"
+        }
+      ]
     }
   },
   {
@@ -577,7 +631,28 @@
         "en": "The box is the middle session of a three-session sequence. The class first shares its ideas about ocean pollution, then investigates through play and finally discusses how the health of people, animals and ecosystems is connected. The original study involved 79 pupils in three classes in Cádiz. A later study used the box in initial primary teacher education.",
         "es": "La caja de escape ocupa la sesión central de una secuencia de tres. La clase empieza compartiendo lo que sabe sobre la contaminación del océano, investiga jugando y termina debatiendo cómo se relacionan la salud humana, la animal y la de los ecosistemas. En el primer estudio participaron 79 estudiantes de tres clases de Cádiz. Un estudio posterior utilizó la caja en la formación inicial de docentes de Primaria."
       },
-      "gallery": [],
+      "gallery": [
+        {
+          "src": "assets/img/projects/escape-box-oceanos/maleta.webp",
+          "alt": {
+            "en": "Open suitcase with an ocean map fixed to the lid and clues and boxes inside.",
+            "es": "Maleta abierta con un mapa oceánico en la tapa y pistas y cajas en el interior."
+          },
+          "caption": {
+            "en": "Inside the escape box, where the ocean map and clues lead students through the activity.",
+            "es": "El interior de la maleta, con el mapa oceánico y las pistas que guían al alumnado durante la actividad."
+          },
+          "source": {
+            "label": {
+              "en": "Cropped from Figure 2a, Aragón and Brenes-Cuevas (2025)",
+              "es": "Recorte de la figura 2a de Aragón y Brenes-Cuevas (2025)"
+            },
+            "url": "https://doi.org/10.3390/su17167528",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ],
       "credits": [
         {
           "role": {
@@ -601,6 +676,13 @@
             "es": "Leer el estudio en formación docente"
           },
           "url": "https://doi.org/10.3390/proceedings2026145020"
+        },
+        {
+          "label": {
+            "en": "Código azul activity page",
+            "es": "Ficha de la actividad Código azul"
+          },
+          "url": "https://lanochedelosinvestigadores.fundaciondescubre.es/actividades/codigo-azul-un-escape-box-para-descubrir-el-impacto-de-la-contaminacion-marina-por-plasticos/"
         }
       ]
     }

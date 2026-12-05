@@ -406,7 +406,13 @@ function renderProject() {
   if (pg.whatItIs) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.whatItIs'))}</h2><p class="lead">${esc(L(pg.whatItIs))}</p></section>`);
   if (pg.pieces && pg.pieces.length) sections.push(`<div class="pieces">${pg.pieces.map((x, i) => `<div class="piece"><span class="num">0${i + 1}</span><h3>${esc(L(x.title))}</h3><p>${esc(L(x.text))}</p></div>`).join('')}</div>`);
   if (pg.purpose) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.purpose'))}</h2><p class="${isPlaceholder(L(pg.purpose)) ? 'dashed-box' : 'lead'}">${esc(L(pg.purpose))}</p></section>`);
-  if (pg.gallery && pg.gallery.length) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.gallery'))}</h2><div class="gallery">${pg.gallery.map((g) => `<figure><img src="${esc(g.src)}" alt="${esc(L(g.alt))}" loading="lazy"><figcaption>${esc(L(g.caption))}</figcaption></figure>`).join('')}</div></section>`);
+  if (pg.gallery?.length) {
+    const figures = pg.gallery.map(({ src, alt, caption, source }) => {
+      const attribution = source ? `<span class="gallery-source"><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(L(source.label))}</a> · <a href="${esc(source.licenseUrl)}" target="_blank" rel="license noopener">${esc(source.license)}</a></span>` : '';
+      return `<figure><img src="${esc(src)}" alt="${esc(L(alt))}" loading="lazy"><figcaption>${esc(L(caption))}${attribution}</figcaption></figure>`;
+    });
+    sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.gallery'))}</h2><div class="gallery">${figures.join('')}</div></section>`);
+  }
   if (pg.credits && pg.credits.length) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.credits'))}</h2><ul class="credits">${pg.credits.map((c) => `<li><span class="role">${esc(L(c.role))}</span><span>${esc(c.who)}</span></li>`).join('')}</ul></section>`);
   if (relatedPubs.length) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.relatedPubs'))}</h2><div class="pub-list">${relatedPubs.map(pubCard).join('')}</div></section>`);
   if (!p.page) sections.push(`<p class="dashed-box">${esc(T('projectPage.noPage'))}</p>`);

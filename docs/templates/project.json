@@ -24,7 +24,7 @@
     ],
     "purpose": { "en": "", "es": "" },
     "gallery": [
-      { "src": "assets/img/projects/project-id/01.webp", "alt": { "en": "", "es": "" }, "caption": { "en": "", "es": "" } }
+      { "src": "assets/img/projects/project-id/01.webp", "alt": { "en": "", "es": "" }, "caption": { "en": "", "es": "" }, "source": null }
     ],
     "credits": [
       { "role": { "en": "Design", "es": "Diseño" }, "who": "Name Surname" }
