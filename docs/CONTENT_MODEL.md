@@ -8,6 +8,8 @@ Run `node scripts/validate.mjs` after any edit.
 
 ## `site.json`
 
+Set `workInProgress` to `false` after the site review to remove the notice from all pages. The bilingual notice text lives under `siteNotice` in `content/i18n/`.
+
 | Field | Type | Notes |
 |---|---|---|
 | `name`, `shortName` | string | `shortName` is used in the header on small phones |

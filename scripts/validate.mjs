@@ -49,6 +49,9 @@ if (en && es) {
 // site
 if (site) {
   bi(site.location, 'site.location');
+  if (site.workInProgress !== undefined && typeof site.workInProgress !== 'boolean') {
+    errors.push('site.workInProgress: must be a boolean');
+  }
   if (!Array.isArray(site.networks)) {
     errors.push('site.networks: must be an array');
   } else {

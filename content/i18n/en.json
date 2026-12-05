@@ -7,6 +7,10 @@
     "publicationTitle": "Publication"
   },
   "skip": "Skip to content",
+  "siteNotice": {
+    "title": "Work in progress.",
+    "message": "Some information may contain errors."
+  },
   "navLabel": "Main",
   "menu": "Menu",
   "langLabel": "Language",

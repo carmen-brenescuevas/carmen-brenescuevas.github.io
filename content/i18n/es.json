@@ -7,6 +7,10 @@
     "publicationTitle": "Publicación"
   },
   "skip": "Saltar al contenido",
+  "siteNotice": {
+    "title": "Web en revisión.",
+    "message": "Puede haber errores en el contenido."
+  },
   "navLabel": "Principal",
   "menu": "Menú",
   "langLabel": "Idioma",

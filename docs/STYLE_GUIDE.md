@@ -60,6 +60,7 @@ Use only the tokens in `assets/css/site.css` (`:root`). Key rules:
 | Publication card | rendered from `publications.json` | Never hand-write cards |
 | Hero portrait | `.hero-portrait` | Square photo in an arched frame; follows the name on mobile |
 | Mobile menu | `.menu-btn`, `.mobile-nav` | Filled button with a visible Menu or Menú label. Escape closes the menu and returns focus to the button. |
+| Site review notice | `.site-notice` | Amber strip above navigation, with a left-aligned exclamation mark. It stays at the top as the reader scrolls. |
 | Network link | `#networks a.dashed-pill` | Bilingual link with a 44 px touch target |
 | Logbook item | rendered from `trajectory.json` | `track: "side"` for secondary chapters |
 

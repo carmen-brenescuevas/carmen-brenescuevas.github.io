@@ -110,6 +110,27 @@ a.tag:hover { background: var(--z1); color: var(--ink); }
 .badge--available, .badge--completed { background: var(--badge-ok-bg); color: var(--badge-ok-fg); }
 
 /* ---------- Header ---------- */
+/* Keep the temporary notice above the content as the reader scrolls. */
+html:has(.site-notice) { scroll-padding-top: 4.5rem; }
+.site-notice {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--badge-dev-bg);
+  color: var(--badge-dev-fg);
+  font-size: .9rem;
+  line-height: 1.35;
+}
+.site-notice .wrap { display: flex; align-items: center; gap: 10px; padding-block: 8px; }
+.site-notice-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 22px;
+  height: 22px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-weight: 600;
+}
 .site-header { position: relative; z-index: 30; border-bottom: 1px solid rgba(14,42,54,.12); background: rgba(243,235,221,.94); }
 .site-header .bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 80px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }

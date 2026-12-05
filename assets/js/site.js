@@ -127,6 +127,17 @@ function navLinks() {
     return `<a href="${url}"${current ? ' aria-current="page"' : ''}>${esc(T('nav.' + k))}</a>`;
   }).join('');
 }
+function renderSiteNotice() {
+  document.querySelector('.site-notice')?.remove();
+  if (!state.data.site.workInProgress) return;
+  document.getElementById('site-header')?.insertAdjacentHTML('beforebegin', `
+    <div class="site-notice">
+      <p class="wrap">
+        <span class="site-notice-icon" aria-hidden="true">!</span>
+        <span><strong>${esc(T('siteNotice.title'))}</strong> ${esc(T('siteNotice.message'))}</span>
+      </p>
+    </div>`);
+}
 function renderHeader() {
   const h = document.getElementById('site-header');
   if (!h) return;
@@ -581,6 +592,7 @@ function render() {
   const desc = document.querySelector('meta[name="description"]');
   if (desc && PAGE === 'home') desc.setAttribute('content', T('meta.homeDescription'));
   applyCalm();
+  renderSiteNotice();
   renderHeader();
   renderFooter();
   applyI18n(document);
