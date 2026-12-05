@@ -351,7 +351,18 @@
         "en": "AquaMatch is an educational resource registered through the Universidad de Cádiz in 2025. It focuses on relationships among aquatic species and provides a starting point for discussing non-native species. [How to play and components to confirm]",
         "es": "AquaMatch es un recurso educativo registrado a través de la Universidad de Cádiz en 2025. Se centra en las relaciones entre especies acuáticas y sirve para hablar de especies exóticas. [Mecánica y componentes por confirmar]"
       },
-      "pieces": [],
+      "pieces": [
+        {
+          "title": {
+            "en": "Illustrated cards",
+            "es": "Tarjetas ilustradas"
+          },
+          "text": {
+            "en": "The cards are similar in format to the Mario and Bowser cards, with AquaMatch’s own theme of aquatic species.",
+            "es": "El formato de las tarjetas se parece al de las de Mario y Bowser, con la temática de especies acuáticas propia de AquaMatch."
+          }
+        }
+      ],
       "purpose": {
         "en": "Explore how organisms interact with their surroundings and discuss what can happen when species move beyond their original ranges.",
         "es": "Explorar cómo se relacionan los organismos con su entorno y debatir qué puede ocurrir cuando una especie llega fuera de su área de origen."
@@ -485,7 +496,7 @@
     "category": "other",
     "status": "completed",
     "availability": "to-confirm",
-    "motif": "assets/img/motifs/_generic.svg",
+    "motif": "assets/img/motifs/escape-box-oceanos.svg",
     "tint": "#D7EDE9",
     "topics": [
       "marine-plastics",
@@ -502,16 +513,16 @@
       "es": "Caja de escape"
     },
     "tagline": {
-      "en": "Solve the clues, trace the plastic.",
-      "es": "Resuelve las pistas, sigue el plástico."
+      "en": "Follow the clues to find Anita.",
+      "es": "Sigue las pistas para encontrar a Anita."
     },
     "summary": {
-      "en": "A cooperative classroom challenge about marine plastic pollution. Use clues and scientific evidence to open boxes and discuss how pollution affects ecosystems and health.",
-      "es": "Un reto cooperativo sobre contaminación marina por plásticos. Los equipos usan pistas y evidencias científicas para abrir cajas y hablar de los efectos de la contaminación."
+      "en": "A marine biologist asks the class to find Anita, a sea turtle. Teams solve science puzzles, open a locked suitcase and trace the impacts of marine plastic.",
+      "es": "Una bióloga marina pide a la clase que encuentre a Anita, una tortuga marina. Los equipos resuelven retos científicos, abren una maleta y descubren cómo afectan al mar los plásticos."
     },
     "audience": {
-      "en": "Secondary education. Tested in 1.º de ESO.",
-      "es": "Educación Secundaria. Probado en 1.º de ESO."
+      "en": "Designed for 1.º de ESO. Also studied in initial primary teacher education.",
+      "es": "Diseñado para 1.º de ESO. También se ha estudiado su uso en la formación inicial de docentes de Primaria."
     },
     "role": {
       "en": "Co-design and research.",
@@ -523,28 +534,48 @@
     },
     "page": {
       "lede": {
-        "en": "What do the clues in the suitcase tell us about the ocean?",
-        "es": "¿Qué cuentan las pistas de la maleta sobre el océano?"
+        "en": "Anita the sea turtle is missing. Can your team follow her trail?",
+        "es": "La tortuga marina Anita ha desaparecido. ¿Podéis seguir su rastro?"
       },
       "whatItIs": {
-        "en": "Teams receive a suitcase containing objects and clues. They solve a sequence of challenges about plastics and changes in marine ecosystems to open a series of boxes. The group then discusses the links between the health of people, animals and the environment.",
-        "es": "Los equipos reciben una maleta con objetos y pistas. Para abrir las cajas, resuelven retos sobre los plásticos y los cambios en los ecosistemas marinos. Después ponen en común cómo se relacionan la salud humana, la animal y la del medio ambiente."
+        "en": "The mission begins with an audio message from Karla Georgina, a fictional marine biologist. Each team gets a locked suitcase and follows a sequence of challenges to track Anita across a map of ocean areas where plastics accumulate. The clues involve buoyancy, changes in seawater pH, plastics of different sizes and their accumulation through food webs. Teams have to share what they uncover to solve the final challenge.",
+        "es": "La misión comienza con un audio de Karla Georgina, una bióloga marina ficticia. Cada equipo recibe una maleta cerrada y resuelve una cadena de retos para seguir a Anita en un mapa con zonas del océano donde se acumulan plásticos. Las pistas llevan a trabajar la flotabilidad, los cambios de pH del agua, los plásticos de distintos tamaños y su acumulación en las redes tróficas. Para resolver el último reto, los equipos tienen que compartir lo que han descubierto."
       },
       "pieces": [
         {
           "title": {
-            "en": "Suitcase and locked boxes",
-            "es": "Maleta y cajas cerradas"
+            "en": "Locked suitcase and puzzle boxes",
+            "es": "Maleta con candado y cajas de pistas"
           },
           "text": {
-            "en": "Teams combine clues and scientific ideas to open the boxes.",
-            "es": "Los equipos combinan pistas e ideas científicas para abrir las cajas."
+            "en": "A combination lock, smaller boxes and a sealed envelope mark out the sequence of challenges.",
+            "es": "Un candado de combinación, cajas más pequeñas y un sobre marcan la secuencia de retos."
+          }
+        },
+        {
+          "title": {
+            "en": "Map and field notebook",
+            "es": "Mapa y cuaderno de campo"
+          },
+          "text": {
+            "en": "The map marks areas where plastics accumulate. The biologist’s field notes help teams interpret the clues.",
+            "es": "El mapa señala zonas de acumulación de plásticos. Las anotaciones de la bióloga ayudan a interpretar las pistas."
+          }
+        },
+        {
+          "title": {
+            "en": "Everyday-action cards",
+            "es": "Cartas de acciones cotidianas"
+          },
+          "text": {
+            "en": "After playing, the class connects familiar actions with their environmental consequences.",
+            "es": "Después de jugar, la clase relaciona acciones conocidas con sus consecuencias ambientales."
           }
         }
       ],
       "purpose": {
-        "en": "Use a One Health perspective to discuss shared responses to marine plastic pollution. The published teaching proposal was implemented in three secondary classrooms in Cádiz.",
-        "es": "Usar el enfoque Una Sola Salud para debatir respuestas colectivas a la contaminación marina por plásticos. La propuesta publicada se llevó a tres aulas de Secundaria en Cádiz."
+        "en": "The box is the middle session of a three-session sequence. The class first shares its ideas about ocean pollution, then investigates through play and finally discusses how the health of people, animals and ecosystems is connected. The original study involved 79 pupils in three classes in Cádiz. A later study used the box in initial primary teacher education.",
+        "es": "La caja de escape ocupa la sesión central de una secuencia de tres. La clase empieza compartiendo lo que sabe sobre la contaminación del océano, investiga jugando y termina debatiendo cómo se relacionan la salud humana, la animal y la de los ecosistemas. En el primer estudio participaron 79 estudiantes de tres clases de Cádiz. Un estudio posterior utilizó la caja en la formación inicial de docentes de Primaria."
       },
       "gallery": [],
       "credits": [
@@ -559,10 +590,17 @@
       "links": [
         {
           "label": {
-            "en": "Read the study",
-            "es": "Leer el estudio"
+            "en": "Read the secondary classroom study",
+            "es": "Leer el estudio en Secundaria"
           },
           "url": "https://doi.org/10.3390/su17167528"
+        },
+        {
+          "label": {
+            "en": "Read the teacher education study",
+            "es": "Leer el estudio en formación docente"
+          },
+          "url": "https://doi.org/10.3390/proceedings2026145020"
         }
       ]
     }
