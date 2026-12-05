@@ -68,7 +68,7 @@ Use `docs/FIRST_FILL.md`, which lists every placeholder currently on the site, g
 
 **Ask**: period (years), title (official), institution, and whether it's a main step or a side chapter. Keep side chapters to one line, because she prefers not to detail them much.
 
-**Do**: add or edit an entry in `content/trajectory.json` (chronological). Use `track: "side"` for secondary chapters and `milestone: true` only for real turning points (at most two). If the change affects the About text (`about.p1` in both i18n files), propose new wording and get her OK.
+**Do**: add or edit an entry in `content/trajectory.json` (current roles first, then most recent to oldest). Use `track: "side"` for secondary chapters and `milestone: true` only for real turning points (at most two). If the change affects the About text (`about.p1` in both i18n files), propose new wording and get her OK.
 
 **Done when**: the validator passes, the logbook reads well in both languages, and nothing is over-detailed.
 

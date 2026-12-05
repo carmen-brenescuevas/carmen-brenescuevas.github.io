@@ -91,7 +91,7 @@ Related publications appear automatically on the project page when a publication
 | `summary` | bi | "In short" plain-language summary (≤ 60 words) |
 | `figure` | `{ src, alt: bi, caption: bi }` or `null` | Optional key figure/diagram in `assets/img/publications/` |
 
-## `trajectory.json` (array, chronological, oldest first)
+## `trajectory.json` (array, current roles first, then most recent to oldest)
 
 | Field | Type | Notes |
 |---|---|---|

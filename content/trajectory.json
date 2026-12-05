@@ -1,62 +1,46 @@
 [
   {
-    "id": "marine-sciences",
+    "id": "lecturer",
     "track": "main",
-    "kind": "education",
-    "period": "2011–2016",
+    "kind": "teaching",
+    "period": "2026–",
     "title": {
-      "en": "Degree in Marine Sciences",
-      "es": "Grado en Ciencias del Mar"
+      "en": "University lecturer",
+      "es": "Profesora universitaria"
     },
     "detail": {
-      "en": "Universidad de Cádiz.",
-      "es": "Universidad de Cádiz."
+      "en": "Teacher education at Escuela de Magisterio Virgen de Europa, affiliated with Universidad de Cádiz.",
+      "es": "Formación del profesorado en la Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz."
     },
     "confirmed": true
   },
   {
-    "id": "industry-chapter",
+    "id": "nmea",
     "track": "side",
     "kind": "work",
-    "period": "2016–2022",
+    "period": "2026–",
     "title": {
-      "en": "Health biotechnology and pharmaceutical industry",
-      "es": "Biotecnología de la salud e industria farmacéutica"
+      "en": "National Marine Educators Association",
+      "es": "National Marine Educators Association"
     },
     "detail": {
-      "en": "Postgraduate training in health biotechnology and work in pharmacovigilance and project management.",
-      "es": "Formación de posgrado en biotecnología de la salud y trabajo en farmacovigilancia y gestión de proyectos."
+      "en": "Board member and co-chair of the International Committee.",
+      "es": "Miembro de la Junta Directiva y copresidenta del Comité Internacional."
     },
     "confirmed": true
   },
   {
-    "id": "teacher-training-master",
-    "track": "main",
-    "kind": "education",
-    "milestone": true,
-    "period": "2022–2023",
+    "id": "oyster",
+    "track": "side",
+    "kind": "work",
+    "period": "2026–",
     "title": {
-      "en": "Master’s in Secondary Teacher Training",
-      "es": "Máster en Profesorado de Educación Secundaria"
+      "en": "OYSTER · EuroMarine",
+      "es": "OYSTER · EuroMarine"
     },
     "detail": {
-      "en": "Biology and Geology specialism at Universidad de Cádiz.",
-      "es": "Especialidad de Biología y Geología, Universidad de Cádiz."
-    },
-    "confirmed": true
-  },
-  {
-    "id": "environmental-education-master",
-    "track": "main",
-    "kind": "education",
-    "period": "2024–2025",
-    "title": {
-      "en": "Master’s in Environmental Education for Sustainable Development",
-      "es": "Máster Universitario en Educación Ambiental para el Desarrollo Sostenible"
-    },
-    "detail": {
-      "en": "Universidad Internacional de La Rioja.",
-      "es": "Universidad Internacional de La Rioja."
+      "en": "CEI·MAR representative in EuroMarine’s early-career network.",
+      "es": "Representante de CEI·MAR en la red de personal investigador joven de EuroMarine."
     },
     "confirmed": true
   },
@@ -91,47 +75,63 @@
     "confirmed": true
   },
   {
-    "id": "lecturer",
+    "id": "environmental-education-master",
     "track": "main",
-    "kind": "teaching",
-    "period": "2026–",
+    "kind": "education",
+    "period": "2024–2025",
     "title": {
-      "en": "University lecturer",
-      "es": "Profesora universitaria"
+      "en": "Master’s in Environmental Education for Sustainable Development",
+      "es": "Máster Universitario en Educación Ambiental para el Desarrollo Sostenible"
     },
     "detail": {
-      "en": "Teacher education at Escuela de Magisterio Virgen de Europa, affiliated with Universidad de Cádiz.",
-      "es": "Formación del profesorado en la Escuela de Magisterio Virgen de Europa, centro adscrito a la Universidad de Cádiz."
+      "en": "Universidad Internacional de La Rioja.",
+      "es": "Universidad Internacional de La Rioja."
     },
     "confirmed": true
   },
   {
-    "id": "oyster",
-    "track": "side",
-    "kind": "work",
-    "period": "2026–",
+    "id": "teacher-training-master",
+    "track": "main",
+    "kind": "education",
+    "milestone": true,
+    "period": "2022–2023",
     "title": {
-      "en": "OYSTER · EuroMarine",
-      "es": "OYSTER · EuroMarine"
+      "en": "Master’s in Secondary Teacher Training",
+      "es": "Máster en Profesorado de Educación Secundaria"
     },
     "detail": {
-      "en": "CEI·MAR representative in EuroMarine’s early-career network.",
-      "es": "Representante de CEI·MAR en la red de personal investigador joven de EuroMarine."
+      "en": "Biology and Geology specialism at Universidad de Cádiz.",
+      "es": "Especialidad de Biología y Geología, Universidad de Cádiz."
     },
     "confirmed": true
   },
   {
-    "id": "nmea",
+    "id": "industry-chapter",
     "track": "side",
     "kind": "work",
-    "period": "2026–",
+    "period": "2016–2022",
     "title": {
-      "en": "National Marine Educators Association",
-      "es": "National Marine Educators Association"
+      "en": "Health biotechnology and pharmaceutical industry",
+      "es": "Biotecnología de la salud e industria farmacéutica"
     },
     "detail": {
-      "en": "Board member and co-chair of the International Committee.",
-      "es": "Miembro de la Junta Directiva y copresidenta del Comité Internacional."
+      "en": "Postgraduate training in health biotechnology and work in pharmacovigilance and project management.",
+      "es": "Formación de posgrado en biotecnología de la salud y trabajo en farmacovigilancia y gestión de proyectos."
+    },
+    "confirmed": true
+  },
+  {
+    "id": "marine-sciences",
+    "track": "main",
+    "kind": "education",
+    "period": "2011–2016",
+    "title": {
+      "en": "Degree in Marine Sciences",
+      "es": "Grado en Ciencias del Mar"
+    },
+    "detail": {
+      "en": "Universidad de Cádiz.",
+      "es": "Universidad de Cádiz."
     },
     "confirmed": true
   }
