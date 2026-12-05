@@ -1,40 +1,156 @@
 [
   {
+    "id": "2026-climate-regulation-textbooks",
+    "selected": true,
+    "placeholder": false,
+    "year": 2026,
+    "type": "journal-article",
+    "status": "published",
+    "title": "Treatment of Planetary Climate Regulation in Spanish Secondary Education and Bachillerato School Textbooks",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "María Armario",
+      "Natalia Jiménez-Tenorio"
+    ],
+    "venue": "Sustainability",
+    "volume": "18",
+    "issue": "8",
+    "pages": "4146",
+    "doi": "10.3390/su18084146",
+    "url": "https://doi.org/10.3390/su18084146",
+    "pdf": "",
+    "openAccess": true,
+    "language": "en",
+    "topics": [
+      "climate",
+      "modelling",
+      "ocean-literacy"
+    ],
+    "projects": [],
+    "figure": null,
+    "summary": {
+      "en": "We examined 39 Spanish secondary and Bachillerato textbooks to see how they explain three key processes that regulate climate. Global ocean circulation received especially little attention, and the links between processes were rarely made explicit.",
+      "es": "Analizamos 39 libros españoles de ESO y Bachillerato para ver cómo explican tres procesos clave en la regulación del clima. La circulación global oceánica recibió muy poca atención y los vínculos entre los procesos rara vez se hicieron explícitos."
+    }
+  },
+  {
+    "id": "2025-marine-dobble",
+    "selected": true,
+    "placeholder": false,
+    "year": 2025,
+    "type": "journal-article",
+    "status": "published",
+    "title": "Integrating Ocean Literacy Through a Locally Contextualized Dobble-like Card Game: An Exploratory Classroom Implementation",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "Lorena Ruiz",
+      "Carmen Garrido-Pérez"
+    ],
+    "venue": "Sustainability",
+    "volume": "17",
+    "issue": "23",
+    "pages": "10840",
+    "doi": "10.3390/su172310840",
+    "url": "https://doi.org/10.3390/su172310840",
+    "pdf": "",
+    "openAccess": true,
+    "language": "en",
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "educational-games"
+    ],
+    "projects": [
+      "marine-dobble"
+    ],
+    "figure": null,
+    "summary": {
+      "en": "We designed a card game featuring marine species from the Andalusian coast and used it with 110 pupils in five first-year secondary classes in Cádiz. Classroom observations showed how play could open up discussion of local biodiversity and its conservation.",
+      "es": "Diseñamos un juego de cartas con especies marinas de la costa andaluza y lo llevamos a cinco aulas de 1.º de ESO de Cádiz, con 110 estudiantes. Las observaciones mostraron cómo el juego podía abrir una conversación sobre la biodiversidad local y su conservación."
+    }
+  },
+  {
     "id": "escape-box-marine-plastics",
     "selected": true,
-    "placeholder": true,
-    "year": null,
+    "placeholder": false,
+    "year": 2025,
     "type": "journal-article",
-    "status": "to-confirm",
-    "title": "[Title to be confirmed] — escape box on marine plastics",
-    "authors": ["[Author]", "Carmen Brenes-Cuevas", "[Author]"],
-    "venue": "[Journal]",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "doi": "",
-    "url": "",
+    "status": "published",
+    "title": "A Gamified Teaching Proposal Using an Escape Box to Explore Marine Plastic Pollution",
+    "authors": [
+      "Lourdes Aragón",
+      "Carmen Brenes-Cuevas"
+    ],
+    "venue": "Sustainability",
+    "volume": "17",
+    "issue": "16",
+    "pages": "7528",
+    "doi": "10.3390/su17167528",
+    "url": "https://doi.org/10.3390/su17167528",
     "pdf": "",
-    "openAccess": null,
+    "openAccess": true,
     "language": "en",
-    "topics": ["marine-plastics", "educational-games", "ocean-literacy"],
-    "projects": [],
+    "topics": [
+      "marine-plastics",
+      "environmental-education",
+      "educational-games"
+    ],
+    "projects": [
+      "escape-box-oceanos"
+    ],
+    "figure": null,
     "summary": {
-      "en": "[Plain-language summary in 2–3 sentences: what was studied, with whom, and the main takeaway]",
-      "es": "[Resumen divulgativo en 2–3 frases: qué se estudió, con quién y la idea principal]"
-    },
-    "figure": null
+      "en": "In three secondary classrooms in Cádiz, 79 pupils solved team puzzles about marine plastic pollution. The activity helped them discuss how pollution affects people, animals and ecosystems and consider collective responses.",
+      "es": "En tres aulas de Secundaria de Cádiz, 79 estudiantes resolvieron en equipo retos sobre la contaminación marina por plásticos. La actividad sirvió para debatir cómo afecta la contaminación a personas, animales y ecosistemas y plantear respuestas colectivas."
+    }
   },
   {
-    "id": "placeholder-book-chapter",
+    "id": "2024-las-orcas",
     "selected": true,
-    "placeholder": true,
-    "year": null,
+    "placeholder": false,
+    "year": 2024,
+    "type": "journal-article",
+    "status": "published",
+    "title": "Las orcas, ¿Pasan o se quedan?",
+    "authors": [
+      "María Armario Bernal",
+      "María del Carmen Brenes Cuevas",
+      "Noa Ageitos Prego",
+      "Blanca Puig Mauriz"
+    ],
+    "venue": "Alambique: Didáctica de las ciencias experimentales",
+    "volume": "",
+    "issue": "118",
+    "pages": "15–21",
+    "doi": "",
+    "url": "https://produccioncientifica.uca.es/documentos/678ff3400736e62f17d8b681?lang=es",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems"
+    ],
+    "projects": [],
+    "figure": null,
+    "summary": {
+      "en": "An article that uses the presence of orcas as a starting point for ocean literacy and marine biodiversity education.",
+      "es": "Un artículo que toma la presencia de las orcas como punto de partida para trabajar la cultura oceánica y la biodiversidad marina."
+    }
+  },
+  {
+    "id": "2025-acuicultura-aulas",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
     "type": "book-chapter",
-    "status": "to-confirm",
-    "title": "[Publication title]",
-    "authors": ["Carmen Brenes-Cuevas", "[Author]"],
-    "venue": "[Book title, publisher]",
+    "status": "published",
+    "title": "El mar que nos une, aprende conociéndolo: La acuicultura en las aulas de educación secundaria",
+    "authors": [
+      "M. del C. Brenes-Cuevas",
+      "M. Torres"
+    ],
+    "venue": "Dykinson",
     "volume": "",
     "issue": "",
     "pages": "",
@@ -43,24 +159,32 @@
     "pdf": "",
     "openAccess": null,
     "language": "es",
-    "topics": [],
+    "topics": [
+      "ocean-literacy",
+      "blue-economy",
+      "environmental-education"
+    ],
     "projects": [],
+    "figure": null,
     "summary": {
-      "en": "[Plain-language summary in 2–3 sentences]",
-      "es": "[Resumen divulgativo en 2–3 frases]"
-    },
-    "figure": null
+      "en": "The chapter explores aquaculture as a teaching context in secondary education, connecting the production of aquatic food with marine science.",
+      "es": "El capítulo explora la acuicultura como contexto didáctico en Secundaria y relaciona la producción de alimentos acuáticos con las ciencias marinas."
+    }
   },
   {
-    "id": "placeholder-conference",
-    "selected": true,
-    "placeholder": true,
-    "year": null,
-    "type": "conference",
-    "status": "to-confirm",
-    "title": "[Publication title]",
-    "authors": ["Carmen Brenes-Cuevas", "[Author]"],
-    "venue": "[Conference name, city]",
+    "id": "2024-escala-regulacion-clima",
+    "selected": false,
+    "placeholder": false,
+    "year": 2024,
+    "type": "book-chapter",
+    "status": "published",
+    "title": "Elaboración y validación de una escala de valoración para evaluar los saberes sobre el modelo escolar de la regulación del clima",
+    "authors": [
+      "M. del C. Brenes-Cuevas",
+      "M. Armario",
+      "N. Jiménez"
+    ],
+    "venue": "Herramientas y estrategias para la enseñanza y aprendizaje de las ciencias · Educación Editora",
     "volume": "",
     "issue": "",
     "pages": "",
@@ -69,12 +193,81 @@
     "pdf": "",
     "openAccess": null,
     "language": "es",
-    "topics": [],
+    "topics": [
+      "modelling",
+      "climate"
+    ],
     "projects": [],
+    "figure": null,
     "summary": {
-      "en": "[Plain-language summary in 2–3 sentences]",
-      "es": "[Resumen divulgativo en 2–3 frases]"
-    },
-    "figure": null
+      "en": "We describe how we developed and validated a rubric for assessing students’ explanations of planetary climate regulation.",
+      "es": "Describimos cómo elaboramos y validamos una escala para evaluar las explicaciones del alumnado sobre la regulación del clima del planeta."
+    }
+  },
+  {
+    "id": "2024-concepciones-clima",
+    "selected": false,
+    "placeholder": false,
+    "year": 2024,
+    "type": "book-chapter",
+    "status": "published",
+    "title": "Concepciones de estudiantes de secundaria sobre la regulación del clima del planeta",
+    "authors": [
+      "M. del C. Brenes-Cuevas",
+      "M. Armario",
+      "N. Jiménez"
+    ],
+    "venue": "Investigación para la mejora de las prácticas educativas desde una perspectiva holística · Dykinson",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "modelling",
+      "climate"
+    ],
+    "projects": [],
+    "figure": null,
+    "summary": {
+      "en": "The chapter examines how secondary school students explain planetary climate regulation and identifies ideas that can inform teaching.",
+      "es": "El capítulo analiza cómo explica el alumnado de Secundaria la regulación del clima del planeta e identifica ideas que pueden orientar la enseñanza."
+    }
+  },
+  {
+    "id": "2025-thinkinazul-coordinacion",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "book-chapter",
+    "status": "published",
+    "title": "De la coordinación científica al impacto social: el papel de la Dirección Científica en ThinkInAzul Andalucía",
+    "authors": [
+      "C. Garrido",
+      "M. J. Ortega",
+      "C. Brenes-Cuevas"
+    ],
+    "venue": "ThinkInAzul Andalucía: Una mirada hacia el futuro",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "blue-economy",
+      "ocean-literacy"
+    ],
+    "projects": [],
+    "figure": null,
+    "summary": {
+      "en": "The chapter describes how the scientific coordination team connected marine research, participating teams and outreach in ThinkInAzul Andalucía.",
+      "es": "El capítulo explica cómo el equipo de dirección científica conectó la investigación marina, los grupos participantes y la divulgación en ThinkInAzul Andalucía."
+    }
   }
 ]

@@ -9,37 +9,100 @@
     "availability": "not-downloadable",
     "motif": "assets/img/motifs/redes.svg",
     "tint": "#DCEBE6",
-    "topics": ["marine-ecosystems", "educational-games", "ocean-literacy"],
-    "subtitle": { "en": "Marine food webs", "es": "Redes tróficas marinas" },
-    "type": { "en": "Tabletop game", "es": "Juego de mesa" },
-    "tagline": { "en": "Marine food webs, one block at a time.", "es": "Redes tróficas marinas, bloque a bloque." },
-    "summary": {
-      "en": "A tower-stacking game used as an analogy for the balance of marine food webs, with cards for human impacts and restoration actions.",
-      "es": "Un juego de torre de bloques que sirve de analogía del equilibrio de las redes tróficas marinas, con cartas de impactos humanos y de acciones de restauración."
+    "topics": [
+      "marine-ecosystems",
+      "educational-games",
+      "ocean-literacy"
+    ],
+    "subtitle": {
+      "en": "Marine food webs",
+      "es": "Redes tróficas marinas"
     },
-    "audience": { "en": "[Educational level — to be confirmed]", "es": "[Nivel educativo — por confirmar]" },
-    "role": { "en": "Illustration · [other roles to be confirmed]", "es": "Ilustración · [otras funciones por confirmar]" },
-    "team": { "en": "[Team & institutions — to be confirmed]", "es": "[Equipo e instituciones — por confirmar]" },
+    "type": {
+      "en": "Tabletop game",
+      "es": "Juego de mesa"
+    },
+    "tagline": {
+      "en": "Marine food webs, one block at a time.",
+      "es": "Redes tróficas marinas, bloque a bloque."
+    },
+    "summary": {
+      "en": "A tower of coloured blocks makes marine food webs tangible. Cards introduce human pressures and restoration actions, changing how the tower holds up.",
+      "es": "Una torre de bloques de colores hace tangibles las redes tróficas marinas. Las cartas introducen presiones humanas y acciones de restauración que cambian la estabilidad de la torre."
+    },
+    "audience": {
+      "en": "University science and teacher education, with adaptations for Early Childhood Education.",
+      "es": "Grados universitarios de ciencias y formación docente, con adaptaciones para Educación Infantil."
+    },
+    "role": {
+      "en": "Educational sequence and resource design, and illustration.",
+      "es": "Diseño de la secuencia y de los recursos didácticos, e ilustración."
+    },
+    "team": {
+      "en": "Teaching innovation team led by Lucas Cervera, Universidad de Cádiz and Escuela de Magisterio Virgen de Europa.",
+      "es": "Equipo de innovación docente coordinado por Lucas Cervera, Universidad de Cádiz y Escuela de Magisterio Virgen de Europa."
+    },
     "page": {
-      "lede": { "en": "What happens to an ecosystem when one piece is pulled out?", "es": "¿Qué le ocurre a un ecosistema cuando se retira una pieza?" },
+      "lede": {
+        "en": "What changes when a food web loses one of its links?",
+        "es": "¿Qué cambia cuando una red trófica pierde uno de sus eslabones?"
+      },
       "whatItIs": {
-        "en": "Each block in the tower stands for part of a marine food web. Players draw cards that represent human actions — and restoration actions — and see how the structure holds, weakens or recovers. [Rules summary to be confirmed]",
-        "es": "Cada bloque de la torre representa una parte de una red trófica marina. Los jugadores roban cartas de acciones humanas —y de restauración— y observan cómo la estructura resiste, se debilita o se recupera. [Resumen de reglas por confirmar]"
+        "en": "REDES uses a stacking tower as an analogy for a marine food web. Coloured blocks represent organisms at different trophic levels. Teams remove or recover blocks as cards introduce events such as overfishing, pollution or habitat restoration. The tower gives the group something concrete to observe and discuss.",
+        "es": "REDES utiliza una torre de bloques como analogía de una red trófica marina. Los colores representan organismos de distintos niveles tróficos. Los equipos retiran o recuperan piezas al aplicar cartas sobre situaciones como la sobrepesca, la contaminación o la restauración de hábitats. Los cambios de la torre se observan y se discuten en grupo."
       },
       "pieces": [
-        { "title": { "en": "The tower", "es": "La torre" }, "text": { "en": "Blocks as an analogy for the connections in a marine food web.", "es": "Los bloques como analogía de las conexiones de una red trófica marina." } },
-        { "title": { "en": "Human-impact cards", "es": "Cartas de impacto humano" }, "text": { "en": "Actions that put pressure on the ecosystem. [Examples to be added]", "es": "Acciones que presionan el ecosistema. [Ejemplos por añadir]" } },
-        { "title": { "en": "Restoration cards", "es": "Cartas de restauración" }, "text": { "en": "Actions that help the system recover. [Examples to be added]", "es": "Acciones que ayudan a recuperar el sistema. [Ejemplos por añadir]" } }
+        {
+          "title": {
+            "en": "Coloured tower",
+            "es": "Torre de colores"
+          },
+          "text": {
+            "en": "From primary producers to apex predators, each colour stands for a trophic level.",
+            "es": "De los productores primarios a los depredadores ápice, cada color representa un nivel trófico."
+          }
+        },
+        {
+          "title": {
+            "en": "Food-web cards",
+            "es": "Fichas de redes tróficas"
+          },
+          "text": {
+            "en": "Connect the blocks to examples of organisms from marine ecosystems in the Iberian region.",
+            "es": "Relacionan las piezas con ejemplos de organismos de ecosistemas marinos del entorno ibérico."
+          }
+        },
+        {
+          "title": {
+            "en": "Impact and restoration cards",
+            "es": "Cartas de impacto y restauración"
+          },
+          "text": {
+            "en": "Change the tower and prompt players to explain which relationships are affected.",
+            "es": "Cambian la torre e invitan a explicar qué relaciones del ecosistema se ven afectadas."
+          }
+        }
       ],
       "purpose": {
-        "en": "[Learning goals, curriculum links and how the game is used in class — to be written and confirmed with the team]",
-        "es": "[Objetivos de aprendizaje, conexión curricular y uso en el aula — por redactar y confirmar con el equipo]"
+        "en": "The teaching sequence elicits initial ideas, introduces food webs, uses the game to test explanations and closes with group reflection. The tower helps learners discuss interdependence and consider what the analogy leaves out.",
+        "es": "La secuencia explora las ideas previas, introduce las redes tróficas, usa el juego para poner a prueba explicaciones y cierra con una reflexión colectiva. La torre permite debatir sobre la interdependencia y sobre los límites de la analogía."
       },
       "gallery": [],
       "credits": [
-        { "role": { "en": "Illustration", "es": "Ilustración" }, "who": "Carmen Brenes-Cuevas" },
-        { "role": { "en": "Design & development", "es": "Diseño y desarrollo" }, "who": "[Names — to be confirmed]" },
-        { "role": { "en": "Institutions", "es": "Instituciones" }, "who": "[Institutions and support — to be confirmed]" }
+        {
+          "role": {
+            "en": "Teaching innovation project lead",
+            "es": "Coordinación del proyecto de innovación docente"
+          },
+          "who": "Lucas Cervera"
+        },
+        {
+          "role": {
+            "en": "Educational design and illustration",
+            "es": "Diseño didáctico e ilustración"
+          },
+          "who": "Carmen Brenes-Cuevas"
+        }
       ],
       "links": []
     }
@@ -54,18 +117,88 @@
     "availability": "not-downloadable",
     "motif": "assets/img/motifs/mediterra.svg",
     "tint": "#F2D3BF",
-    "topics": ["ocean-literacy", "blue-economy", "educational-games"],
-    "subtitle": { "en": "Guardianes del Mediterráneo", "es": "Guardianes del Mediterráneo" },
-    "type": { "en": "Board game", "es": "Juego de tablero" },
-    "tagline": { "en": "A board game about the Mediterranean.", "es": "Un juego de tablero sobre el Mediterráneo." },
-    "summary": {
-      "en": "A board game about protecting the Mediterranean, with an expansion on the blue economy and financial literacy.",
-      "es": "Un juego de tablero sobre la protección del Mediterráneo, con una expansión sobre economía azul y educación financiera."
+    "topics": [
+      "ocean-literacy",
+      "blue-economy",
+      "educational-games"
+    ],
+    "subtitle": {
+      "en": "Guardianes del Mediterráneo",
+      "es": "Guardianes del Mediterráneo"
     },
-    "audience": { "en": "[Educational level — to be confirmed]", "es": "[Nivel educativo — por confirmar]" },
-    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "team": { "en": "[Team & institutions — to be confirmed]", "es": "[Equipo e instituciones — por confirmar]" },
-    "page": null
+    "type": {
+      "en": "Board game",
+      "es": "Juego de tablero"
+    },
+    "tagline": {
+      "en": "One sea, competing priorities.",
+      "es": "Un mar, prioridades distintas."
+    },
+    "summary": {
+      "en": "A strategy game about the blue economy. Manage fishing, aquaculture, tourism and conservation while keeping the Mediterranean ecosystem from collapsing.",
+      "es": "Un juego de estrategia sobre economía azul. Toma decisiones sobre pesca, acuicultura, turismo y conservación para evitar que el ecosistema mediterráneo colapse."
+    },
+    "audience": {
+      "en": "Secondary education, Bachillerato and higher education.",
+      "es": "ESO, Bachillerato y educación superior."
+    },
+    "role": {
+      "en": "Co-author and game co-designer.",
+      "es": "Coautora y codiseñadora del juego."
+    },
+    "team": {
+      "en": "[Full project credits to confirm]",
+      "es": "[Créditos completos por confirmar]"
+    },
+    "page": {
+      "lede": {
+        "en": "Can you meet your own goal without pushing the Mediterranean towards collapse?",
+        "es": "¿Puedes cumplir tu objetivo sin llevar al Mediterráneo al colapso?"
+      },
+      "whatItIs": {
+        "en": "Players place pieces in marine, coastal and land locations to pursue activities including fishing, aquaculture, tourism, research and conservation. They collect food, economy and health resources and track the combined environmental impact. Each player has a private goal, but everyone loses if the shared ecosystem collapses.",
+        "es": "Cada participante coloca fichas en zonas marinas, costeras y terrestres para realizar actividades como pesca, acuicultura, turismo, investigación o conservación. Las decisiones generan recursos de alimento, economía y salud, y su impacto ambiental se valora en conjunto. Cada persona tiene un objetivo propio, pero el colapso del ecosistema supone la derrota de todos."
+      },
+      "pieces": [
+        {
+          "title": {
+            "en": "Board and action pieces",
+            "es": "Tablero y fichas de acción"
+          },
+          "text": {
+            "en": "Choose where to act and weigh the benefits of each activity.",
+            "es": "Elige dónde actuar y valora los beneficios de cada actividad."
+          }
+        },
+        {
+          "title": {
+            "en": "Event cards",
+            "es": "Cartas de evento"
+          },
+          "text": {
+            "en": "Heatwaves, pollution or fishing closures change the conditions for the round.",
+            "es": "Las olas de calor, la contaminación o las vedas cambian las condiciones de la ronda."
+          }
+        },
+        {
+          "title": {
+            "en": "Ecosystem tracker",
+            "es": "Indicador del ecosistema"
+          },
+          "text": {
+            "en": "Tracks the shared state from balance to stress, degradation and collapse.",
+            "es": "Muestra el estado compartido: equilibrio, estrés, degradación y colapso."
+          }
+        }
+      ],
+      "purpose": {
+        "en": "A debrief connects the game to real blue economy decisions. Groups discuss how jobs, food, public well-being and conservation depend on a healthy sea, and what they would do differently in a second game.",
+        "es": "La reflexión final conecta la partida con decisiones reales de la economía azul. El grupo debate cómo dependen de un mar sano el empleo, la alimentación y el bienestar, y qué cambiaría en una segunda partida."
+      },
+      "gallery": [],
+      "credits": [],
+      "links": []
+    }
   },
   {
     "id": "marine-dobble",
@@ -73,22 +206,98 @@
     "order": 3,
     "featured": true,
     "category": "cards",
-    "status": "to-confirm",
+    "status": "completed",
     "availability": "to-confirm",
     "motif": "assets/img/motifs/marine-dobble.svg",
     "tint": "#CFDCEB",
-    "topics": ["marine-ecosystems", "educational-games"],
-    "subtitle": { "en": "Spot-the-match, marine edition", "es": "Encuentra la pareja, edición marina" },
-    "type": { "en": "Card game", "es": "Juego de cartas" },
-    "tagline": { "en": "Spot the match, marine edition.", "es": "Encuentra la pareja, edición marina." },
-    "summary": {
-      "en": "A marine-themed take on the spot-the-match card game. [Educational purpose to be described]",
-      "es": "Una versión marina del juego de cartas de encontrar el símbolo común. [Finalidad educativa por describir]"
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "educational-games"
+    ],
+    "subtitle": {
+      "en": "Biodiversity on the Andalusian coast",
+      "es": "Biodiversidad de la costa andaluza"
     },
-    "audience": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "team": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "page": null
+    "type": {
+      "en": "Card game",
+      "es": "Juego de cartas"
+    },
+    "tagline": {
+      "en": "Spot the species two cards share.",
+      "es": "Encuentra la especie que comparten dos cartas."
+    },
+    "summary": {
+      "en": "Find the marine species two cards share. This classroom activity uses familiar game mechanics to introduce local biodiversity and start a conversation about conservation.",
+      "es": "Encuentra la especie marina que comparten dos cartas. El juego sirve para reconocer la biodiversidad del entorno y abrir una conversación sobre su conservación."
+    },
+    "audience": {
+      "en": "Tested with Year 7 pupils (1.º de ESO), aged 12–13.",
+      "es": "Probado en 1.º de ESO, con alumnado de 12 a 13 años."
+    },
+    "role": {
+      "en": "Co-design and research.",
+      "es": "Codiseño e investigación."
+    },
+    "team": {
+      "en": "Lorena Ruiz and Carmen Garrido-Pérez.",
+      "es": "Lorena Ruiz y Carmen Garrido-Pérez."
+    },
+    "page": {
+      "lede": {
+        "en": "Which animal appears on both cards?",
+        "es": "¿Qué animal aparece en las dos cartas?"
+      },
+      "whatItIs": {
+        "en": "Marine Dobble adapts the spot-the-match format with illustrations of species from the Andalusian coast. Finding the shared species is the start of the activity. Naming it and discussing where it lives connect a quick round of play with the local marine environment.",
+        "es": "Marine Dobble adapta la mecánica de encontrar el símbolo común con ilustraciones de especies de la costa andaluza. La partida comienza al identificar la especie repetida. Nombrarla y conversar sobre dónde vive permite relacionar el juego con el entorno marino cercano."
+      },
+      "pieces": [
+        {
+          "title": {
+            "en": "Illustrated cards",
+            "es": "Cartas ilustradas"
+          },
+          "text": {
+            "en": "Compare cards and point out the shared species.",
+            "es": "Compara las cartas y señala la especie compartida."
+          }
+        },
+        {
+          "title": {
+            "en": "Facilitated workshop",
+            "es": "Taller guiado"
+          },
+          "text": {
+            "en": "Play and discussion create opportunities to link species, habitats and human impacts.",
+            "es": "El juego y la conversación ayudan a relacionar especies, hábitats e impactos humanos."
+          }
+        }
+      ],
+      "purpose": {
+        "en": "The resource introduces ocean literacy through local biodiversity. Its first classroom study observed five groups in Cádiz and documented their participation and conversations during the workshop.",
+        "es": "El recurso introduce la cultura oceánica a partir de la biodiversidad local. Un primer estudio de aula observó a cinco grupos de Cádiz y documentó su participación y sus conversaciones durante el taller."
+      },
+      "gallery": [],
+      "credits": [
+        {
+          "role": {
+            "en": "Co-design",
+            "es": "Codiseño"
+          },
+          "who": "Carmen Brenes-Cuevas, Lorena Ruiz, Carmen Garrido-Pérez"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Read the study",
+            "es": "Leer el estudio"
+          },
+          "url": "https://doi.org/10.3390/su172310840"
+        }
+      ]
+    }
   },
   {
     "id": "aquamatch",
@@ -96,44 +305,266 @@
     "order": 4,
     "featured": false,
     "category": "other",
-    "status": "to-confirm",
+    "status": "completed",
     "availability": "to-confirm",
     "motif": "assets/img/motifs/aquamatch.svg",
     "tint": "#D7EDE9",
-    "topics": [],
-    "subtitle": { "en": "[Subtitle]", "es": "[Subtítulo]" },
-    "type": { "en": "[Resource type]", "es": "[Tipo de recurso]" },
-    "tagline": { "en": "[Short tagline]", "es": "[Lema breve]" },
-    "summary": {
-      "en": "[Short description of the resource and its educational purpose]",
-      "es": "[Breve descripción del recurso y su finalidad educativa]"
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "educational-games"
+    ],
+    "subtitle": {
+      "en": "Ecological relationships and non-native species",
+      "es": "Relaciones ecológicas y especies exóticas"
     },
-    "audience": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "team": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "page": null
+    "type": {
+      "en": "Educational game",
+      "es": "Juego educativo"
+    },
+    "tagline": {
+      "en": "Explore how aquatic species interact.",
+      "es": "Explora cómo se relacionan las especies acuáticas."
+    },
+    "summary": {
+      "en": "An educational game about aquatic species and their ecological relationships, with a focus on non-native species.",
+      "es": "Un juego educativo sobre especies acuáticas y sus relaciones ecológicas, con atención a las especies exóticas."
+    },
+    "audience": {
+      "en": "[Intended age and educational level to confirm]",
+      "es": "[Edad y nivel educativo por confirmar]"
+    },
+    "role": {
+      "en": "Co-creator.",
+      "es": "Cocreadora."
+    },
+    "team": {
+      "en": "[Full project credits to confirm]",
+      "es": "[Créditos completos por confirmar]"
+    },
+    "page": {
+      "lede": {
+        "en": "What can change when a species arrives in a new ecosystem?",
+        "es": "¿Qué puede cambiar cuando una especie llega a un ecosistema nuevo?"
+      },
+      "whatItIs": {
+        "en": "AquaMatch is an educational resource registered through the Universidad de Cádiz in 2025. It focuses on relationships among aquatic species and provides a starting point for discussing non-native species. [How to play and components to confirm]",
+        "es": "AquaMatch es un recurso educativo registrado a través de la Universidad de Cádiz en 2025. Se centra en las relaciones entre especies acuáticas y sirve para hablar de especies exóticas. [Mecánica y componentes por confirmar]"
+      },
+      "pieces": [],
+      "purpose": {
+        "en": "Explore how organisms interact with their surroundings and discuss what can happen when species move beyond their original ranges.",
+        "es": "Explorar cómo se relacionan los organismos con su entorno y debatir qué puede ocurrir cuando una especie llega fuera de su área de origen."
+      },
+      "gallery": [],
+      "credits": [],
+      "links": []
+    }
   },
   {
     "id": "la-despensa-del-mar",
     "name": "La despensa del mar",
     "order": 5,
     "featured": false,
-    "category": "other",
-    "status": "to-confirm",
-    "availability": "to-confirm",
+    "category": "tabletop",
+    "status": "in-development",
+    "availability": "not-downloadable",
     "motif": "assets/img/motifs/la-despensa-del-mar.svg",
     "tint": "#E6E1EE",
-    "topics": [],
-    "subtitle": { "en": "The sea’s pantry", "es": "[Subtítulo]" },
-    "type": { "en": "[Resource type]", "es": "[Tipo de recurso]" },
-    "tagline": { "en": "[Short tagline]", "es": "[Lema breve]" },
-    "summary": {
-      "en": "[Short description of the resource and its educational purpose]",
-      "es": "[Breve descripción del recurso y su finalidad educativa]"
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "educational-games",
+      "blue-economy"
+    ],
+    "subtitle": {
+      "en": "From fish market to pantry",
+      "es": "De la lonja a la despensa"
     },
-    "audience": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "role": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "team": { "en": "[To be confirmed]", "es": "[Por confirmar]" },
-    "page": null
+    "type": {
+      "en": "Board and card game",
+      "es": "Juego de tablero y cartas"
+    },
+    "tagline": {
+      "en": "Explore the species behind the fish market.",
+      "es": "Descubre las especies que llegan a la lonja."
+    },
+    "summary": {
+      "en": "Collect Andalusian aquatic species at a fish market and build a pantry that meets your mission, using clues about origin, production and nutrients.",
+      "es": "Reúne especies acuáticas andaluzas en la lonja y completa tu misión usando las pistas de cada carta sobre procedencia, pesca, acuicultura y nutrientes."
+    },
+    "audience": {
+      "en": "Ages 10 and up, with classroom materials for 5.º and 6.º de Primaria.",
+      "es": "Desde los 10 años, con materiales para 5.º y 6.º de Primaria."
+    },
+    "role": {
+      "en": "Co-author and co-designer.",
+      "es": "Coautora y codiseñadora."
+    },
+    "team": {
+      "en": "Universidad de Cádiz and Universidad de Almería.",
+      "es": "Universidad de Cádiz y Universidad de Almería."
+    },
+    "page": {
+      "lede": {
+        "en": "What would you bring home from an Andalusian fish market?",
+        "es": "¿Qué llevarías a tu despensa desde una lonja andaluza?"
+      },
+      "whatItIs": {
+        "en": "Players use clues to collect cards for fish, molluscs, crustaceans and algae. They then choose the combination that best meets their mission and explain it during the final inspection. The advanced version introduces events and traditional dishes.",
+        "es": "Cada participante interpreta pistas para conseguir cartas de peces, moluscos, crustáceos y algas. Después selecciona la combinación que mejor cumple su misión y la explica durante la inspección final. El nivel avanzado incorpora eventos y platos típicos."
+      },
+      "pieces": [
+        {
+          "title": {
+            "en": "Species cards",
+            "es": "Cartas de especies"
+          },
+          "text": {
+            "en": "Read where a specimen comes from, how it was produced and which nutrients the card highlights.",
+            "es": "Identifica de dónde procede cada ejemplar, cómo se obtuvo y qué nutrientes destaca la carta."
+          }
+        },
+        {
+          "title": {
+            "en": "Challenges and missions",
+            "es": "Retos y misiones"
+          },
+          "text": {
+            "en": "Compare cards, make a selection and justify it using the symbols.",
+            "es": "Compara cartas, elige una selección y justifícala con los símbolos."
+          }
+        },
+        {
+          "title": {
+            "en": "Map and explorer guide",
+            "es": "Mapa y cuaderno de exploración"
+          },
+          "text": {
+            "en": "Locate the production areas and explore the species and practices associated with them.",
+            "es": "Localiza zonas de procedencia y conoce sus especies y prácticas."
+          }
+        }
+      ],
+      "purpose": {
+        "en": "The game introduces Andalusian aquatic biodiversity, the difference between fishing and aquaculture, and the links between aquatic food, local culture and ecosystem care.",
+        "es": "El juego acerca la biodiversidad acuática andaluza, permite distinguir pesca y acuicultura y relaciona los alimentos acuáticos con la cultura local y el cuidado de los ecosistemas."
+      },
+      "gallery": [],
+      "credits": [
+        {
+          "role": {
+            "en": "Project team",
+            "es": "Equipo del proyecto"
+          },
+          "who": "Universidad de Cádiz y Universidad de Almería"
+        },
+        {
+          "role": {
+            "en": "Funding",
+            "es": "Financiación"
+          },
+          "who": "Junta de Andalucía"
+        },
+        {
+          "role": {
+            "en": "Co-design",
+            "es": "Codiseño"
+          },
+          "who": "Carmen Brenes-Cuevas"
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "id": "escape-box-oceanos",
+    "name": "Escape Box: Océanos",
+    "order": 6,
+    "featured": false,
+    "category": "other",
+    "status": "completed",
+    "availability": "to-confirm",
+    "motif": "assets/img/motifs/_generic.svg",
+    "tint": "#D7EDE9",
+    "topics": [
+      "marine-plastics",
+      "environmental-education",
+      "educational-games",
+      "ocean-literacy"
+    ],
+    "subtitle": {
+      "en": "Marine plastic pollution",
+      "es": "Contaminación marina por plásticos"
+    },
+    "type": {
+      "en": "Escape box",
+      "es": "Caja de escape"
+    },
+    "tagline": {
+      "en": "Solve the clues, trace the plastic.",
+      "es": "Resuelve las pistas, sigue el plástico."
+    },
+    "summary": {
+      "en": "A cooperative classroom challenge about marine plastic pollution. Use clues and scientific evidence to open boxes and discuss how pollution affects ecosystems and health.",
+      "es": "Un reto cooperativo sobre contaminación marina por plásticos. Los equipos usan pistas y evidencias científicas para abrir cajas y hablar de los efectos de la contaminación."
+    },
+    "audience": {
+      "en": "Secondary education. Tested in 1.º de ESO.",
+      "es": "Educación Secundaria. Probado en 1.º de ESO."
+    },
+    "role": {
+      "en": "Co-design and research.",
+      "es": "Codiseño e investigación."
+    },
+    "team": {
+      "en": "Lourdes Aragón, Universidad de Cádiz.",
+      "es": "Lourdes Aragón, Universidad de Cádiz."
+    },
+    "page": {
+      "lede": {
+        "en": "What do the clues in the suitcase tell us about the ocean?",
+        "es": "¿Qué cuentan las pistas de la maleta sobre el océano?"
+      },
+      "whatItIs": {
+        "en": "Teams receive a suitcase containing objects and clues. They solve a sequence of challenges about plastics and changes in marine ecosystems to open a series of boxes. The group then discusses the links between the health of people, animals and the environment.",
+        "es": "Los equipos reciben una maleta con objetos y pistas. Para abrir las cajas, resuelven retos sobre los plásticos y los cambios en los ecosistemas marinos. Después ponen en común cómo se relacionan la salud humana, la animal y la del medio ambiente."
+      },
+      "pieces": [
+        {
+          "title": {
+            "en": "Suitcase and locked boxes",
+            "es": "Maleta y cajas cerradas"
+          },
+          "text": {
+            "en": "Teams combine clues and scientific ideas to open the boxes.",
+            "es": "Los equipos combinan pistas e ideas científicas para abrir las cajas."
+          }
+        }
+      ],
+      "purpose": {
+        "en": "Use a One Health perspective to discuss shared responses to marine plastic pollution. The published teaching proposal was implemented in three secondary classrooms in Cádiz.",
+        "es": "Usar el enfoque Una Sola Salud para debatir respuestas colectivas a la contaminación marina por plásticos. La propuesta publicada se llevó a tres aulas de Secundaria en Cádiz."
+      },
+      "gallery": [],
+      "credits": [
+        {
+          "role": {
+            "en": "Co-design",
+            "es": "Codiseño"
+          },
+          "who": "Lourdes Aragón, Carmen Brenes-Cuevas"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Read the study",
+            "es": "Leer el estudio"
+          },
+          "url": "https://doi.org/10.3390/su17167528"
+        }
+      ]
+    }
   }
 ]
