@@ -34,6 +34,72 @@
     }
   },
   {
+    "id": "2026-del-oceano-al-aula",
+    "selected": true,
+    "placeholder": false,
+    "year": 2026,
+    "status": "published",
+    "volume": "",
+    "issue": "",
+    "doi": "",
+    "pdf": "",
+    "language": "es",
+    "projects": [],
+    "figure": null,
+    "openAccess": false,
+    "type": "book-chapter",
+    "title": "Del océano al aula: uso de la estrategia didáctica de modelización para comprender y sensibilizar sobre la circulación global oceánica como regulador climático",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "Mateo Aguado"
+    ],
+    "venue": "Cartografías de la educación investigación e innovación en tiempos de cambio. Dykinson",
+    "pages": "534–541",
+    "url": "https://www.dykinson.com/libros/cartografias-de-la-educacion-investigacion-e-innovacion-en-tiempos-de-cambio-9791370474867/",
+    "topics": [
+      "modelling",
+      "climate",
+      "ocean-literacy"
+    ],
+    "summary": {
+      "en": "We propose six sessions for Bachillerato to explore how global ocean circulation regulates climate. The sequence combines model building with an escape box to help students explain how the ocean redistributes heat.",
+      "es": "Proponemos seis sesiones para que el alumnado de Bachillerato explore cómo la circulación global oceánica regula el clima. La secuencia combina la construcción de modelos y un escape box para explicar cómo el océano redistribuye el calor."
+    }
+  },
+  {
+    "id": "2026-progresion-modelos-clima",
+    "selected": false,
+    "placeholder": false,
+    "year": 2026,
+    "status": "published",
+    "volume": "",
+    "issue": "",
+    "doi": "",
+    "pdf": "",
+    "language": "es",
+    "projects": [],
+    "figure": null,
+    "openAccess": true,
+    "type": "conference",
+    "title": "Progresión de los modelos sobre regulación climática en estudiantes de Bachillerato",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "María Armario",
+      "Natalia Jiménez-Tenorio"
+    ],
+    "venue": "Educación científica transformadora: pensamiento crítico y compromiso para la justicia social y planetaria. Actas de los 32 Encuentros de Didáctica de las Ciencias Experimentales",
+    "pages": "856–861",
+    "url": "https://web-argitalpena.adm.ehu.es/pdf/USOPD268439.pdf#page=856",
+    "topics": [
+      "modelling",
+      "climate"
+    ],
+    "summary": {
+      "en": "We compared explanations written by first-year Bachillerato students before and after a modelling sequence. The later explanations connected the processes more often, although explaining how all three work together remained the hardest part.",
+      "es": "Comparamos las explicaciones escritas del alumnado de 1.º de Bachillerato antes y después de una secuencia de modelización. Al final conectaban más los procesos, aunque explicar cómo funcionan juntos los tres siguió siendo lo más difícil."
+    }
+  },
+  {
     "id": "2025-marine-dobble",
     "selected": true,
     "placeholder": false,
@@ -106,7 +172,7 @@
   },
   {
     "id": "2024-las-orcas",
-    "selected": true,
+    "selected": false,
     "placeholder": false,
     "year": 2024,
     "type": "journal-article",
