@@ -75,8 +75,8 @@ Related publications appear automatically on the project page when a publication
 | `selected` | boolean | Shown on the home page (max 4) |
 | `placeholder` | boolean | `true` while the entry is not yet confirmed. Remove once real |
 | `year` | number or `null` | |
-| `type` | `journal-article` \| `book-chapter` \| `book` \| `conference` \| `report` \| `thesis` \| `outreach` | |
-| `status` | `published` \| `in-press` \| `under-review` \| `to-confirm` | |
+| `type` | `journal-article` \| `book-chapter` \| `book` \| `conference` \| `report` \| `thesis` \| `outreach` \| `preprint` | |
+| `status` | `published` \| `presented` \| `in-press` \| `under-review` \| `to-confirm` | |
 | `title` | string | Original language, exactly as published |
 | `authors` | string[] | In publication order, written as published (e.g. "Brenes-Cuevas, C.") or full names, but consistent across entries. Anything containing "Brenes" is highlighted |
 | `venue` | string | Journal, book (with editors/publisher), or conference |

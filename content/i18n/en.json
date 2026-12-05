@@ -194,13 +194,15 @@
       "conference": "Conference paper",
       "report": "Report",
       "thesis": "Thesis",
-      "outreach": "Outreach"
+      "outreach": "Outreach",
+      "preprint": "Preprint"
     },
     "status": {
       "published": "Published",
       "in-press": "In press",
       "under-review": "Under review",
-      "to-confirm": "Status to confirm"
+      "to-confirm": "Status to confirm",
+      "presented": "Presented"
     },
     "doi": "DOI",
     "pdf": "PDF",
@@ -215,7 +217,7 @@
     "relatedProjects": "Related projects",
     "topics": "Topics",
     "allTitle": "Publications",
-    "allIntro": "Articles, chapters and conference contributions on science education, ocean literacy and educational games. Filter by topic, type, year or project.",
+    "allIntro": "Browse articles, chapters, conference contributions, preprints and degree projects by topic, type, year or project.",
     "search": "Search",
     "searchPlaceholder": "Title, author, journal…",
     "filterYear": "Year",

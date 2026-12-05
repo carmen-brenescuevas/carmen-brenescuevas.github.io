@@ -194,13 +194,15 @@
       "conference": "Comunicación en congreso",
       "report": "Informe",
       "thesis": "Tesis",
-      "outreach": "Divulgación"
+      "outreach": "Divulgación",
+      "preprint": "Prepublicación"
     },
     "status": {
       "published": "Publicado",
       "in-press": "En prensa",
       "under-review": "En revisión",
-      "to-confirm": "Estado por confirmar"
+      "to-confirm": "Estado por confirmar",
+      "presented": "Presentado"
     },
     "doi": "DOI",
     "pdf": "PDF",
@@ -215,7 +217,7 @@
     "relatedProjects": "Proyectos relacionados",
     "topics": "Temas",
     "allTitle": "Publicaciones",
-    "allIntro": "Artículos, capítulos y comunicaciones sobre educación científica, cultura oceánica y juegos educativos. Filtra por tema, tipo, año o proyecto.",
+    "allIntro": "Explora artículos, capítulos, contribuciones a congresos, prepublicaciones y trabajos académicos por tema, tipo, año o proyecto.",
     "search": "Buscar",
     "searchPlaceholder": "Título, autoría, revista…",
     "filterYear": "Año",

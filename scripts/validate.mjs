@@ -55,7 +55,7 @@ if (site) {
     site.networks.forEach((network, i) => {
       const field = `site.networks[${i}]`;
       bi(network?.label, `${field}.label`);
-      if (typeof network?.url !== 'string' || URL.parse(network.url)?.protocol !== 'https:') {
+      if (typeof network?.url !== 'string' || !URL.canParse(network.url) || new URL(network.url).protocol !== 'https:') {
         errors.push(`${field}.url: must be an HTTPS URL`);
       }
     });
@@ -97,8 +97,8 @@ projects.forEach((p) => {
 });
 
 // publications
-const TYPES = ['journal-article', 'book-chapter', 'book', 'conference', 'report', 'thesis', 'outreach'];
-const PSTATUS = ['published', 'in-press', 'under-review', 'to-confirm'];
+const TYPES = ['journal-article', 'book-chapter', 'book', 'conference', 'report', 'thesis', 'outreach', 'preprint'];
+const PSTATUS = ['published', 'presented', 'in-press', 'under-review', 'to-confirm'];
 unique(pubs, 'publications');
 pubs.forEach((p) => {
   const w = `publications[${p.id}]`;

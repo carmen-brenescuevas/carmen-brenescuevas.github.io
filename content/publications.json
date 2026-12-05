@@ -145,15 +145,15 @@
     "year": 2025,
     "type": "book-chapter",
     "status": "published",
-    "title": "El mar que nos une, aprende conociéndolo: La acuicultura en las aulas de educación secundaria",
+    "title": "El mar que nos une, aprende conociéndolo: la acuicultura en las aulas de Educación Secundaria",
     "authors": [
-      "M. del C. Brenes-Cuevas",
-      "M. Torres"
+      "María del Carmen Brenes Cuevas",
+      "Miguel Torres Rodríguez"
     ],
-    "venue": "Dykinson",
+    "venue": "Desafíos y oportunidades de la Innovación e Investigación en la Educación Superior · Dykinson",
     "volume": "",
     "issue": "",
-    "pages": "",
+    "pages": "183–191",
     "doi": "",
     "url": "",
     "pdf": "",
@@ -220,9 +220,9 @@
     "venue": "Investigación para la mejora de las prácticas educativas desde una perspectiva holística · Dykinson",
     "volume": "",
     "issue": "",
-    "pages": "",
+    "pages": "1401–1415",
     "doi": "",
-    "url": "",
+    "url": "https://rodin.uca.es/handle/10498/34212",
     "pdf": "",
     "openAccess": null,
     "language": "es",
@@ -269,5 +269,305 @@
       "en": "The chapter describes how the scientific coordination team connected marine research, participating teams and outreach in ThinkInAzul Andalucía.",
       "es": "El capítulo explica cómo el equipo de dirección científica conectó la investigación marina, los grupos participantes y la divulgación en ThinkInAzul Andalucía."
     }
+  },
+  {
+    "id": "2026-marine-plastics-teacher-education",
+    "selected": false,
+    "placeholder": false,
+    "year": 2026,
+    "type": "conference",
+    "status": "published",
+    "title": "Study of the Impact of a Teaching-Learning Sequence on Marine Plastic Pollution: Transformative Environmental Education and Serious Games in Initial Teacher Education",
+    "authors": [
+      "Lourdes Aragón",
+      "Carmen Brenes-Cuevas"
+    ],
+    "venue": "Proceedings · The 1st International Online Conference on Education Sciences",
+    "volume": "145",
+    "issue": "1",
+    "pages": "20",
+    "doi": "10.3390/proceedings2026145020",
+    "url": "",
+    "pdf": "",
+    "openAccess": true,
+    "language": "en",
+    "topics": [
+      "marine-plastics",
+      "teacher-education",
+      "educational-games",
+      "environmental-education"
+    ],
+    "projects": [
+      "escape-box-oceanos"
+    ],
+    "summary": {
+      "en": "Twenty-five future primary teachers at the Universidad de Cádiz completed a teaching sequence centred on an escape box. Their explanations after the activity connected marine plastic pollution more clearly with the health of people, animals and ecosystems.",
+      "es": "Veinticinco futuros docentes de Primaria de la Universidad de Cádiz realizaron una secuencia centrada en una caja de escape. Tras la actividad, sus explicaciones relacionaron con más claridad la contaminación por plásticos con la salud de las personas, los animales y los ecosistemas."
+    },
+    "figure": null
+  },
+  {
+    "id": "2025-marine-dobble-preprint",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "preprint",
+    "status": "published",
+    "title": "Integrating Ocean Literacy into Secondary Education through Gamification: The Case of Marine Dobble",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "Lorena Ruíz",
+      "Carmen Garrido"
+    ],
+    "venue": "Preprints.org",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.20944/preprints202510.1906.v1",
+    "url": "",
+    "pdf": "",
+    "openAccess": true,
+    "language": "en",
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "educational-games"
+    ],
+    "projects": [
+      "marine-dobble"
+    ],
+    "summary": {
+      "en": "An early version of the Marine Dobble study, based on a workshop in five secondary school classes in Cádiz. The final peer-reviewed article is also listed on this site.",
+      "es": "Versión preliminar del estudio sobre Marine Dobble, basado en un taller en cinco aulas de Secundaria de Cádiz. La versión final revisada por pares también está en esta web."
+    },
+    "figure": null
+  },
+  {
+    "id": "2025-greenhouse-effect-esera",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "conference",
+    "status": "presented",
+    "title": "Alternative Conceptions About the Greenhouse Effect: An Analysis Across Educational Stages",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "María Armario",
+      "Natalia Jiménez-Tenorio"
+    ],
+    "venue": "16th Conference of the European Science Education Research Association (ESERA), Copenhagen",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "en",
+    "topics": [
+      "climate",
+      "modelling"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "A conference presentation on how learners at different stages explain the greenhouse effect, and on difficulties to consider when teaching it.",
+      "es": "Comunicación sobre cómo explica el alumnado de distintas etapas el efecto invernadero y qué dificultades conviene tener en cuenta al enseñarlo."
+    },
+    "figure": null
+  },
+  {
+    "id": "2025-cultura-oceanica-aula",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "conference",
+    "status": "published",
+    "title": "Cultura Oceánica para proteger la biodiversidad: Una experiencia de aula",
+    "authors": [
+      "María Armario",
+      "Blanca Puig",
+      "María del Carmen Brenes Cuevas"
+    ],
+    "venue": "Actas electrónicas del XII Congreso Internacional en Investigación en Didáctica de las Ciencias",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://produccioncientifica.uca.es/documentos/693db9efe3267c0cf7d477d6",
+    "pdf": "",
+    "openAccess": true,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "modelling"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "A classroom study with first-year Bachillerato students examined an ocean literacy sequence. Students made progress in explaining marine biodiversity through models, although some difficulties persisted.",
+      "es": "El trabajo analiza una secuencia de cultura oceánica en 1.º de Bachillerato. El alumnado avanzó en sus explicaciones mediante modelos, aunque persistieron algunas dificultades."
+    },
+    "figure": null
+  },
+  {
+    "id": "2025-marine-dobble-actas",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "conference",
+    "status": "published",
+    "title": "Marine Dobble: una propuesta gamificada para introducir la Cultura Oceánica en el aula",
+    "authors": [
+      "C. Brenes-Cuevas",
+      "L. Ruiz",
+      "C. Garrido"
+    ],
+    "venue": "Libro de Actas V Congreso Internacional Jóvenes Investigadores del Mar",
+    "volume": "",
+    "issue": "",
+    "pages": "158–159",
+    "doi": "",
+    "url": "https://produccioncientifica.uca.es/documentos/6a2c6dffbe9bca6fee0af9e6",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "marine-ecosystems",
+      "educational-games"
+    ],
+    "projects": [
+      "marine-dobble"
+    ],
+    "summary": {
+      "en": "A conference contribution presenting Marine Dobble as an activity to introduce local marine biodiversity and ocean literacy in the classroom.",
+      "es": "Comunicación en actas que presenta Marine Dobble como actividad para introducir la biodiversidad marina local y la cultura oceánica en el aula."
+    },
+    "figure": null
+  },
+  {
+    "id": "2024-escala-regulacion-clima-siec",
+    "selected": false,
+    "placeholder": false,
+    "year": 2024,
+    "type": "conference",
+    "status": "presented",
+    "title": "Elaboración y validación de una escala de valoración para evaluar los saberes sobre el modelo escolar de la regulación del clima",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "María Armario",
+      "Natalia Jiménez-Tenorio"
+    ],
+    "venue": "VII Simposio Internacional de Enseñanza de las Ciencias (SIEC 2024)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://siec2024.webs.uvigo.es/",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "climate",
+      "modelling"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "A presentation on developing and validating a rubric to assess students’ understanding of the school model of climate regulation.",
+      "es": "Comunicación sobre cómo se desarrolló y validó una escala para evaluar la comprensión del modelo escolar de la regulación del clima."
+    },
+    "figure": null
+  },
+  {
+    "id": "2024-concepciones-clima-ciei",
+    "selected": false,
+    "placeholder": false,
+    "year": 2024,
+    "type": "conference",
+    "status": "presented",
+    "title": "Concepciones de estudiantes de secundaria sobre la regulación del clima del planeta",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "María Armario",
+      "Natalia Jiménez-Tenorio"
+    ],
+    "venue": "XVII Congreso Internacional de Educación e Innovación (CIEI)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "climate",
+      "modelling"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "A conference presentation on the ideas secondary school students use to explain how Earth’s climate is regulated.",
+      "es": "Comunicación sobre las ideas que utiliza el alumnado de Secundaria para explicar cómo se regula el clima del planeta."
+    },
+    "figure": null
+  },
+  {
+    "id": "2023-tfm-rubrica-clima",
+    "selected": false,
+    "placeholder": false,
+    "year": 2023,
+    "type": "thesis",
+    "status": "published",
+    "title": "Elaboración y validación de una rúbrica para evaluar el conocimiento acerca del modelo de regulación del clima en el planeta en alumnos de 3º y 4º de la ESO.",
+    "authors": [
+      "María del Carmen Brenes Cuevas"
+    ],
+    "venue": "Trabajo Fin de Máster · Universidad de Cádiz",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://rodin.uca.es/handle/10498/29350",
+    "pdf": "",
+    "openAccess": true,
+    "language": "es",
+    "topics": [
+      "climate",
+      "modelling"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "A master’s project that developed a rubric for assessing how students in the third and fourth years of compulsory secondary education explain climate regulation.",
+      "es": "Trabajo de fin de máster que desarrolla una rúbrica para evaluar cómo explica la regulación climática el alumnado de 3.º y 4.º de ESO."
+    },
+    "figure": null
+  },
+  {
+    "id": "2016-tfg-microbiota",
+    "selected": false,
+    "placeholder": false,
+    "year": 2016,
+    "type": "thesis",
+    "status": "published",
+    "title": "Estudio comparativo de la microbiota presente en aguas residuales procedentes de diferentes centros del campus de Puerto Real de la Universidad de Cádiz",
+    "authors": [
+      "María del Carmen Brenes Cuevas"
+    ],
+    "venue": "Trabajo Fin de Grado · Universidad de Cádiz",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://rodin.uca.es/handle/10498/29366",
+    "pdf": "",
+    "openAccess": true,
+    "language": "es",
+    "topics": [],
+    "projects": [],
+    "summary": {
+      "en": "An undergraduate project comparing microbial communities in wastewater from different facilities on the Puerto Real campus.",
+      "es": "Trabajo de fin de grado que compara la microbiota de aguas residuales de diferentes centros del campus de Puerto Real."
+    },
+    "figure": null
   }
 ]
