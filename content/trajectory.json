@@ -15,21 +15,6 @@
     "confirmed": true
   },
   {
-    "id": "nmea",
-    "track": "side",
-    "kind": "work",
-    "period": "2026–",
-    "title": {
-      "en": "National Marine Educators Association",
-      "es": "National Marine Educators Association"
-    },
-    "detail": {
-      "en": "Board member and co-chair of the International Committee.",
-      "es": "Miembro de la Junta Directiva y copresidenta del Comité Internacional."
-    },
-    "confirmed": true
-  },
-  {
     "id": "oyster",
     "track": "side",
     "kind": "work",
