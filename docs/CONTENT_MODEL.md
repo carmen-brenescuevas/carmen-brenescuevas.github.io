@@ -17,6 +17,7 @@ Run `node scripts/validate.mjs` after any edit.
 | `institution` | bi | Full institutional affiliation |
 | `links.linkedin` | URL or `""` | Main contact. Empty → placeholder note shown |
 | `links.orcid`, `links.googleScholar`, `links.researchGate`, `links.institutionalPage` | URL or `""` | Empty → "[to be confirmed]" pill |
+| `networks` | `{ label: bi, url: HTTPS URL }[]` | Links in Networks & collaborations |
 | `portrait.src` | path or `""` | e.g. `assets/img/portrait.jpg` (square-ish, ≥ 600 px, < 300 KB) |
 | `portrait.alt` | bi | |
 
@@ -26,7 +27,6 @@ These hold interface strings and section copy, in nested keys. **Both files must
 
 - `hero.*`: tagline, intro, support, CTAs
 - `about.p1`, `about.p2`: about paragraphs
-- `about.networks`: list of network/collaboration pills
 - `research.lines[]`: the four research lines `{title, text, topic}`. `topic` links to the filtered publications page
 - `zones.*`: the field notes (ocean facts) for each zone
 - `depth.0`…`depth.5`: depth labels

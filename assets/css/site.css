@@ -100,6 +100,8 @@ h1, h2, h3, p { margin: 0; }
 a.tag:hover { background: var(--z1); color: var(--ink); }
 .tag--project { border-color: transparent; background: var(--z1); color: var(--ink); }
 .dashed-pill { padding: 8px 14px; border-radius: 999px; border: 1px dashed var(--teal); font-size: 13.5px; color: #0E3A47; }
+#networks a.dashed-pill { display: inline-flex; align-items: center; min-height: 44px; }
+#networks a.dashed-pill:hover, #networks a.dashed-pill:focus-visible { background: var(--on-dark); }
 .on-dark .dashed-pill { border-color: rgba(158,216,203,.6); color: var(--on-dark); }
 .badge { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
 .badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }

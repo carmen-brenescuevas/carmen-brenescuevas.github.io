@@ -24,5 +24,42 @@
       "en": "Portrait of Carmen Brenes-Cuevas",
       "es": "Retrato de Carmen Brenes-Cuevas"
     }
-  }
+  },
+  "networks": [
+    {
+      "label": {
+        "en": "HUM-462 · Desarrollo Profesional del Docente (Universidad de Cádiz)",
+        "es": "HUM-462 · Desarrollo Profesional del Docente (Universidad de Cádiz)"
+      },
+      "url": "https://hum462.uca.es/miembros/"
+    },
+    {
+      "label": {
+        "en": "CEI·MAR and ThinkInAzul Andalucía",
+        "es": "CEI·MAR y ThinkInAzul Andalucía"
+      },
+      "url": "https://andalucia-thinkinazul.campusdelmar.com/quienes-somos/"
+    },
+    {
+      "label": {
+        "en": "OYSTER · EuroMarine",
+        "es": "OYSTER · EuroMarine"
+      },
+      "url": "https://euromarinenetwork.eu/oyster-group/"
+    },
+    {
+      "label": {
+        "en": "National Marine Educators Association (NMEA)",
+        "es": "National Marine Educators Association (NMEA)"
+      },
+      "url": "https://www.marine-ed.org/"
+    },
+    {
+      "label": {
+        "en": "REEDUCAMAR · mailing list",
+        "es": "REEDUCAMAR · lista de distribución"
+      },
+      "url": "https://www.miteco.gob.es/es/ceneam/recursos/mini-portales-tematicos/reeducamar.html"
+    }
+  ]
 }

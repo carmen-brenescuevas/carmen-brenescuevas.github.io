@@ -289,7 +289,9 @@ function renderHome() {
     portrait.setAttribute('aria-label', T('about.portraitPlaceholder'));
     portrait.innerHTML = `<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="11" fill="none" stroke="#0E4F5E" stroke-width="2"/><path d="M12 56c3-12 11-17 20-17s17 5 20 17" fill="none" stroke="#0E4F5E" stroke-width="2"/></svg>`;
   }
-  document.getElementById('networks').innerHTML = T('about.networks').map((n) => `<li class="dashed-pill">${esc(n)}</li>`).join('');
+  document.getElementById('networks').innerHTML = (site.networks || []).map(({ label, url }) => {
+    return `<li><a class="dashed-pill" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(L(label))}</a></li>`;
+  }).join('');
 
   // logbook
   document.getElementById('logbook').innerHTML = state.data.trajectory.map((e) => {

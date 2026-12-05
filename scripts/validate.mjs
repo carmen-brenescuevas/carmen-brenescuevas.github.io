@@ -49,6 +49,17 @@ if (en && es) {
 // site
 if (site) {
   bi(site.location, 'site.location');
+  if (!Array.isArray(site.networks)) {
+    errors.push('site.networks: must be an array');
+  } else {
+    site.networks.forEach((network, i) => {
+      const field = `site.networks[${i}]`;
+      bi(network?.label, `${field}.label`);
+      if (typeof network?.url !== 'string' || URL.parse(network.url)?.protocol !== 'https:') {
+        errors.push(`${field}.url: must be an HTTPS URL`);
+      }
+    });
+  }
   if (site.portrait && site.portrait.src) { fileExists(site.portrait.src, 'site.portrait.src'); bi(site.portrait.alt, 'site.portrait.alt'); }
   if (!site.links || !site.links.linkedin) warnings.push('site.links.linkedin is empty (contact button shows a placeholder)');
 }

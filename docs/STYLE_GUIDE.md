@@ -58,6 +58,7 @@ Use only the tokens in `assets/css/site.css` (`:root`). Key rules:
 | Status badge | `.badge .badge--<status>` | Project status |
 | Project card | rendered from `projects.json` | Never hand-write cards |
 | Publication card | rendered from `publications.json` | Never hand-write cards |
+| Network link | `#networks a.dashed-pill` | Bilingual link with a 44 px touch target |
 | Logbook item | rendered from `trajectory.json` | `track: "side"` for secondary chapters |
 
 ## 6. Project illustrations ("motifs")
