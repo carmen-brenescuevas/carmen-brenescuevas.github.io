@@ -91,6 +91,22 @@
     "confirmed": true
   },
   {
+    "id": "acuituits-second-prize",
+    "track": "side",
+    "kind": "research",
+    "period": "2025",
+    "title": {
+      "en": "Second prize in Acuituits",
+      "es": "Segundo premio en Acuituits"
+    },
+    "detail": {
+      "en": "I shared this award with Miguel Torres Rodríguez for a communication on aquaculture as an educational resource at the XI Jornadas de Acuicultura en el Litoral Suratlántico in Huelva.",
+      "es": "Compartí este premio con Miguel Torres Rodríguez por una comunicación sobre la acuicultura como recurso educativo en las XI Jornadas de Acuicultura en el Litoral Suratlántico, en Huelva."
+    },
+    "confirmed": true,
+    "url": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/sites/default/files/IFAPA%20Galer%C3%ADa%20docs/programa-definitivo-xi-jals.pdf"
+  },
+  {
     "id": "teacher-training-master",
     "track": "main",
     "kind": "education",
