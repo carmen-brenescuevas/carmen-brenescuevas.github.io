@@ -55,10 +55,20 @@
   {
     "id": "practice",
     "title": {
-      "en": "Educational practice and knowledge transfer",
-      "es": "Práctica educativa y transferencia"
+      "en": "Teaching innovation and knowledge transfer",
+      "es": "Innovación docente y transferencia"
     },
     "items": [
+      {
+        "en": "REDES (UCA, 2026–27). Marine food webs with future early childhood and secondary teachers.",
+        "es": "REDES (UCA, 2026–27). Redes tróficas marinas con futuro profesorado de Infantil y Secundaria.",
+        "url": "https://carmen-brenescuevas.github.io/project.html?id=redes"
+      },
+      {
+        "en": "Docentes en Juego (UCA, 2025–26). An escape box on marine plastic pollution for future teachers.",
+        "es": "Docentes en Juego (UCA, 2025–26). Caja de escape sobre plásticos marinos para futuros docentes.",
+        "url": "https://doi.org/10.3390/proceedings2026145020"
+      },
       {
         "en": "Using marine food webs to practise counting, comparing quantities and discussing balance with future teachers.",
         "es": "Redes tróficas marinas para trabajar el conteo, la comparación de cantidades y el equilibrio con futuros docentes."
