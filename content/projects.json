@@ -720,7 +720,7 @@
     "featured": false,
     "category": "research",
     "status": "in-development",
-    "motif": "assets/img/motifs/_generic.svg",
+    "motif": "assets/img/motifs/maths.svg",
     "tint": "#CFDCEB",
     "topics": [
       "teacher-education"
