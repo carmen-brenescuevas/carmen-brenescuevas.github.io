@@ -104,7 +104,8 @@
           "who": "Carmen Brenes-Cuevas"
         }
       ],
-      "links": []
+      "links": [],
+      "photosPending": true
     }
   },
   {
@@ -143,12 +144,12 @@
       "es": "ESO, Bachillerato y educación superior."
     },
     "role": {
-      "en": "Co-author and game co-designer.",
-      "es": "Coautora y codiseñadora del juego."
+      "en": "First author and game co-designer.",
+      "es": "Primera autora y codiseñadora del juego."
     },
     "team": {
-      "en": "[Full project credits to confirm]",
-      "es": "[Créditos completos por confirmar]"
+      "en": "Lourdes Aragón and María Isabel Sáez Casado.",
+      "es": "Lourdes Aragón y María Isabel Sáez Casado."
     },
     "page": {
       "lede": {
@@ -196,7 +197,15 @@
         "es": "La reflexión final conecta la partida con decisiones reales de la economía azul. El grupo debate cómo dependen de un mar sano el empleo, la alimentación y el bienestar, y qué cambiaría en una segunda partida."
       },
       "gallery": [],
-      "credits": [],
+      "credits": [
+        {
+          "role": {
+            "en": "Authors",
+            "es": "Autoras"
+          },
+          "who": "Carmen Brenes-Cuevas, Lourdes Aragón, María Isabel Sáez Casado"
+        }
+      ],
       "links": [
         {
           "label": {
@@ -205,7 +214,8 @@
           },
           "url": "https://ismscadiz.es/programa-isms#e-n-accordion-item-2431:~:text=MEDITERRA%3A%20A%20SERIOUS%20GAME%20FOR%20OCEAN%20LITERACY%20EDUCATION%20ACROSS%20COASTAL%20CONTEXTS"
         }
-      ]
+      ],
+      "photosPending": true
     }
   },
   {
@@ -215,7 +225,7 @@
     "featured": true,
     "category": "cards",
     "status": "completed",
-    "availability": "to-confirm",
+    "availability": "listed-online",
     "motif": "assets/img/motifs/marine-dobble.svg",
     "tint": "#CFDCEB",
     "topics": [
@@ -324,15 +334,15 @@
             "es": "Leer el estudio"
           },
           "url": "https://doi.org/10.3390/su172310840"
-        },
-        {
-          "label": {
-            "en": "Marine Dobble in the CENEAM resource guide",
-            "es": "Marine Dobble en la guía de recursos del CENEAM"
-          },
-          "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/centro-de-documentacion-ceneam/Guia_recursos_educacion_ambiental_2026.pdf#page=23"
         }
-      ]
+      ],
+      "resourceLink": {
+        "label": {
+          "en": "View in the CENEAM guide",
+          "es": "Consultar en la guía del CENEAM"
+        },
+        "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/centro-de-documentacion-ceneam/Guia_recursos_educacion_ambiental_2026.pdf#page=23"
+      }
     }
   },
   {
@@ -342,7 +352,7 @@
     "featured": false,
     "category": "cards",
     "status": "completed",
-    "availability": "to-confirm",
+    "availability": "listed-online",
     "motif": "assets/img/motifs/aquamatch.svg",
     "tint": "#D7EDE9",
     "topics": [
@@ -371,12 +381,12 @@
       "es": "Adaptable a distintos contextos educativos."
     },
     "role": {
-      "en": "Co-creator.",
-      "es": "Cocreadora."
+      "en": "Author.",
+      "es": "Autora."
     },
     "team": {
-      "en": "[Full project credits to confirm]",
-      "es": "[Créditos completos por confirmar]"
+      "en": "Campus de Excelencia Internacional del Mar (CEI·MAR).",
+      "es": "Campus de Excelencia Internacional del Mar (CEI·MAR)."
     },
     "page": {
       "lede": {
@@ -414,16 +424,31 @@
         "es": "Explorar cómo se relacionan los organismos con su entorno y debatir qué puede ocurrir cuando una especie llega fuera de su área de origen."
       },
       "gallery": [],
-      "credits": [],
-      "links": [
+      "credits": [
         {
-          "label": {
-            "en": "AquaMatch in the CENEAM resource guide",
-            "es": "AquaMatch en la guía de recursos del CENEAM"
+          "role": {
+            "en": "Author",
+            "es": "Autora"
           },
-          "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/centro-de-documentacion-ceneam/Guia_recursos_educacion_ambiental_2026.pdf#page=23"
+          "who": "Carmen Brenes-Cuevas"
+        },
+        {
+          "role": {
+            "en": "Institutional credit",
+            "es": "Crédito institucional"
+          },
+          "who": "Campus de Excelencia Internacional del Mar (CEI·MAR)"
         }
-      ]
+      ],
+      "links": [],
+      "photosPending": true,
+      "resourceLink": {
+        "label": {
+          "en": "View in the CENEAM guide",
+          "es": "Consultar en la guía del CENEAM"
+        },
+        "url": "https://www.miteco.gob.es/content/dam/miteco/es/ceneam/centro-de-documentacion-ceneam/Guia_recursos_educacion_ambiental_2026.pdf#page=23"
+      }
     }
   },
   {
@@ -463,12 +488,12 @@
       "es": "Desde los 10 años, con materiales para 5.º y 6.º de Primaria."
     },
     "role": {
-      "en": "Co-author and co-designer.",
-      "es": "Coautora y codiseñadora."
+      "en": "First author and game co-designer.",
+      "es": "Primera autora y codiseñadora del juego."
     },
     "team": {
-      "en": "Universidad de Cádiz and Universidad de Almería.",
-      "es": "Universidad de Cádiz y Universidad de Almería."
+      "en": "Lourdes Aragón and María Isabel Sáez Casado (Universidad de Cádiz and Universidad de Almería).",
+      "es": "Lourdes Aragón y María Isabel Sáez Casado (Universidad de Cádiz y Universidad de Almería)."
     },
     "page": {
       "lede": {
@@ -519,6 +544,13 @@
       "credits": [
         {
           "role": {
+            "en": "Authors",
+            "es": "Autoras"
+          },
+          "who": "Carmen Brenes-Cuevas, Lourdes Aragón, María Isabel Sáez Casado"
+        },
+        {
+          "role": {
             "en": "Project team",
             "es": "Equipo del proyecto"
           },
@@ -530,16 +562,10 @@
             "es": "Financiación"
           },
           "who": "Junta de Andalucía"
-        },
-        {
-          "role": {
-            "en": "Co-design",
-            "es": "Codiseño"
-          },
-          "who": "Carmen Brenes-Cuevas"
         }
       ],
-      "links": []
+      "links": [],
+      "photosPending": true
     }
   },
   {

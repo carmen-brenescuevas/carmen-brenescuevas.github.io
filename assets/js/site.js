@@ -231,7 +231,7 @@ function projectCard(p) {
       <div><span class="kind">${esc(L(p.type))}</span><h3>${esc(p.name)}</h3><span class="sub">${esc(L(p.subtitle))}</span></div>
       <p class="desc">${esc(L(p.summary))}</p>
       <dl class="facts">${facts}</dl>
-      <div class="foot"><span class="avail">${ICON.lock}${esc(T('projects.availability.' + p.availability))}</span>${action}</div>
+      <div class="foot"><span class="avail">${p.availability === 'listed-online' ? ICON.arrow : ICON.lock}${esc(T('projects.availability.' + p.availability))}</span>${action}</div>
     </div>
   </article>`;
 }
@@ -410,7 +410,9 @@ function renderProject() {
   const next = sorted[(sorted.indexOf(p) + 1) % sorted.length];
   const relatedPubs = pubsSorted(state.data.publications.filter((x) => (x.projects || []).includes(p.id)));
   const li = state.data.site.links.linkedin || 'index.html#contact';
-  const download = p.availability === 'downloadable' && p.download
+  const access = pg.resourceLink
+    ? `<a class="btn btn-coral" href="${esc(pg.resourceLink.url)}" target="_blank" rel="noopener">${esc(L(pg.resourceLink.label))}${ICON.arrow}</a>`
+    : p.availability === 'downloadable' && p.download
     ? `<a class="btn btn-coral" href="${esc(p.download)}" download>${esc(T('projectPage.download'))}</a>`
     : `<button type="button" class="btn btn-ghost" disabled aria-describedby="dl-note" style="color:#BFD3D0;border-color:rgba(158,216,203,.4)">${ICON.lock}${esc(T('projectPage.dlUnavailable'))}</button><p id="dl-note" style="font-size:13.5px;line-height:1.5;color:#BFD3D0">${esc(T('projectPage.dlNote'))}</p>`;
   const sections = [];
@@ -423,6 +425,8 @@ function renderProject() {
       return `<figure><img src="${esc(src)}" alt="${esc(L(alt))}" loading="lazy"><figcaption>${esc(L(caption))}${attribution}</figcaption></figure>`;
     });
     sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.gallery'))}</h2><div class="gallery">${figures.join('')}</div></section>`);
+  } else if (pg.photosPending) {
+    sections.push(`<p class="dashed-box">${esc(T('projectPage.photosPending'))}</p>`);
   }
   if (pg.credits && pg.credits.length) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.credits'))}</h2><ul class="credits">${pg.credits.map((c) => `<li><span class="role">${esc(L(c.role))}</span><span>${esc(c.who)}</span></li>`).join('')}</ul></section>`);
   if (relatedPubs.length) sections.push(`<section><h2 class="h2-inner">${esc(T('projectPage.relatedPubs'))}</h2><div class="pub-list">${relatedPubs.map(pubCard).join('')}</div></section>`);
@@ -458,7 +462,7 @@ function renderProject() {
             <div><dt>${esc(T('projectPage.status'))}</dt><dd>${esc(T('projects.status.' + p.status))}</dd></div>
             <div><dt>${esc(T('projectPage.availability'))}</dt><dd>${esc(T('projects.availability.' + p.availability))}</dd></div>
           </dl>
-          ${download}
+          ${access}
           <a class="btn btn-coral" href="${esc(li)}"${state.data.site.links.linkedin ? ' target="_blank" rel="noopener"' : ''}>${esc(T('projectPage.ask'))}</a>
         </div>
       </aside>

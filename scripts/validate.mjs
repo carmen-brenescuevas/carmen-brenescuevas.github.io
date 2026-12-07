@@ -74,7 +74,7 @@ const topicIds = new Set(topics.map((t) => t.id));
 
 // projects
 const STATUS = ['in-development', 'available', 'completed', 'to-confirm'];
-const AVAIL = ['not-downloadable', 'downloadable', 'on-request', 'to-confirm'];
+const AVAIL = ['not-downloadable', 'downloadable', 'listed-online', 'on-request', 'to-confirm'];
 const CATS = ['tabletop', 'cards', 'other'];
 unique(projects, 'projects');
 const projectIds = new Set(projects.map((p) => p.id));
@@ -85,12 +85,19 @@ projects.forEach((p) => {
   if (!AVAIL.includes(p.availability)) errors.push(`${w}.availability must be one of ${AVAIL.join(', ')}`);
   if (!CATS.includes(p.category)) errors.push(`${w}.category must be one of ${CATS.join(', ')}`);
   if (p.availability === 'downloadable' && !p.download) errors.push(`${w}: availability is "downloadable" but no "download" file/URL is set`);
+  if (p.availability === 'listed-online' && !p.page?.resourceLink) errors.push(`${w}: add page.resourceLink for an online listing`);
   if (p.download) fileExists(p.download, `${w}.download`);
   if (p.tint && !/^#[0-9A-Fa-f]{6}$/.test(p.tint)) errors.push(`${w}.tint must be a hex colour like #DCEBE6`);
   ['subtitle', 'type', 'tagline', 'summary', 'audience', 'role', 'team'].forEach((k) => bi(p[k], `${w}.${k}`));
   if (p.motif) fileExists(p.motif, `${w}.motif`); else warnings.push(`${w}: no motif (generic illustration will be used)`);
   (p.topics || []).forEach((t) => { if (!topicIds.has(t)) errors.push(`${w}.topics: unknown topic "${t}" (add it to content/topics.json)`); });
   if (p.page) {
+    if (p.page.photosPending !== undefined && typeof p.page.photosPending !== 'boolean') errors.push(`${w}.page.photosPending: must be a boolean`);
+    if (p.page.resourceLink) {
+      const { label, url } = p.page.resourceLink;
+      bi(label, `${w}.page.resourceLink.label`);
+      if (!URL.canParse(url) || new URL(url).protocol !== 'https:') errors.push(`${w}.page.resourceLink.url: must be an HTTPS URL`);
+    }
     ['lede', 'whatItIs', 'purpose'].forEach((k) => bi(p.page[k], `${w}.page.${k}`, { optional: true }));
     (p.page.pieces || []).forEach((x, i) => { bi(x.title, `${w}.page.pieces[${i}].title`); bi(x.text, `${w}.page.pieces[${i}].text`); });
     (p.page.gallery || []).forEach((g, i) => {

@@ -177,6 +177,7 @@
     "availability": {
       "not-downloadable": "No disponible para descarga",
       "downloadable": "Descarga libre",
+      "listed-online": "En la guía del CENEAM",
       "on-request": "Disponible bajo petición",
       "to-confirm": "Disponibilidad por confirmar"
     }
@@ -249,6 +250,7 @@
     "whatItIs": "Qué es",
     "purpose": "Finalidad educativa",
     "gallery": "Galería",
+    "photosPending": "* Fotos del proyecto pendientes de subir.",
     "credits": "Créditos",
     "facts": "De un vistazo",
     "format": "Formato",
