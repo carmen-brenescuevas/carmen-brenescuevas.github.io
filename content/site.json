@@ -54,6 +54,27 @@
         "es": "REEDUCAMAR · lista de distribución"
       },
       "url": "https://www.miteco.gob.es/es/ceneam/recursos/mini-portales-tematicos/reeducamar.html"
+    },
+    {
+      "label": {
+        "en": "National Marine Educators Association (NMEA) · Professional member",
+        "es": "National Marine Educators Association (NMEA) · Miembro profesional"
+      },
+      "url": "https://www.marine-ed.org/"
+    },
+    {
+      "label": {
+        "en": "NMEA · Education Research and Evaluation Committee",
+        "es": "NMEA · Comité de Investigación y Evaluación Educativa"
+      },
+      "url": "https://www.marine-ed.org/committees/education-research-and-evaluation"
+    },
+    {
+      "label": {
+        "en": "NMEA · International Committee",
+        "es": "NMEA · Comité Internacional"
+      },
+      "url": "https://www.marine-ed.org/initiatives/international"
     }
   ]
 }
