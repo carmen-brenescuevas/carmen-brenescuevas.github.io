@@ -635,5 +635,110 @@
       "es": "Trabajo de fin de grado que compara la microbiota de aguas residuales de diferentes centros del campus de Puerto Real."
     },
     "figure": null
+  },
+  {
+    "id": "2025-jis-marine-dobble-transfer",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "conference",
+    "status": "presented",
+    "title": "Marine Dobble: un producto replicable y transferible para promover la cultura oceánica",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "Lorena Ruiz",
+      "Carmen Garrido-Pérez"
+    ],
+    "venue": "V Congreso Internacional Jóvenes Investigadores del Mar (JIS del Mar), Universidad de Huelva",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://andalucia-thinkinazul.campusdelmar.com/thinkinazul-andalucia-celebra-su-ii-sesion-de-productos-transferibles-en-el-jis-del-mar-2025/",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "educational-games"
+    ],
+    "projects": [
+      "marine-dobble"
+    ],
+    "summary": {
+      "en": "Oral presentation in ThinkInAzul Andalucía’s knowledge transfer session, which I also moderated.",
+      "es": "Comunicación oral en la sesión de transferencia de ThinkInAzul Andalucía, que también moderé."
+    },
+    "figure": null
+  },
+  {
+    "id": "2025-jis-acuicultura-recurso",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "conference",
+    "status": "presented",
+    "title": "Acuicultura: ¿Adquisición de conocimiento? La acuicultura como recurso educativo",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "Miguel Torres Rodríguez"
+    ],
+    "venue": "V Congreso Internacional Jóvenes Investigadores del Mar (JIS del Mar), Universidad de Huelva",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://dialnet.unirioja.es/servlet/libro?codigo=1028120",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "blue-economy",
+      "environmental-education"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "Oral presentation on aquaculture as an educational resource.",
+      "es": "Comunicación oral sobre la acuicultura como recurso educativo."
+    },
+    "figure": null
+  },
+  {
+    "id": "2026-gamificacion-cultura-oceanica",
+    "selected": false,
+    "placeholder": false,
+    "year": 2026,
+    "type": "conference",
+    "status": "presented",
+    "title": "La gamificación como estrategia didáctica para promover la cultura oceánica en la educación ambiental",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "Lorena Ruiz",
+      "Carmen Garrido-Pérez"
+    ],
+    "venue": "IX Congreso Iberoamericano sobre Educación y Comunicación Ambiental para la Sustentabilidad",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://andalucia-thinkinazul.campusdelmar.com/thinkinazul-andalucia-participa-en-el-ix-congreso-iberoamericano-sobre-educacion-ambiental-para-la-sustentabilidad/",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "educational-games",
+      "environmental-education"
+    ],
+    "projects": [
+      "marine-dobble",
+      "aquamatch"
+    ],
+    "summary": {
+      "en": "Oral presentation on using Marine Dobble and AquaMatch to promote ocean literacy.",
+      "es": "Ponencia sobre el uso de Marine Dobble y AquaMatch para fomentar la cultura oceánica."
+    },
+    "figure": null
   }
 ]
