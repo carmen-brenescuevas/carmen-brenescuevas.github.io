@@ -89,6 +89,7 @@ Related publications appear automatically on the project page when a publication
 | `doi` | string | Only the DOI: `10.3390/xxxx`. No URL |
 | `url` | URL | If there is no DOI |
 | `pdf` | path/URL | Only if open access or she has permission. Files go in `assets/files/` |
+| `poster` | HTTPS URL | Optional link to a conference poster hosted by the event |
 | `openAccess` | boolean or `null` | |
 | `language` | `en` \| `es` \| … | Language of the publication |
 | `topics` | ids[] | 1–4 from `topics.json` |

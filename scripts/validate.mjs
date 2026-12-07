@@ -138,11 +138,12 @@ pubs.forEach((p) => {
   if (!TYPES.includes(p.type)) errors.push(`${w}.type must be one of ${TYPES.join(', ')}`);
   if (p.status && !PSTATUS.includes(p.status)) errors.push(`${w}.status must be one of ${PSTATUS.join(', ')}`);
   if (p.year != null && !(Number.isInteger(p.year) && p.year > 1990 && p.year < 2100)) errors.push(`${w}.year must be a 4-digit number or null`);
-  if (p.year == null && !p.placeholder) warnings.push(`${w}: year is empty`);
+  if (p.year == null && p.status !== 'in-press' && !p.placeholder) warnings.push(`${w}: year is empty`);
   if (p.doi && /^https?:/.test(p.doi)) errors.push(`${w}.doi: write only the DOI (10.xxxx/...), not the full URL`);
   bi(p.summary, `${w}.summary`);
   (p.topics || []).forEach((t) => { if (!topicIds.has(t)) errors.push(`${w}.topics: unknown topic "${t}"`); });
   (p.projects || []).forEach((id) => { if (!projectIds.has(id)) errors.push(`${w}.projects: unknown project "${id}"`); });
+  if (p.poster !== undefined && (!URL.canParse(p.poster) || new URL(p.poster).protocol !== 'https:')) errors.push(`${w}.poster: must be an HTTPS URL`);
   if (p.pdf) fileExists(p.pdf, `${w}.pdf`);
   if (p.figure) { fileExists(p.figure.src, `${w}.figure.src`); bi(p.figure.alt, `${w}.figure.alt`); bi(p.figure.caption, `${w}.figure.caption`, { optional: true }); }
 });

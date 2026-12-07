@@ -212,12 +212,15 @@
     },
     "status": {
       "published": "Publicado",
-      "in-press": "En prensa",
+      "in-press": "Aceptado, pendiente de publicación",
       "under-review": "En revisión",
       "to-confirm": "Estado por confirmar",
       "presented": "Presentado"
     },
     "doi": "DOI",
+    "poster": "Póster del congreso",
+    "inPressGroup": "Trabajos aceptados pendientes de publicación",
+    "inPressCitation": "en prensa",
     "pdf": "PDF",
     "link": "Enlace",
     "details": "Detalles",

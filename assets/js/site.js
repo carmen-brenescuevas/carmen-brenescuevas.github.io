@@ -243,7 +243,8 @@ function authorsHTML(list) {
 function citation(p) {
   const a = p.authors || [];
   const authors = a.length > 1 ? a.slice(0, -1).join(', ') + ' & ' + a[a.length - 1] : (a[0] || '');
-  let s = `${authors} (${p.year || 'n.d.'}). ${p.title}.`;
+  const year = p.status === 'in-press' ? T('pub.inPressCitation') : p.year || 'n.d.';
+  let s = `${authors} (${year}). ${p.title}.`;
   if (p.venue) {
     s += ` ${p.venue}`;
     if (p.volume) s += `, ${p.volume}`;
@@ -262,6 +263,7 @@ function pubCard(p) {
   const actions = [
     p.doi ? `<a class="pub-btn" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(T('pub.doi'))}</a>` : '',
     p.pdf ? `<a class="pub-btn" href="${esc(p.pdf)}" target="_blank" rel="noopener">${esc(T('pub.pdf'))}</a>` : '',
+    p.poster ? `<a class="pub-btn" href="${esc(p.poster)}" target="_blank" rel="noopener">${esc(T('pub.poster'))}</a>` : '',
     !p.doi && p.url ? `<a class="pub-btn" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(T('pub.link'))}</a>` : '',
     `<a class="pub-btn pub-btn--solid" href="publication.html?id=${encodeURIComponent(p.id)}">${esc(T('pub.details'))}</a>`,
     `<button type="button" class="pub-btn" data-cite="${esc(p.id)}">${esc(T('pub.copy'))}</button>`
@@ -532,10 +534,20 @@ function renderPublications() {
       && (!q || [p.title, p.venue, (p.authors || []).join(' ')].join(' ').toLowerCase().includes(q))));
     main.querySelector('#pub-count').textContent = list.length === 1 ? T('pub.countOne') : T('pub.count').replace('{n}', list.length);
     const groups = new Map();
-    list.forEach((p) => { const k = p.year || 0; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(p); });
+    list.forEach((p) => {
+      const key = p.status === 'in-press' ? 'in-press' : p.year || 0;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(p);
+    });
+    const section = (label, items) => `<section class="year-group"><h2>${esc(label)}</h2><div class="pub-list">${items.map(pubCard).join('')}</div></section>`;
+    const inPress = groups.get('in-press');
+    groups.delete('in-press');
+    const sections = [...groups.keys()].sort((a, b) => b - a)
+      .map((year) => section(year || T('pub.yearUnknown'), groups.get(year)));
+    if (inPress) sections.unshift(section(T('pub.inPressGroup'), inPress));
     const res = main.querySelector('#pub-results');
     res.innerHTML = list.length
-      ? [...groups.entries()].sort((a, b) => (b[0] || -1) - (a[0] || -1)).map(([y, items]) => `<section class="year-group"><h2>${esc(y || T('pub.yearUnknown'))}</h2><div class="pub-list">${items.map(pubCard).join('')}</div></section>`).join('')
+      ? sections.join('')
       : `<p class="dashed-box">${esc(T('pub.none'))}</p>`;
     wireCitations(res);
   };
@@ -559,6 +571,7 @@ function renderPublication() {
   const links = [
     p.doi ? `<a class="btn btn-primary btn-small" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(T('pub.doi'))}: ${esc(p.doi)}</a>` : '',
     p.pdf ? `<a class="btn btn-ghost btn-small" href="${esc(p.pdf)}" target="_blank" rel="noopener">${esc(T('pub.pdf'))}</a>` : '',
+    p.poster ? `<a class="btn btn-ghost btn-small" href="${esc(p.poster)}" target="_blank" rel="noopener">${esc(T('pub.poster'))}</a>` : '',
     p.url ? `<a class="btn btn-ghost btn-small" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(T('pub.link'))}</a>` : ''
   ].join('');
   const fig = p.figure && p.figure.src
@@ -568,7 +581,7 @@ function renderPublication() {
   <section class="inner-hero">
     <div class="wrap stack" style="gap:22px">
       <nav class="crumbs" aria-label="${esc(T('projectPage.crumbLabel'))}"><ol><li><a href="index.html">${esc(T('nav.home'))}</a></li><li aria-hidden="true">/</li><li><a href="publications.html">${esc(T('pub.allTitle'))}</a></li><li aria-hidden="true">/</li><li aria-current="page">${esc(T('pub.types.' + p.type))}</li></ol></nav>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="tag tag--project" style="background:#fff">${esc(T('pub.types.' + p.type))}</span><span class="mono-label" style="color:var(--coral-text)">${esc(p.year || T('pub.yearUnknown'))}</span>${p.openAccess ? `<span class="badge badge--available">${esc(T('pub.openAccess'))}</span>` : ''}${p.status && p.status !== 'published' ? `<span class="badge badge--to-confirm">${esc(T('pub.status.' + p.status))}</span>` : ''}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="tag tag--project" style="background:#fff">${esc(T('pub.types.' + p.type))}</span>${p.year || p.status !== 'in-press' ? `<span class="mono-label" style="color:var(--coral-text)">${esc(p.year || T('pub.yearUnknown'))}</span>` : ''}${p.openAccess ? `<span class="badge badge--available">${esc(T('pub.openAccess'))}</span>` : ''}${p.status && p.status !== 'published' ? `<span class="badge badge--to-confirm">${esc(T('pub.status.' + p.status))}</span>` : ''}</div>
       <h1 class="smaller" style="max-width:900px">${esc(p.title)}</h1>
       <p style="font-size:17px">${authorsHTML(p.authors)}</p>
       ${p.venue ? `<p style="font-style:italic;color:var(--muted)">${esc([p.venue, p.volume && (p.volume + (p.issue ? '(' + p.issue + ')' : '')), p.pages].filter(Boolean).join(', '))}</p>` : ''}

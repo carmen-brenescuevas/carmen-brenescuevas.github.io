@@ -370,41 +370,109 @@
       "en": "Twenty-five future primary teachers at the Universidad de Cádiz completed a teaching sequence centred on an escape box. Their explanations after the activity connected marine plastic pollution more clearly with the health of people, animals and ecosystems.",
       "es": "Veinticinco futuros docentes de Primaria de la Universidad de Cádiz realizaron una secuencia centrada en una caja de escape. Tras la actividad, sus explicaciones relacionaron con más claridad la contaminación por plásticos con la salud de las personas, los animales y los ecosistemas."
     },
-    "figure": null
+    "figure": null,
+    "poster": "https://sciforum.net/paper/32162"
   },
   {
-    "id": "2025-marine-dobble-preprint",
+    "id": "marine-plastics-one-health-education-sciences",
     "selected": false,
     "placeholder": false,
-    "year": 2025,
-    "type": "preprint",
-    "status": "published",
-    "title": "Integrating Ocean Literacy into Secondary Education through Gamification: The Case of Marine Dobble",
+    "year": null,
+    "type": "journal-article",
+    "status": "in-press",
+    "title": "Feasibility Study of a Teaching–Learning Sequence on Marine Plastic Pollution from a Transformative Environmental Education and One Health Perspective in Initial Teacher Education",
     "authors": [
-      "Carmen Brenes-Cuevas",
-      "Lorena Ruíz",
-      "Carmen Garrido"
+      "Lourdes Aragón",
+      "Carmen Brenes-Cuevas"
     ],
-    "venue": "Preprints.org",
+    "venue": "Education Sciences",
     "volume": "",
     "issue": "",
     "pages": "",
-    "doi": "10.20944/preprints202510.1906.v1",
+    "doi": "",
     "url": "",
     "pdf": "",
-    "openAccess": true,
+    "openAccess": null,
     "language": "en",
     "topics": [
-      "ocean-literacy",
-      "marine-ecosystems",
+      "marine-plastics",
+      "teacher-education",
+      "environmental-education",
       "educational-games"
     ],
     "projects": [
-      "marine-dobble"
+      "escape-box-oceanos"
     ],
     "summary": {
-      "en": "An early version of the Marine Dobble study, based on a workshop in five secondary school classes in Cádiz. The final peer-reviewed article is also listed on this site.",
-      "es": "Versión preliminar del estudio sobre Marine Dobble, basado en un taller en cinco aulas de Secundaria de Cádiz. La versión final revisada por pares también está en esta web."
+      "en": "We examine the feasibility of a teaching sequence that uses an escape box to explore marine plastic pollution with future teachers through Transformative Environmental Education and One Health. The article has been accepted and is expected to appear in January 2027.",
+      "es": "Estudiamos la viabilidad de una secuencia didáctica que utiliza una caja de escape para trabajar la contaminación marina por plásticos con futuros docentes desde la Educación Ambiental Transformadora y el enfoque Una Sola Salud. El artículo está aceptado y su publicación está prevista para enero de 2027."
+    },
+    "figure": null
+  },
+  {
+    "id": "grao-modelizacion-regulacion-clima",
+    "selected": false,
+    "placeholder": false,
+    "year": null,
+    "type": "book-chapter",
+    "status": "in-press",
+    "title": "Progresión en los modelos de la regulación del clima del planeta a través de una experiencia didáctica basada en modelización",
+    "authors": [
+      "Carmen Brenes-Cuevas",
+      "María Armario",
+      "Natalia Jiménez-Tenorio"
+    ],
+    "venue": "Editorial Graó",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "climate",
+      "modelling"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "This chapter draws on my doctoral research to examine how upper-secondary students’ explanations of planetary climate regulation develop during a modelling-based teaching sequence.",
+      "es": "Este capítulo parte de mi tesis doctoral y analiza cómo evolucionan las explicaciones del alumnado de Bachillerato sobre la regulación del clima del planeta durante una secuencia didáctica basada en la modelización."
+    },
+    "figure": null
+  },
+  {
+    "id": "biodiversidad-alfabetizacion-climatica-infantil",
+    "selected": false,
+    "placeholder": false,
+    "year": null,
+    "type": "book-chapter",
+    "status": "in-press",
+    "title": "El estudio de la biodiversidad como contexto para la alfabetización climática en la formación inicial de docentes de Infantil",
+    "authors": [
+      "Beatriz Gómez-Chacón",
+      "Carmen Brenes-Cuevas",
+      "Rocío Jiménez-Fontana"
+    ],
+    "venue": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "teacher-education",
+      "environmental-education",
+      "climate"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "We explore how the study of biodiversity can support climate literacy in the initial education of early childhood teachers.",
+      "es": "Exploramos cómo el estudio de la biodiversidad puede contribuir a la alfabetización climática en la formación inicial de docentes de Educación Infantil."
     },
     "figure": null
   },
@@ -678,17 +746,17 @@
     "year": 2025,
     "type": "conference",
     "status": "presented",
-    "title": "Acuicultura: ¿Adquisición de conocimiento? La acuicultura como recurso educativo",
+    "title": "¿ACUIsición de conocimiento? La acuicultura como recurso educativo",
     "authors": [
       "Carmen Brenes-Cuevas",
       "Miguel Torres Rodríguez"
     ],
-    "venue": "V Congreso Internacional Jóvenes Investigadores del Mar (JIS del Mar), Universidad de Huelva",
+    "venue": "XI Jornadas de Acuicultura en el Litoral Suratlántico · Acuituits",
     "volume": "",
     "issue": "",
     "pages": "",
     "doi": "",
-    "url": "https://dialnet.unirioja.es/servlet/libro?codigo=1028120",
+    "url": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/sites/default/files/IFAPA%20Galer%C3%ADa%20docs/programa-definitivo-xi-jals.pdf",
     "pdf": "",
     "openAccess": null,
     "language": "es",
@@ -699,8 +767,8 @@
     ],
     "projects": [],
     "summary": {
-      "en": "Oral presentation on aquaculture as an educational resource.",
-      "es": "Comunicación oral sobre la acuicultura como recurso educativo."
+      "en": "Short oral communication on aquaculture as an educational resource, awarded second prize in Acuituits.",
+      "es": "Comunicación oral breve sobre la acuicultura como recurso educativo, reconocida con el segundo premio de Acuituits."
     },
     "figure": null
   },
