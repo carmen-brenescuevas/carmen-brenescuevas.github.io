@@ -229,6 +229,8 @@ html:has(.site-notice) { scroll-padding-top: 4.5rem; }
   gap: 24px clamp(28px, 5vw, 72px);
 }
 .hero-heading { grid-area: heading; display: grid; align-content: center; gap: 24px; }
+/* Compact icon button with a full-size touch target. */
+.hero-linkedin { width: 44px; min-height: 44px; padding: 0; }
 .hero-portrait {
   grid-area: portrait;
   align-self: center;

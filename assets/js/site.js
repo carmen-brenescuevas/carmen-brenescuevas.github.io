@@ -346,9 +346,12 @@ function renderHome() {
 
   // contact
   const li = site.links.linkedin;
+  document.getElementById('hero-linkedin').innerHTML = li
+    ? `<a class="btn btn-ghost hero-linkedin" href="${esc(li)}" target="_blank" rel="noopener" aria-label="${esc(T('contact.btn'))}" title="${esc(T('contact.btn'))}">${ICON.linkedin}</a>`
+    : '';
   document.getElementById('linkedin').innerHTML = li
-    ? `<a class="btn btn-coral" href="${esc(li)}" target="_blank" rel="noopener">${ICON.linkedin}${esc(T('contact.btn'))}</a>`
-    : `<a class="btn btn-coral" href="#contact" aria-describedby="li-note">${ICON.linkedin}${esc(T('contact.btn'))}</a><span class="li-note" id="li-note">${esc(T('contact.linkedinMissing'))}</span>`;
+    ? `<a class="btn btn-coral" href="${esc(li)}" target="_blank" rel="noopener">${esc(T('contact.btn'))}</a>`
+    : `<a class="btn btn-coral" href="#contact" aria-describedby="li-note">${esc(T('contact.btn'))}</a><span class="li-note" id="li-note">${esc(T('contact.linkedinMissing'))}</span>`;
   const profiles = [['ORCID', site.links.orcid], ['Google Scholar', site.links.googleScholar], ['ResearchGate', site.links.researchGate], [T('contact.institutionalPage'), site.links.institutionalPage]];
   document.getElementById('profiles').innerHTML = profiles.map(([name, url]) => (url
     ? `<li><a class="dashed-pill" style="border-style:solid;text-decoration:none;display:inline-flex" href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a></li>`
