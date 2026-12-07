@@ -714,9 +714,125 @@
     }
   },
   {
+    "id": "eacem",
+    "name": "EACEM",
+    "order": 7,
+    "featured": false,
+    "category": "research",
+    "status": "in-development",
+    "motif": "assets/img/motifs/eacem.svg",
+    "tint": "#DCEBE6",
+    "topics": [
+      "teacher-education"
+    ],
+    "subtitle": {
+      "en": "PID2022-136353NB-I00 · 2023–2027",
+      "es": "PID2022-136353NB-I00 · 2023–2027"
+    },
+    "type": {
+      "en": "National research project",
+      "es": "Proyecto nacional de investigación"
+    },
+    "tagline": {
+      "en": "Teaching science through modelling",
+      "es": "Enseñar ciencias mediante la modelización"
+    },
+    "summary": {
+      "en": "My doctoral thesis on teaching planetary climate regulation through modelling is part of this Spanish State Plan project.",
+      "es": "Mi tesis doctoral sobre la enseñanza de la regulación del clima del planeta mediante la modelización se enmarca en este proyecto del Plan Estatal."
+    },
+    "audience": {
+      "en": "Science learners and teachers",
+      "es": "Alumnado y profesorado de ciencias"
+    },
+    "role": {
+      "en": "Member of the working team",
+      "es": "Miembro del equipo de trabajo"
+    },
+    "team": {
+      "en": "Universidad de Cádiz",
+      "es": "Universidad de Cádiz"
+    },
+    "page": {
+      "lede": {
+        "en": "La enseñanza-aprendizaje de las ciencias desde enfoques de modelización: del aula de ciencias a la formación del profesorado",
+        "es": "La enseñanza-aprendizaje de las ciencias desde enfoques de modelización: del aula de ciencias a la formación del profesorado"
+      },
+      "whatItIs": {
+        "en": "National research project PID2022-136353NB-I00, running from 1 September 2023 to 31 August 2027.",
+        "es": "Proyecto nacional de investigación PID2022-136353NB-I00, del 1 de septiembre de 2023 al 31 de agosto de 2027."
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Official project record (UCA)",
+            "es": "Ficha oficial del proyecto (UCA)"
+          },
+          "url": "https://produccioncientifica.uca.es/proyectos/743941/detalle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thinkinazul-andalucia",
+    "name": "ThinkInAzul Andalucía",
+    "order": 8,
+    "featured": false,
+    "category": "research",
+    "status": "completed",
+    "motif": "assets/img/motifs/thinkinazul-andalucia.svg",
+    "tint": "#CFDCEB",
+    "topics": [
+      "ocean-literacy"
+    ],
+    "subtitle": {
+      "en": "Scientific management · 2024–2026",
+      "es": "Gestión científica · 2024–2026"
+    },
+    "type": {
+      "en": "Marine research and innovation programme",
+      "es": "Programa de investigación e innovación marina"
+    },
+    "tagline": {
+      "en": "Coordinating marine science in Andalusia",
+      "es": "Coordinación de la ciencia marina en Andalucía"
+    },
+    "summary": {
+      "en": "From 2024 to 2026, I worked on scientific management for the Andalusian strand of the complementary marine sciences programme.",
+      "es": "Entre 2024 y 2026 formé parte de la gestión científica del programa andaluz del Plan Complementario de I+D+i en Ciencias Marinas."
+    },
+    "audience": {
+      "en": "Marine research and knowledge transfer teams",
+      "es": "Equipos de investigación marina y transferencia"
+    },
+    "role": {
+      "en": "Member of the technical team for scientific management",
+      "es": "Miembro del equipo técnico de gestión científica"
+    },
+    "team": {
+      "en": "Fundación CEI·MAR",
+      "es": "Fundación CEI·MAR"
+    },
+    "page": {
+      "whatItIs": {
+        "en": "ThinkInAzul Andalucía brings together marine research and innovation in three areas: marine and coastal observation, sustainable aquaculture and the blue economy.",
+        "es": "ThinkInAzul Andalucía reúne investigación e innovación marina en tres ámbitos: observación del medio marino y litoral, acuicultura sostenible y economía azul."
+      },
+      "links": [
+        {
+          "label": {
+            "en": "ThinkInAzul Andalucía and the Scientific Directorate",
+            "es": "ThinkInAzul Andalucía y el Proyecto de Dirección Científica"
+          },
+          "url": "https://andalucia-thinkinazul.campusdelmar.com/quienes-somos/"
+        }
+      ]
+    }
+  },
+  {
     "id": "maths",
     "name": "MATHS",
-    "order": 7,
+    "order": 9,
     "featured": false,
     "category": "research",
     "status": "in-development",
