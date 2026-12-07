@@ -712,5 +712,69 @@
         }
       ]
     }
+  },
+  {
+    "id": "maths",
+    "name": "MATHS",
+    "order": 7,
+    "featured": false,
+    "category": "research",
+    "status": "in-development",
+    "motif": "assets/img/motifs/_generic.svg",
+    "tint": "#CFDCEB",
+    "topics": [
+      "teacher-education"
+    ],
+    "subtitle": {
+      "en": "Educational robotics and mathematical competence",
+      "es": "Robótica educativa y competencia matemática"
+    },
+    "type": {
+      "en": "Educational research project",
+      "es": "Proyecto de investigación educativa"
+    },
+    "tagline": {
+      "en": "Learning mathematics through educational robotics",
+      "es": "Aprender matemáticas mediante la robótica educativa"
+    },
+    "summary": {
+      "en": "An educational research project exploring how programming robots can develop computational thinking and mathematical competence in initial teacher education.",
+      "es": "Proyecto de investigación educativa sobre cómo la programación de robots puede desarrollar el pensamiento computacional y la competencia matemática en la formación inicial del profesorado."
+    },
+    "audience": {
+      "en": "Future teachers in initial teacher education.",
+      "es": "Futuro profesorado en formación inicial."
+    },
+    "role": {
+      "en": "Research team member.",
+      "es": "Miembro del equipo de investigación."
+    },
+    "team": {
+      "en": "Project supported by Fundación Campus Tecnológico de Algeciras.",
+      "es": "Proyecto apoyado por la Fundación Campus Tecnológico de Algeciras."
+    },
+    "page": {
+      "lede": {
+        "en": "MAthematical Thinking witH RobotS (MATHS): desarrollo del pensamiento computacional mediante programación de robots en la formación inicial del profesorado",
+        "es": "MAthematical Thinking witH RobotS (MATHS): desarrollo del pensamiento computacional mediante programación de robots en la formación inicial del profesorado"
+      },
+      "whatItIs": {
+        "en": "The project uses educational robotics to explore how future teachers connect programming and mathematical reasoning. It was awarded funding by Fundación Campus Tecnológico de Algeciras in its 2026 call.",
+        "es": "El proyecto utiliza la robótica educativa para estudiar cómo el futuro profesorado conecta la programación con el razonamiento matemático. Recibió apoyo de la Fundación Campus Tecnológico de Algeciras en su convocatoria de 2026."
+      },
+      "purpose": {
+        "en": "Design and study robotics-based tasks that future teachers can use to develop computational thinking and mathematical competence.",
+        "es": "Diseñar y estudiar tareas con robótica que el futuro profesorado pueda utilizar para desarrollar el pensamiento computacional y la competencia matemática."
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Funding decision (2026)",
+            "es": "Resolución de la convocatoria (2026)"
+          },
+          "url": "https://campustecnologicoalgeciras.es/wp-content/uploads/2026/01/Acta-bolsa-4-Plan-de-Ayudas-2026-FCTA.pdf#page=6"
+        }
+      ]
+    }
   }
 ]

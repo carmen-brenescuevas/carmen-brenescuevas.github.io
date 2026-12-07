@@ -153,7 +153,7 @@
   },
   "projects": {
     "title": "Proyectos y recursos educativos",
-    "intro": "Juegos y materiales que diseño con colaboradores para el aula, la formación del profesorado y la divulgación.",
+    "intro": "Proyectos de investigación, juegos y materiales que desarrollo con colaboradores para el aula, la formación docente y la divulgación.",
     "note": "La disponibilidad varía: algunos recursos están en desarrollo o solo pueden compartirse con permiso.",
     "filterLabel": "Filtrar proyectos por tipo",
     "filterBy": "Tipo",
@@ -161,7 +161,8 @@
       "all": "Todos",
       "tabletop": "Juegos de mesa",
       "cards": "Juegos de cartas",
-      "other": "Otros recursos"
+      "other": "Otros recursos",
+      "research": "Proyectos de investigación"
     },
     "audience": "Público",
     "role": "Mi papel",

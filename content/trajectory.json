@@ -39,10 +39,11 @@
       "es": "Investigadora predoctoral"
     },
     "detail": {
-      "en": "Universidad de Cádiz. Research on teaching planetary climate regulation through modelling.",
-      "es": "Universidad de Cádiz. Investigación sobre la enseñanza de la regulación del clima del planeta mediante la modelización."
+      "en": "Universidad de Cádiz. Research on teaching planetary climate regulation through modelling. My thesis is part of the Spanish State Plan project «La enseñanza-aprendizaje de las ciencias desde enfoques de modelización: del aula de ciencias a la formación del profesorado» (PID2022-136353NB-I00), in which I am a member of the working team.",
+      "es": "Universidad de Cádiz. Investigación sobre la enseñanza de la regulación del clima del planeta mediante la modelización. Mi tesis se enmarca en el proyecto del Plan Estatal «La enseñanza-aprendizaje de las ciencias desde enfoques de modelización: del aula de ciencias a la formación del profesorado» (PID2022-136353NB-I00), del que formo parte en el equipo de trabajo."
     },
-    "confirmed": true
+    "confirmed": true,
+    "url": "https://www.juntadeandalucia.es/boja/2023/200/13"
   },
   {
     "id": "ceimar",
@@ -56,6 +57,21 @@
     "detail": {
       "en": "Technical coordination and marine environmental education in ThinkInAzul Andalucía, Fundación CEIMAR.",
       "es": "Coordinación técnica y educación ambiental marina en ThinkInAzul Andalucía, Fundación CEIMAR."
+    },
+    "confirmed": true
+  },
+  {
+    "id": "teaching-innovation",
+    "track": "side",
+    "kind": "teaching",
+    "period": "2024–",
+    "title": {
+      "en": "Teaching innovation",
+      "es": "Innovación docente"
+    },
+    "detail": {
+      "en": "I contribute to teaching innovation projects, including REDES, a project for teaching marine food webs.",
+      "es": "Participo en varios proyectos de innovación docente, entre ellos REDES, para enseñar las redes tróficas marinas."
     },
     "confirmed": true
   },

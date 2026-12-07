@@ -46,9 +46,9 @@ These hold interface strings and section copy, in nested keys. **Both files must
 | `name` | string | Official name, not translated |
 | `order` | number | Position in grids |
 | `featured` | boolean | The first 3 featured appear in the hero fan |
-| `category` | `tabletop` \| `cards` \| `other` | Drives the filter chips. Add a new category only with a design change (P6) |
+| `category` | `tabletop` \| `cards` \| `other` \| `research` | Drives the filter chips |
 | `status` | `in-development` \| `available` \| `completed` \| `to-confirm` | Badge |
-| `availability` | `not-downloadable` \| `downloadable` \| `listed-online` \| `on-request` \| `to-confirm` | Use `listed-online` with `page.resourceLink` for catalogue entries. Direct downloads require a file or link and permission. |
+| `availability` | `not-downloadable` \| `downloadable` \| `listed-online` \| `on-request` \| `to-confirm` | May be omitted for a research project without a distributable resource. Use `listed-online` with `page.resourceLink`. |
 | `download` | path/URL | Only when `availability` = `downloadable` (files go in `assets/files/`) |
 | `motif` | path | `assets/img/motifs/<id>.svg` (style guide §6) |
 | `tint` | hex | Pale background behind the motif |
@@ -107,7 +107,8 @@ Related publications appear automatically on the project page when a publication
 | `period` | string | "2016–2018", "2021–" |
 | `title`, `detail` | bi | Keep `detail` ≤ 25 words |
 | `confirmed` | boolean | Set `true` once she has checked the entry |
+| `url` | optional HTTPS URL | Public reference for an entry in the logbook |
 
 ## `teaching.json`
 
-`[{ id, title: bi, items: [bi, …] }]`: three columns (courses, workshops, practice). Course names must match the official ones.
+`[{ id, title: bi, items: [{ en, es, url? }, …] }]`: three columns (courses, workshops, practice). An optional HTTPS URL links to an event or activity source. Course names must match the official ones.

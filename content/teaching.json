@@ -19,8 +19,8 @@
   {
     "id": "workshops",
     "title": {
-      "en": "Workshops & teacher training",
-      "es": "Talleres y formación docente"
+      "en": "Workshops, training and outreach",
+      "es": "Talleres, formación y divulgación"
     },
     "items": [
       {
@@ -34,14 +34,29 @@
       {
         "en": "REDES workshop with future Biology and Geology teachers in the MAES (2026).",
         "es": "Taller REDES con profesorado de Biología y Geología en formación en el MAES (2026)."
+      },
+      {
+        "en": "Environmental educator in El mar que nos une, aprende conociéndolo (2024 and 2025).",
+        "es": "Educadora ambiental en El mar que nos une, aprende conociéndolo (2024 y 2025).",
+        "url": "https://www.dipucadiz.es/prensa/actualidad/Arranca-la-III-Edicion-del-Programa-de-Educacion-Ambiental-El-mar-que-nos-une-aprende-conociendolo/"
+      },
+      {
+        "en": "Código azul workshop on marine plastics, European Researchers’ Night, San Fernando (2026).",
+        "es": "Taller Código azul sobre plásticos marinos, Noche Europea de los Investigadores, San Fernando (2026).",
+        "url": "https://lanochedelosinvestigadores.fundaciondescubre.es/actividades/codigo-azul-un-escape-box-para-descubrir-el-impacto-de-la-contaminacion-marina-por-plasticos/"
+      },
+      {
+        "en": "Ocean literacy training at Mares y Costas de Andalucía, Almería (2025).",
+        "es": "Formación en cultura oceánica en Mares y Costas de Andalucía, Almería (2025).",
+        "url": "https://www.uca.es/noticia/comienza-en-almeria-la-iv-edicion-del-curso-mares-y-costas-de-andalucia-de-la-fundacion-cei%C2%B7mar/"
       }
     ]
   },
   {
     "id": "practice",
     "title": {
-      "en": "Educational practice",
-      "es": "Práctica educativa"
+      "en": "Educational practice and knowledge transfer",
+      "es": "Práctica educativa y transferencia"
     },
     "items": [
       {
@@ -51,6 +66,26 @@
       {
         "en": "Designing lessons with games, models and structured reflection so that future teachers can adapt them.",
         "es": "Diseño de secuencias con juegos, modelos y reflexión guiada para que el futuro profesorado pueda adaptarlas."
+      },
+      {
+        "en": "Invited talk on Líderes Azules, from the classroom to the ocean through citizen science, Ecoplayas (2026).",
+        "es": "Ponencia invitada sobre Líderes Azules, del aula al océano mediante ciencia ciudadana, Ecoplayas (2026).",
+        "url": "https://lalinea.es/la-linea-de-la-concepcion-sera-sede-del-xxiv-congreso-ecoplayas-2026/"
+      },
+      {
+        "en": "Moderated the ThinkInAzul Andalucía knowledge transfer session and presented Marine Dobble at JIS del Mar (2025).",
+        "es": "Moderé la sesión de transferencia de ThinkInAzul Andalucía y presenté Marine Dobble en el JIS del Mar (2025).",
+        "url": "https://andalucia-thinkinazul.campusdelmar.com/thinkinazul-andalucia-celebra-su-ii-sesion-de-productos-transferibles-en-el-jis-del-mar-2025/"
+      },
+      {
+        "en": "Seminar on preparing transferable research product factsheets, ThinkInAzul Andalucía (2025).",
+        "es": "Seminario sobre la elaboración de fichas de productos transferibles, ThinkInAzul Andalucía (2025).",
+        "url": "https://andalucia-thinkinazul.campusdelmar.com/thinkinazul-andalucia-imparte-un-seminario-sobre-la-cumplimentacion-de-fichas-de-productos-transferibles/"
+      },
+      {
+        "en": "Organising committee member, International Symposium on Genetics in Aquaculture (ISGA XV), Cádiz (2025).",
+        "es": "Miembro del comité organizador del International Symposium on Genetics in Aquaculture (ISGA XV), Cádiz (2025).",
+        "url": "https://isgaxv.com/organizing-committee/"
       }
     ]
   }

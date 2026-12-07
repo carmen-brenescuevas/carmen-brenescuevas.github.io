@@ -392,6 +392,8 @@ html:has(.site-notice) { scroll-padding-top: 4.5rem; }
 .teach-col h3 { font-family: var(--font-display); font-weight: 500; font-size: 24px; }
 .teach-col ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .teach-col li { display: flex; gap: 10px; font-size: 15.5px; line-height: 1.5; color: var(--on-dark-2); }
+.teach-col li a { color: inherit; text-underline-offset: .15em; }
+.teach-col li a:hover { color: var(--coral-soft); }
 .teach-col li::before { content: ""; flex-shrink: 0; width: 6px; height: 6px; margin-top: 9px; border-radius: 50%; background: var(--coral-soft); }
 .contact h2 { font-family: var(--font-display); font-weight: 300; font-style: italic; font-size: clamp(48px, 7vw, 104px); line-height: .95; letter-spacing: -0.035em; max-width: 900px; }
 .contact .lead { max-width: 620px; font-size: 19px; }

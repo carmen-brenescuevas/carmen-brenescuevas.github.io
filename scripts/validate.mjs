@@ -80,14 +80,14 @@ const topicIds = new Set(topics.map((t) => t.id));
 // projects
 const STATUS = ['in-development', 'available', 'completed', 'to-confirm'];
 const AVAIL = ['not-downloadable', 'downloadable', 'listed-online', 'on-request', 'to-confirm'];
-const CATS = ['tabletop', 'cards', 'other'];
+const CATS = ['tabletop', 'cards', 'other', 'research'];
 unique(projects, 'projects');
 const projectIds = new Set(projects.map((p) => p.id));
 projects.forEach((p) => {
   const w = `projects[${p.id}]`;
   if (!p.name) errors.push(`${w}.name: missing`);
   if (!STATUS.includes(p.status)) errors.push(`${w}.status must be one of ${STATUS.join(', ')}`);
-  if (!AVAIL.includes(p.availability)) errors.push(`${w}.availability must be one of ${AVAIL.join(', ')}`);
+  if (!(p.category === 'research' && p.availability == null) && !AVAIL.includes(p.availability)) errors.push(`${w}.availability must be one of ${AVAIL.join(', ')}`);
   if (!CATS.includes(p.category)) errors.push(`${w}.category must be one of ${CATS.join(', ')}`);
   if (p.availability === 'downloadable' && !p.download) errors.push(`${w}: availability is "downloadable" but no "download" file/URL is set`);
   if (p.availability === 'listed-online' && !p.page?.resourceLink) errors.push(`${w}: add page.resourceLink for an online listing`);
@@ -150,9 +150,22 @@ if (pubs.filter((p) => p.selected).length > 4) warnings.push('More than 4 public
 
 // trajectory & teaching
 unique(trajectory, 'trajectory');
-trajectory.forEach((e) => { const w = `trajectory[${e.id}]`; bi(e.title, `${w}.title`); bi(e.detail, `${w}.detail`); if (!['main', 'side'].includes(e.track)) errors.push(`${w}.track must be "main" or "side"`); });
+trajectory.forEach((e) => {
+  const w = `trajectory[${e.id}]`;
+  bi(e.title, `${w}.title`);
+  bi(e.detail, `${w}.detail`);
+  if (!['main', 'side'].includes(e.track)) errors.push(`${w}.track must be "main" or "side"`);
+  if (e.url !== undefined && (!URL.canParse(e.url) || new URL(e.url).protocol !== 'https:')) errors.push(`${w}.url: must be an HTTPS URL`);
+});
 unique(teaching, 'teaching');
-teaching.forEach((c) => { bi(c.title, `teaching[${c.id}].title`); (c.items || []).forEach((it, i) => bi(it, `teaching[${c.id}].items[${i}]`)); });
+teaching.forEach((c) => {
+  bi(c.title, `teaching[${c.id}].title`);
+  (c.items || []).forEach((it, i) => {
+    const field = `teaching[${c.id}].items[${i}]`;
+    bi(it, field);
+    if (it?.url !== undefined && (!URL.canParse(it.url) || new URL(it.url).protocol !== 'https:')) errors.push(`${field}.url: must be an HTTPS URL`);
+  });
+});
 
 // placeholders report
 const all = JSON.stringify([site, projects, pubs, trajectory, teaching]);

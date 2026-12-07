@@ -231,7 +231,7 @@ function projectCard(p) {
       <div><span class="kind">${esc(L(p.type))}</span><h3>${esc(p.name)}</h3><span class="sub">${esc(L(p.subtitle))}</span></div>
       <p class="desc">${esc(L(p.summary))}</p>
       <dl class="facts">${facts}</dl>
-      <div class="foot"><span class="avail">${p.availability === 'listed-online' ? ICON.arrow : ICON.lock}${esc(T('projects.availability.' + p.availability))}</span>${action}</div>
+      <div class="foot">${p.availability ? `<span class="avail">${p.availability === 'listed-online' ? ICON.arrow : ICON.lock}${esc(T('projects.availability.' + p.availability))}</span>` : ''}${action}</div>
     </div>
   </article>`;
 }
@@ -320,7 +320,8 @@ function renderHome() {
   document.getElementById('logbook').innerHTML = state.data.trajectory.map((e) => {
     const cls = ['log-item', e.track === 'side' ? 'side' : '', e.milestone ? 'milestone' : ''].join(' ');
     const flag = e.track === 'side' ? `<span class="flag">${esc(T('about.earlierPath'))}</span>` : (e.milestone ? `<span class="flag">${esc(T('about.milestone'))}</span>` : '');
-    return `<li class="${cls}"><span class="dot" aria-hidden="true"></span><div class="body"><span class="period">${esc(e.period)}</span><span class="title">${esc(L(e.title))}</span><span class="detail">${esc(L(e.detail))}</span>${flag}</div></li>`;
+    const detail = esc(L(e.detail));
+    return `<li class="${cls}"><span class="dot" aria-hidden="true"></span><div class="body"><span class="period">${esc(e.period)}</span><span class="title">${esc(L(e.title))}</span><span class="detail">${e.url ? `<a href="${esc(e.url)}">${detail}</a>` : detail}</span>${flag}</div></li>`;
   }).join('');
 
   // research lines → filtered publications
@@ -336,7 +337,10 @@ function renderHome() {
   renderProjectGrid();
 
   // teaching
-  document.getElementById('teach-cols').innerHTML = state.data.teaching.map((c) => `<div class="teach-col"><h3>${esc(L(c.title))}</h3><ul>${c.items.map((i) => `<li>${esc(L(i))}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('teach-cols').innerHTML = state.data.teaching.map((c) => `<div class="teach-col"><h3>${esc(L(c.title))}</h3><ul>${c.items.map((i) => {
+    const label = esc(L(i));
+    return `<li>${i.url ? `<a href="${esc(i.url)}">${label}</a>` : label}</li>`;
+  }).join('')}</ul></div>`).join('');
 
   // contact
   const li = site.links.linkedin;
@@ -352,7 +356,7 @@ function renderHome() {
 }
 function renderProjectGrid() {
   const all = projectsSorted();
-  const cats = ['all', 'tabletop', 'cards', 'other'].filter((c) => c === 'all' || all.some((p) => p.category === c));
+  const cats = ['all', 'tabletop', 'cards', 'other', 'research'].filter((c) => c === 'all' || all.some((p) => p.category === c));
   const f = document.getElementById('project-filters');
   f.setAttribute('aria-label', T('projects.filterLabel'));
   f.innerHTML = `<span class="mono-label" style="margin-right:6px">${esc(T('projects.filterBy'))}</span>` + cats.map((c) => {
@@ -462,9 +466,9 @@ function renderProject() {
             <div><dt>${esc(T('projects.role'))}</dt><dd>${esc(L(p.role))}</dd></div>
             <div><dt>${esc(T('projects.team'))}</dt><dd>${esc(L(p.team))}</dd></div>
             <div><dt>${esc(T('projectPage.status'))}</dt><dd>${esc(T('projects.status.' + p.status))}</dd></div>
-            <div><dt>${esc(T('projectPage.availability'))}</dt><dd>${esc(T('projects.availability.' + p.availability))}</dd></div>
+            ${p.availability ? `<div><dt>${esc(T('projectPage.availability'))}</dt><dd>${esc(T('projects.availability.' + p.availability))}</dd></div>` : ''}
           </dl>
-          ${access}
+          ${p.availability ? access : ''}
           <a class="btn btn-coral" href="${esc(li)}"${state.data.site.links.linkedin ? ' target="_blank" rel="noopener"' : ''}>${esc(T('projectPage.ask'))}</a>
         </div>
       </aside>

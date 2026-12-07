@@ -153,7 +153,7 @@
   },
   "projects": {
     "title": "Projects & educational resources",
-    "intro": "Games and materials I design with collaborators — for classrooms, teacher education and public engagement.",
+    "intro": "Research projects, games and materials I develop with colleagues for classrooms, teacher education and outreach.",
     "note": "Availability varies: some resources are still in development or can only be shared with permission.",
     "filterLabel": "Filter projects by type",
     "filterBy": "Type",
@@ -161,7 +161,8 @@
       "all": "All",
       "tabletop": "Tabletop games",
       "cards": "Card games",
-      "other": "Other resources"
+      "other": "Other resources",
+      "research": "Research projects"
     },
     "audience": "Audience",
     "role": "My role",
