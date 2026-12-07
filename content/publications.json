@@ -238,6 +238,36 @@
     }
   },
   {
+    "id": "2025-ipac-acuicultura-cultura-oceanica",
+    "selected": false,
+    "placeholder": false,
+    "year": 2025,
+    "type": "outreach",
+    "status": "published",
+    "title": "Acuicultura y Cultura Oceánica: despertar el interés por el mar desde las aulas",
+    "authors": [
+      "Miguel Torres Rodríguez",
+      "Carmen Brenes-Cuevas"
+    ],
+    "venue": "IPAC Acuicultura",
+    "doi": "",
+    "url": "https://ipacuicultura.com/noticia-73536-seccion-Informes%20y%20Estudios",
+    "pdf": "",
+    "openAccess": null,
+    "language": "es",
+    "topics": [
+      "ocean-literacy",
+      "blue-economy",
+      "environmental-education"
+    ],
+    "projects": [],
+    "summary": {
+      "en": "In this outreach article, published on 12 November 2025, Miguel Torres Rodríguez and I discuss how school workshops on aquaculture can spark interest in the sea and help develop ocean literacy.",
+      "es": "En este artículo de divulgación, publicado el 12 de noviembre de 2025, Miguel Torres Rodríguez y yo contamos cómo los talleres escolares de acuicultura pueden despertar el interés por el mar y fomentar la cultura oceánica."
+    },
+    "figure": null
+  },
+  {
     "id": "2024-escala-regulacion-clima",
     "selected": false,
     "placeholder": false,
