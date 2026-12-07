@@ -307,8 +307,10 @@ function renderHome() {
 
   const portrait = document.getElementById('portrait');
   if (site.portrait?.src) {
+    const { src, alt, caption, note } = site.portrait;
     portrait.hidden = false;
-    portrait.innerHTML = `<img src="${esc(site.portrait.src)}" alt="${esc(L(site.portrait.alt))}" width="400" height="400" fetchpriority="high">`;
+    portrait.innerHTML = `<img src="${esc(src)}" alt="${esc(L(alt))}" fetchpriority="high">`
+      + (caption ? `<figcaption>${esc(L(caption))}${note ? `<small>${esc(L(note))}</small>` : ''}</figcaption>` : '');
   }
   document.getElementById('networks').innerHTML = (site.networks || []).map(({ label, url }) => {
     return `<li><a class="dashed-pill" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(L(label))}</a></li>`;

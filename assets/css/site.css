@@ -233,18 +233,26 @@ html:has(.site-notice) { scroll-padding-top: 4.5rem; }
   grid-area: portrait;
   align-self: center;
   justify-self: center;
-  width: clamp(174px, 17vw, 244px);
-  aspect-ratio: 1;
+  width: clamp(200px, 26vw, 330px);
+  max-width: 100%;
+  margin: 0;
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: left center;
   border: 5px solid var(--paper);
   border-radius: 50% 50% 20px 20px;
-  overflow: hidden;
   box-shadow: 0 14px 34px rgba(7,26,36,.16);
 }
-.hero-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero-portrait figcaption { margin-top: 8px; color: var(--ink); font-size: 15px; font-weight: 600; }
+.hero-portrait small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
 @media (max-width: 760px) {
   .hero { padding-top: 40px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "portrait" "copy"; gap: 20px; }
-  .hero-portrait { justify-self: start; width: 152px; }
+  .hero-portrait { justify-self: start; width: 220px; }
 }
 .hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(46px, 7.1vw, 98px); line-height: .92; letter-spacing: -0.035em; font-variation-settings: "opsz" 144; }
 .hero h1 em { font-weight: 300; }
@@ -259,7 +267,6 @@ html:has(.site-notice) { scroll-padding-top: 4.5rem; }
   .hero { padding-top: 30px; }
   .hero-heading { gap: 16px; }
   .hero-grid { gap: 16px; }
-  .hero-portrait { width: 128px; }
   .hero .intro { font-size: 17px; line-height: 1.45; }
   .hero-copy { gap: 16px; padding-bottom: 10px; }
   .hero .ctas { gap: 8px; padding-top: 0; }

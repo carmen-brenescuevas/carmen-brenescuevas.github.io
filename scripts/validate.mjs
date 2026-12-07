@@ -63,7 +63,12 @@ if (site) {
       }
     });
   }
-  if (site.portrait && site.portrait.src) { fileExists(site.portrait.src, 'site.portrait.src'); bi(site.portrait.alt, 'site.portrait.alt'); }
+  if (site.portrait?.src) {
+    fileExists(site.portrait.src, 'site.portrait.src');
+    bi(site.portrait.alt, 'site.portrait.alt');
+    bi(site.portrait.caption, 'site.portrait.caption', { optional: true });
+    bi(site.portrait.note, 'site.portrait.note', { optional: true });
+  }
   if (!site.links || !site.links.linkedin) warnings.push('site.links.linkedin is empty (contact button shows a placeholder)');
 }
 

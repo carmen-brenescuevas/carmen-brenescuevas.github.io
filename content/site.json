@@ -20,10 +20,18 @@
     "institutionalPage": "https://hum462.uca.es/miembros/"
   },
   "portrait": {
-    "src": "assets/img/portrait.jpg",
+    "src": "assets/img/portrait-alaska.webp",
     "alt": {
-      "en": "Portrait of Carmen Brenes-Cuevas",
-      "es": "Retrato de Carmen Brenes-Cuevas"
+      "en": "Carmen Brenes-Cuevas on a boat in front of a glacier in Alaska",
+      "es": "Carmen Brenes-Cuevas en un barco frente a un glaciar en Alaska"
+    },
+    "caption": {
+      "en": "Alaska*",
+      "es": "Alaska*"
+    },
+    "note": {
+      "en": "* Glacier name to be confirmed.",
+      "es": "* Nombre del glaciar por confirmar."
     }
   },
   "networks": [

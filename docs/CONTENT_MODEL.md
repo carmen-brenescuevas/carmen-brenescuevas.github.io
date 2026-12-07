@@ -22,6 +22,7 @@ Set `workInProgress` to `false` after the site review to remove the notice from 
 | `networks` | `{ label: bi, url: HTTPS URL }[]` | Links in Networks & collaborations |
 | `portrait.src` | path or `""` | e.g. `assets/img/portrait.jpg` (square-ish, ≥ 600 px, < 300 KB) |
 | `portrait.alt` | bi | |
+| `portrait.caption`, `portrait.note` | optional bi | Caption and a short note beneath the photo |
 
 ## `i18n/en.json` and `i18n/es.json`
 

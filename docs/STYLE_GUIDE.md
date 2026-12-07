@@ -58,7 +58,7 @@ Use only the tokens in `assets/css/site.css` (`:root`). Key rules:
 | Status badge | `.badge .badge--<status>` | Project status |
 | Project card | rendered from `projects.json` | Never hand-write cards |
 | Publication card | rendered from `publications.json` | Never hand-write cards |
-| Hero portrait | `.hero-portrait` | Square photo in an arched frame; follows the name on mobile |
+| Hero portrait | `.hero-portrait` | Photo in an arched frame, with an optional caption below. It follows the name on mobile. |
 | Mobile menu | `.menu-btn`, `.mobile-nav` | Filled button with a visible Menu or Menú label. Escape closes the menu and returns focus to the button. |
 | Site review notice | `.site-notice` | Amber strip above navigation, with a left-aligned exclamation mark. It stays at the top as the reader scrolls. |
 | Network link | `#networks a.dashed-pill` | Bilingual link with a 44 px touch target |
