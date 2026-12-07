@@ -146,9 +146,11 @@
     "thesis": {
       "label": "Mi tesis doctoral",
       "title": "La enseñanza de la regulación del clima del planeta a través de enfoques de modelización",
-      "methods": "Diseño y reviso actividades con alumnado de Bachillerato. Usamos esquemas, analogías y experimentos mentales para hacer visibles sus ideas. Me apoyo en cuestionarios, portafolios de grupo y observaciones de aula para seguir cómo cambian sus explicaciones.",
-      "publication": "Además del trabajo en el aula, analizamos 39 libros de texto de ESO y Bachillerato. Vimos que prestaban poca atención a la circulación global oceánica y que rara vez explicaban cómo se relacionan los procesos que regulan el clima.",
-      "link": "Leer el estudio sobre los libros de texto"
+      "methods": "Diseño, pongo en práctica y reviso secuencias didácticas con alumnado de Bachillerato. En clase, el alumnado usa esquemas, analogías y experimentos mentales para proponer explicaciones, contrastarlas y modificarlas. Analizo cuestionarios abiertos, portafolios de grupo y observaciones de aula para seguir cómo evolucionan sus explicaciones y qué actividades les ayudan a revisar sus modelos.",
+      "publication": "También analizamos 39 libros de texto de ESO y Bachillerato. La circulación global oceánica recibió poca atención, y las conexiones entre los procesos que regulan el clima rara vez se explicaban. En un capítulo aceptado por Graó examinamos cómo evolucionaron las explicaciones del alumnado durante una de las secuencias.",
+      "link": "Leer el estudio sobre los libros de texto",
+      "question": "¿Cómo pasa el alumnado de explicar por separado el océano, la atmósfera y el efecto invernadero a entender cómo los tres regulan el clima? Estudio qué relaciones incorpora a sus modelos y qué dificultades encuentra al explicar cómo los cambios en un proceso afectan a los demás.",
+      "chapterLink": "Ver el capítulo de Graó sobre la experiencia de aula"
     }
   },
   "projects": {

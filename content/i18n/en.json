@@ -146,9 +146,11 @@
     "thesis": {
       "label": "My PhD research",
       "title": "Teaching planetary climate regulation through modelling",
-      "methods": "I design and refine classroom activities with Bachillerato students. We use diagrams, analogies and thought experiments to make their ideas visible. I use questionnaires, group portfolios and classroom observations to follow how their explanations change.",
-      "publication": "Alongside the classroom work, we analysed 39 ESO and Bachillerato textbooks. We found that global ocean circulation received little attention and that links between the processes were rarely made explicit.",
-      "link": "Read the textbook study"
+      "methods": "I design, teach and refine sequences of lessons with upper-secondary students. In class, they use diagrams, analogies and thought experiments to propose, test and revise explanations. I analyse open-ended questionnaires, group portfolios and classroom observations to trace how their explanations develop and which activities help them revise their models.",
+      "publication": "We also analysed 39 Spanish secondary and upper-secondary textbooks. Global ocean circulation received little attention, and the links between processes that regulate climate were rarely explained. In a chapter accepted by Graó, we examine how students’ explanations developed during one of the teaching sequences.",
+      "link": "Read the textbook study",
+      "question": "How do students move from explaining the ocean, the atmosphere and the greenhouse effect separately to understanding how all three regulate the climate? I study which connections they build into their models and where they struggle to explain how changes in one process affect the others.",
+      "chapterLink": "View the Graó chapter on the classroom study"
     }
   },
   "projects": {
